@@ -1,0 +1,121 @@
+# Local stack for development, run with Docker Desktop.
+#
+#   cp .env.local.example .env.local      # fill in Azure settings (see that file)
+#   docker compose up -d --build          # Postgres, Azurite, migrations, gateway, workers
+#   open http://localhost:8080            # web app, local sign-in with test personas
+#
+# Only Postgres:  docker compose up -d --build postgres
+#
+# Postgres image (infra/local/postgres-pgbouncer) is Postgres 16 + pgvector + PgBouncer:
+#   - direct Postgres (migrations only):  127.0.0.1:${QUOTATION_PG_PORT:-55432}
+#   - PgBouncer (the app and workers):    127.0.0.1:${QUOTATION_PGBOUNCER_PORT:-56432}
+# Host ports default away from 5432/6432 so they do not clash with another local Postgres.
+#
+# From the Mac (outside Docker), the matching settings are:
+#   DATABASE_POOL_DSN=postgresql://quotation_app:localdev@127.0.0.1:56432/quotation_engine
+#   DATABASE_DIRECT_MIGRATION_DSN=postgresql://quotation_app:localdev@127.0.0.1:55432/quotation_engine
+#
+# The gateway and workers set QUOTATION_SANDBOX_ALLOW_NO_SECCOMP=1 (infra/local/app/Dockerfile explains why).
+
+name: quotation-workbench
+
+x-app: &app
+  image: quotation-workbench/app:local
+  env_file:
+    - path: .env.local
+      required: false
+  environment: &app-env
+    APP_ENV: local
+    AUTH_MODE: EPHEMERAL_OIDC_RS256
+    DATABASE_POOL_DSN: postgresql://quotation_app:${QUOTATION_PG_PASSWORD:-localdev}@postgres:6432/quotation_engine
+    AZURE_STORAGE_CONNECTION_STRING: DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXJ1OUzFT50uSRZ6IFsuFq2UVErCz4I6tq/K1SZFPTOtr/KBHBeksoGMGw==;BlobEndpoint=http://azurite:10000/devstoreaccount1;
+    CARTRIDGE_SLUG: techtrol
+    # Local only: the x86_64 seccomp filter cannot be installed on an ARM Mac. See infra/local/app/Dockerfile.
+    QUOTATION_SANDBOX_ALLOW_NO_SECCOMP: "1"
+  depends_on:
+    migrate:
+      condition: service_completed_successfully
+    azurite:
+      condition: service_started
+  restart: unless-stopped
+
+services:
+  postgres:
+    build:
+      context: infra/local/postgres-pgbouncer
+    image: quotation-workbench/postgres-pgbouncer:16
+    environment:
+      POSTGRES_USER: quotation_app
+      POSTGRES_DB: quotation_engine
+      POSTGRES_PASSWORD: ${QUOTATION_PG_PASSWORD:-localdev}
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+      # start-pg-with-pgbouncer.sh reads the password hash over TCP with psql to build PgBouncer's user list.
+      PGPASSWORD: ${QUOTATION_PG_PASSWORD:-localdev}
+    ports:
+      - "127.0.0.1:${QUOTATION_PG_PORT:-55432}:5432"
+      - "127.0.0.1:${QUOTATION_PGBOUNCER_PORT:-56432}:6432"
+    volumes:
+      - quotation-pg-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -p 6432 -U quotation_app -d quotation_engine"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 10s
+    restart: unless-stopped
+
+  # Local stand-in for Azure Blob Storage. The app creates its containers on first use.
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite:3.35.0
+    command: ["azurite-blob", "--blobHost", "0.0.0.0", "--loose", "--skipApiVersionCheck", "--location", "/data"]
+    ports:
+      - "127.0.0.1:${QUOTATION_AZURITE_PORT:-10000}:10000"
+    volumes:
+      - quotation-azurite-data:/data
+    restart: unless-stopped
+
+  # Applies migrations/*.sql and seeds the local tenant once, then exits.
+  migrate:
+    image: quotation-workbench/app:local
+    build:
+      context: .
+      dockerfile: infra/local/app/Dockerfile
+    environment:
+      DATABASE_DIRECT_MIGRATION_DSN: postgresql://quotation_app:${QUOTATION_PG_PASSWORD:-localdev}@postgres:5432/quotation_engine
+      APP_ENV: local
+    # Migrations, then the local tenant (src/bootstrap/local_dev_seed.py; refuses to run in the cloud).
+    command: ["sh", "-c", "python -m src.adapters.driven.db.migrate && python -m src.bootstrap.local_dev_seed"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  gateway:
+    <<: *app
+    ports:
+      - "127.0.0.1:${QUOTATION_GATEWAY_PORT:-8080}:8080"
+
+  ingestion-worker:
+    <<: *app
+    command: ["python", "-m", "src.adapters.driving.workers.catalog_ingestion_worker", "--watch-interval-sec", "5", "--all-modes"]
+    environment:
+      <<: *app-env
+      INGESTION_TARGET_TENANT_ID: ${LOCAL_TENANT_ID:-00000000-0000-5000-8000-544543485452}
+
+  compiler-worker:
+    <<: *app
+    command: ["python", "-m", "src.adapters.driving.workers.catalog_compiler_worker", "--watch-interval-sec", "10"]
+    environment:
+      <<: *app-env
+      COMPILER_TARGET_TENANT_ID: ${LOCAL_TENANT_ID:-00000000-0000-5000-8000-544543485452}
+
+  demand-worker:
+    <<: *app
+    command: ["python", "-m", "src.adapters.driving.workers.demand_rfq_worker", "--watch-interval-sec", "3"]
+    environment:
+      <<: *app-env
+      DEMAND_WORKER_TARGET_TENANT_ID: ${LOCAL_TENANT_ID:-00000000-0000-5000-8000-544543485452}
+
+volumes:
+  quotation-pg-data:
+  quotation-azurite-data:

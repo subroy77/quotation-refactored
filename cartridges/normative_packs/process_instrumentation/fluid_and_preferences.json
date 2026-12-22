@@ -1,0 +1,658 @@
+{
+  "schema_version": "stratum_beta.fluid_and_preferences.v2",
+  "vertical_slug": "process_instrumentation",
+  "dataset_sha256": "6d8806fbfe56f47118ad1ab28c3d9e4cc24387b2713779ba684140ddfe8fb13f",
+  "fluid_epistemic_profiles": [
+    {
+      "fluid_key": "RAW_WATER",
+      "epistemic_regime": "F1_UTILITY_CONC_FREE",
+      "species_id": "WATER",
+      "lexical_aliases": [
+        "WATER",
+        "RAW WATER",
+        "COOLING WATER",
+        "INDUSTRIAL WATER",
+        "SERVICE WATER",
+        "FIRE WATER"
+      ],
+      "allows_ambient_temp_default": true,
+      "ambient_default_t_min_c": "5.00",
+      "ambient_default_t_max_c": "45.00",
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": "0.9900",
+      "citation_note": "DECHEMA Werkstoff-Tabelle Neutral Cooling/Service Water"
+    },
+    {
+      "fluid_key": "DM_WATER",
+      "epistemic_regime": "F1_UTILITY_CONC_FREE",
+      "species_id": "WATER",
+      "lexical_aliases": [
+        "DM WATER",
+        "DEMINERALIZED WATER",
+        "DEIONIZED WATER",
+        "RO WATER",
+        "CONDENSATE"
+      ],
+      "allows_ambient_temp_default": true,
+      "ambient_default_t_min_c": "5.00",
+      "ambient_default_t_max_c": "45.00",
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": "0.9900",
+      "citation_note": "DECHEMA Demineralized / Deionized Water Baseline"
+    },
+    {
+      "fluid_key": "POTABLE_WATER",
+      "epistemic_regime": "F1_UTILITY_CONC_FREE",
+      "species_id": "WATER",
+      "lexical_aliases": [
+        "POTABLE WATER",
+        "DRINKING WATER",
+        "MUNICIPAL WATER"
+      ],
+      "allows_ambient_temp_default": true,
+      "ambient_default_t_min_c": "5.00",
+      "ambient_default_t_max_c": "40.00",
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": "0.9900",
+      "citation_note": "ISO / Potable Municipal Water Ambient Utility"
+    },
+    {
+      "fluid_key": "BOILER_STEAM",
+      "epistemic_regime": "F1_UTILITY_CONC_FREE",
+      "species_id": "BOILER_STEAM",
+      "lexical_aliases": [
+        "STEAM",
+        "SATURATED STEAM",
+        "BOILER STEAM",
+        "BOILER FEEDWATER",
+        "BFW"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": null,
+      "citation_note": "IAPWS-IF97 / BS EN 12953 High-Pressure Boiler Steam & Feedwater"
+    },
+    {
+      "fluid_key": "DIESEL",
+      "epistemic_regime": "F1_UTILITY_CONC_FREE",
+      "species_id": "DIESEL",
+      "lexical_aliases": [
+        "DIESEL",
+        "DIESEL OIL",
+        "HSD",
+        "LIGHT FUEL OIL",
+        "GAS OIL"
+      ],
+      "allows_ambient_temp_default": true,
+      "ambient_default_t_min_c": "0.00",
+      "ambient_default_t_max_c": "50.00",
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": "0.8100",
+      "citation_note": "ISO 8217 / ASTM D975 Distillate Diesel Fuel"
+    },
+    {
+      "fluid_key": "LUBE_OIL",
+      "epistemic_regime": "F1_UTILITY_CONC_FREE",
+      "species_id": null,
+      "lexical_aliases": [
+        "LUBE OIL",
+        "LUBRICATING OIL",
+        "HYDRAULIC OIL",
+        "TRANSFORMER OIL",
+        "MINERAL OIL",
+        "TURBINE OIL"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": "0.8400",
+      "citation_note": "ISO 6743 Industrial Lubricating & Hydraulic Mineral Oils"
+    },
+    {
+      "fluid_key": "INSTRUMENT_AIR",
+      "epistemic_regime": "F1_UTILITY_CONC_FREE",
+      "species_id": null,
+      "lexical_aliases": [
+        "INSTRUMENT AIR",
+        "COMPRESSED AIR",
+        "PLANT AIR",
+        "DRY AIR"
+      ],
+      "allows_ambient_temp_default": true,
+      "ambient_default_t_min_c": "0.00",
+      "ambient_default_t_max_c": "50.00",
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": null,
+      "citation_note": "ISA-7.0.01 Quality Standard for Instrument Air"
+    },
+    {
+      "fluid_key": "NITROGEN",
+      "epistemic_regime": "F1_UTILITY_CONC_FREE",
+      "species_id": null,
+      "lexical_aliases": [
+        "NITROGEN",
+        "N2",
+        "DRY NITROGEN",
+        "BLANKET NITROGEN"
+      ],
+      "allows_ambient_temp_default": true,
+      "ambient_default_t_min_c": "0.00",
+      "ambient_default_t_max_c": "50.00",
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": null,
+      "citation_note": "Compressed Inert Nitrogen Utility Gas"
+    },
+    {
+      "fluid_key": "HCL",
+      "epistemic_regime": "F2_SPECIES_PARTIAL_BOX",
+      "species_id": "HCL",
+      "lexical_aliases": [
+        "HCL",
+        "HYDROCHLORIC ACID",
+        "MURIATIC ACID",
+        "AQUEOUS HCL"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": "0.10",
+      "plausible_conc_max_pct": "37.00",
+      "min_sg_across_plausible_box": "1.0000",
+      "citation_note": "DECHEMA / DVS 2205 Commercial Aqueous HCl [0.1%, 37.0%]"
+    },
+    {
+      "fluid_key": "H2SO4",
+      "epistemic_regime": "F2_SPECIES_PARTIAL_BOX",
+      "species_id": "H2SO4",
+      "lexical_aliases": [
+        "H2SO4",
+        "SULFURIC ACID",
+        "SULPHURIC ACID",
+        "OIL OF VITRIOL"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": "0.10",
+      "plausible_conc_max_pct": "98.50",
+      "min_sg_across_plausible_box": "1.0050",
+      "citation_note": "DECHEMA / NACE SP0294 Commercial Sulfuric Acid [0.1%, 98.5%]"
+    },
+    {
+      "fluid_key": "HNO3",
+      "epistemic_regime": "F2_SPECIES_PARTIAL_BOX",
+      "species_id": "HNO3",
+      "lexical_aliases": [
+        "HNO3",
+        "NITRIC ACID",
+        "AQUA FORTIS"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": "0.10",
+      "plausible_conc_max_pct": "68.00",
+      "min_sg_across_plausible_box": "1.0000",
+      "citation_note": "DECHEMA Commercial Azeotropic Nitric Acid [0.1%, 68.0%]"
+    },
+    {
+      "fluid_key": "NAOH",
+      "epistemic_regime": "F2_SPECIES_PARTIAL_BOX",
+      "species_id": "NAOH",
+      "lexical_aliases": [
+        "NAOH",
+        "SODIUM HYDROXIDE",
+        "CAUSTIC SODA",
+        "CAUSTIC LYE"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": "0.10",
+      "plausible_conc_max_pct": "50.00",
+      "min_sg_across_plausible_box": "1.0000",
+      "citation_note": "DECHEMA Commercial Liquid Caustic Soda [0.1%, 50.0%]"
+    },
+    {
+      "fluid_key": "HF",
+      "epistemic_regime": "F2_SPECIES_PARTIAL_BOX",
+      "species_id": "HF",
+      "lexical_aliases": [
+        "HF",
+        "HYDROFLUORIC ACID",
+        "AQUEOUS HF"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": "0.10",
+      "plausible_conc_max_pct": "49.00",
+      "min_sg_across_plausible_box": "0.9900",
+      "citation_note": "API RP 751 / DECHEMA Aqueous Hydrofluoric Acid [0.1%, 49.0%]"
+    },
+    {
+      "fluid_key": "WET_CL2",
+      "epistemic_regime": "F2_SPECIES_PARTIAL_BOX",
+      "species_id": "WET_CL2",
+      "lexical_aliases": [
+        "WET_CL2",
+        "WET CHLORINE",
+        "CHLORINATED BRINE",
+        "CHLORINE GAS WET"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": "0.10",
+      "plausible_conc_max_pct": "100.00",
+      "min_sg_across_plausible_box": "1.0000",
+      "citation_note": "Chlorine Institute Pamphlet 6 Wet Chlorine Permeation Service"
+    },
+    {
+      "fluid_key": "H2S_SOUR",
+      "epistemic_regime": "F2_SPECIES_PARTIAL_BOX",
+      "species_id": "H2S_SOUR",
+      "lexical_aliases": [
+        "H2S_SOUR",
+        "SOUR HYDROCARBON",
+        "WET H2S",
+        "SOUR WATER",
+        "HYDROGEN SULFIDE"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": "0.01",
+      "plausible_conc_max_pct": "100.00",
+      "min_sg_across_plausible_box": "0.8000",
+      "citation_note": "NACE MR0175 / ISO 15156 Sour H2S Service"
+    },
+    {
+      "fluid_key": "TOLUENE",
+      "epistemic_regime": "F2_SPECIES_PARTIAL_BOX",
+      "species_id": "TOLUENE",
+      "lexical_aliases": [
+        "TOLUENE",
+        "TOLUOL",
+        "METHYLBENZENE",
+        "AROMATIC SOLVENT"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": "99.00",
+      "plausible_conc_max_pct": "100.00",
+      "min_sg_across_plausible_box": "0.8600",
+      "citation_note": "DECHEMA Industrial Grade Toluene Solvent [99%, 100%]"
+    },
+    {
+      "fluid_key": "ETP_EFFLUENT",
+      "epistemic_regime": "F3_MIXTURE_OR_UNLISTED_FOG",
+      "species_id": null,
+      "lexical_aliases": [
+        "EFFLUENT",
+        "ETP EFFLUENT",
+        "PICKLING EFFLUENT",
+        "WASTEWATER",
+        "INDUSTRIAL EFFLUENT"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": null,
+      "citation_note": "Uncharacterized Multi-Component Effluent Stream (Fail-Closed F3)"
+    },
+    {
+      "fluid_key": "SPENT_SOLVENT",
+      "epistemic_regime": "F3_MIXTURE_OR_UNLISTED_FOG",
+      "species_id": null,
+      "lexical_aliases": [
+        "SPENT SOLVENT",
+        "SOLVENT MIX",
+        "MIXED SOLVENT",
+        "SPENT WASH",
+        "MOTHER LIQUOR"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": null,
+      "citation_note": "Mixed Organic/Process Solvent Stream (Fail-Closed F3)"
+    },
+    {
+      "fluid_key": "ACIDIC_SLURRY",
+      "epistemic_regime": "F3_MIXTURE_OR_UNLISTED_FOG",
+      "species_id": null,
+      "lexical_aliases": [
+        "SLURRY",
+        "ACIDIC SLURRY",
+        "LIME SLURRY",
+        "GYPSUM SLURRY",
+        "ASH SLURRY"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": null,
+      "citation_note": "Multi-Phase Suspended Solids Slurry (Fail-Closed F3)"
+    },
+    {
+      "fluid_key": "CORROSIVE_CHEMICAL",
+      "epistemic_regime": "F3_MIXTURE_OR_UNLISTED_FOG",
+      "species_id": null,
+      "lexical_aliases": [
+        "CORROSIVE CHEMICAL",
+        "UNSPECIFIED ACID",
+        "PROPRIETARY CHEMICAL",
+        "PROCESS LIQUOR"
+      ],
+      "allows_ambient_temp_default": false,
+      "ambient_default_t_min_c": null,
+      "ambient_default_t_max_c": null,
+      "plausible_conc_min_pct": null,
+      "plausible_conc_max_pct": null,
+      "min_sg_across_plausible_box": null,
+      "citation_note": "Unspecified Generic Chemical Stream (Fail-Closed F3)"
+    }
+  ],
+  "mixture_hazard_lexemes": [
+    {
+      "token_pattern": "HF",
+      "implied_species_id": "HF",
+      "implied_regime_flags": [
+        "FLUORIDE_SILICA_ETCHANT",
+        "HALIDE_SCC"
+      ],
+      "veto_probe_conc_pct": "2.00",
+      "rationale_citation": "API RP 751 / DIN 7080 Trace Hydrofluoric Acid Silicate Glass Veto"
+    },
+    {
+      "token_pattern": "HYDROFLUORIC",
+      "implied_species_id": "HF",
+      "implied_regime_flags": [
+        "FLUORIDE_SILICA_ETCHANT",
+        "HALIDE_SCC"
+      ],
+      "veto_probe_conc_pct": "2.00",
+      "rationale_citation": "API RP 751 Hydrofluoric Acid Constituent Veto"
+    },
+    {
+      "token_pattern": "FLUORIDE",
+      "implied_species_id": "HF",
+      "implied_regime_flags": [
+        "FLUORIDE_SILICA_ETCHANT"
+      ],
+      "veto_probe_conc_pct": "2.00",
+      "rationale_citation": "Acidic Fluoride Silica Etchant Constituent Veto"
+    },
+    {
+      "token_pattern": "HCL",
+      "implied_species_id": "HCL",
+      "implied_regime_flags": [
+        "HALIDE_SCC",
+        "REDUCING_MINERAL_ACID"
+      ],
+      "veto_probe_conc_pct": "5.00",
+      "rationale_citation": "DECHEMA Hydrochloric Chloride Pitting & CS Dissolution Veto"
+    },
+    {
+      "token_pattern": "HYDROCHLORIC",
+      "implied_species_id": "HCL",
+      "implied_regime_flags": [
+        "HALIDE_SCC",
+        "REDUCING_MINERAL_ACID"
+      ],
+      "veto_probe_conc_pct": "5.00",
+      "rationale_citation": "DECHEMA Hydrochloric Constituent Veto"
+    },
+    {
+      "token_pattern": "MURIATIC",
+      "implied_species_id": "HCL",
+      "implied_regime_flags": [
+        "HALIDE_SCC",
+        "REDUCING_MINERAL_ACID"
+      ],
+      "veto_probe_conc_pct": "5.00",
+      "rationale_citation": "DECHEMA Muriatic / HCl Constituent Veto"
+    },
+    {
+      "token_pattern": "H2SO4",
+      "implied_species_id": "H2SO4",
+      "implied_regime_flags": [
+        "REDUCING_MINERAL_ACID"
+      ],
+      "veto_probe_conc_pct": "20.00",
+      "rationale_citation": "DECHEMA Dilute Sulfuric Acid Active Dissolution Veto"
+    },
+    {
+      "token_pattern": "SULFURIC",
+      "implied_species_id": "H2SO4",
+      "implied_regime_flags": [
+        "REDUCING_MINERAL_ACID"
+      ],
+      "veto_probe_conc_pct": "20.00",
+      "rationale_citation": "DECHEMA Sulfuric Acid Constituent Veto"
+    },
+    {
+      "token_pattern": "SULPHURIC",
+      "implied_species_id": "H2SO4",
+      "implied_regime_flags": [
+        "REDUCING_MINERAL_ACID"
+      ],
+      "veto_probe_conc_pct": "20.00",
+      "rationale_citation": "DECHEMA Sulphuric Acid Constituent Veto"
+    },
+    {
+      "token_pattern": "HNO3",
+      "implied_species_id": "HNO3",
+      "implied_regime_flags": [
+        "STRONG_OXIDIZER"
+      ],
+      "veto_probe_conc_pct": "20.00",
+      "rationale_citation": "DECHEMA Nitric Oxidizing Polymer/CS Scission Veto"
+    },
+    {
+      "token_pattern": "NITRIC",
+      "implied_species_id": "HNO3",
+      "implied_regime_flags": [
+        "STRONG_OXIDIZER"
+      ],
+      "veto_probe_conc_pct": "20.00",
+      "rationale_citation": "DECHEMA Nitric Constituent Veto"
+    },
+    {
+      "token_pattern": "CHLORINE",
+      "implied_species_id": "WET_CL2",
+      "implied_regime_flags": [
+        "HALIDE_SCC",
+        "HALOGEN_GAS_PERMEATION"
+      ],
+      "veto_probe_conc_pct": "5.00",
+      "rationale_citation": "Chlorine Institute Wet Chlorine Constituent Veto"
+    },
+    {
+      "token_pattern": "H2S",
+      "implied_species_id": "H2S_SOUR",
+      "implied_regime_flags": [
+        "SOUR_SULFIDE_STRESS_CRACKING"
+      ],
+      "veto_probe_conc_pct": "5.00",
+      "rationale_citation": "NACE MR0175 / ISO 15156 Sour H2S Constituent Check"
+    },
+    {
+      "token_pattern": "CAUSTIC",
+      "implied_species_id": "NAOH",
+      "implied_regime_flags": [
+        "HOT_CAUSTIC_SILICA_ETCHANT"
+      ],
+      "veto_probe_conc_pct": "20.00",
+      "rationale_citation": "DIN 7080 Hot Caustic Silicate Etching Check"
+    },
+    {
+      "token_pattern": "TOLUENE",
+      "implied_species_id": "TOLUENE",
+      "implied_regime_flags": [
+        "AROMATIC_HYDROCARBON_SOLVENT"
+      ],
+      "veto_probe_conc_pct": "50.00",
+      "rationale_citation": "DECHEMA Aromatic Solvent Polyolefin/EPDM Swelling Veto"
+    }
+  ],
+  "material_cost_tiers": [
+    {
+      "material_code": "CS",
+      "display_label": "Carbon Steel (ASTM A105 / A106 / IS 2062)",
+      "material_track_group": "METALLIC_CS",
+      "cost_proxy_rank": 10,
+      "material_lexorank": "0010",
+      "lead_time_tier": "STD_2_4_WKS",
+      "v2_material_multiplier_key": "MULT:MOC:CS"
+    },
+    {
+      "material_code": "PP",
+      "display_label": "Polypropylene Homopolymer (ISO 15494 / DVS 2205)",
+      "material_track_group": "POLYMER_OR_LINED",
+      "cost_proxy_rank": 20,
+      "material_lexorank": "0020",
+      "lead_time_tier": "STD_2_4_WKS",
+      "v2_material_multiplier_key": "MULT:MOC:PP"
+    },
+    {
+      "material_code": "SS304",
+      "display_label": "Stainless Steel 304 (ASTM A182 F304 / A312 TP304)",
+      "material_track_group": "METALLIC_SS",
+      "cost_proxy_rank": 30,
+      "material_lexorank": "0030",
+      "lead_time_tier": "STD_2_4_WKS",
+      "v2_material_multiplier_key": "MULT:MOC:SS304"
+    },
+    {
+      "material_code": "SS316",
+      "display_label": "Stainless Steel 316 (ASTM A182 F316 / A312 TP316)",
+      "material_track_group": "METALLIC_SS",
+      "cost_proxy_rank": 40,
+      "material_lexorank": "0040",
+      "lead_time_tier": "STD_2_4_WKS",
+      "v2_material_multiplier_key": "MULT:MOC:SS316"
+    },
+    {
+      "material_code": "SS316L",
+      "display_label": "Low-Carbon Stainless Steel 316L (ASTM A182 F316L)",
+      "material_track_group": "METALLIC_SS",
+      "cost_proxy_rank": 45,
+      "material_lexorank": "0050",
+      "lead_time_tier": "STD_2_4_WKS",
+      "v2_material_multiplier_key": "MULT:MOC:SS316L"
+    },
+    {
+      "material_code": "PVDF",
+      "display_label": "Polyvinylidene Fluoride (ISO 10931 Solid / Lined)",
+      "material_track_group": "POLYMER_OR_LINED",
+      "cost_proxy_rank": 55,
+      "material_lexorank": "0060",
+      "lead_time_tier": "EXT_4_6_WKS",
+      "v2_material_multiplier_key": "MULT:MOC:PVDF"
+    },
+    {
+      "material_code": "PTFE",
+      "display_label": "Heavy PTFE-Lined SS316 / Virgin PTFE Wetted",
+      "material_track_group": "POLYMER_OR_LINED",
+      "cost_proxy_rank": 70,
+      "material_lexorank": "0070",
+      "lead_time_tier": "EXT_4_6_WKS",
+      "v2_material_multiplier_key": "MULT:MOC:PTFE"
+    },
+    {
+      "material_code": "MONEL_400",
+      "display_label": "Nickel-Copper Alloy 400 (UNS N04400)",
+      "material_track_group": "EXOTIC_ALLOY",
+      "cost_proxy_rank": 95,
+      "material_lexorank": "0080",
+      "lead_time_tier": "EXOTIC_8_12_WKS",
+      "v2_material_multiplier_key": "MULT:MOC:MONEL_400"
+    },
+    {
+      "material_code": "HASTELLOY_C276",
+      "display_label": "Nickel-Molybdenum-Chromium Alloy C-276 (UNS N10276)",
+      "material_track_group": "EXOTIC_ALLOY",
+      "cost_proxy_rank": 110,
+      "material_lexorank": "0090",
+      "lead_time_tier": "EXOTIC_8_12_WKS",
+      "v2_material_multiplier_key": "MULT:MOC:HASTELLOY_C276"
+    }
+  ],
+  "disjoint_connection_probes": [
+    {
+      "probe_label": "EN 1092-1 DN50 PN16 (PCD 125mm) vs ASME B16.5 NPS 2 Cl 150 (PCD 120.65mm)",
+      "buyer_conn": {
+        "connection_kind": "FLANGED",
+        "norm_standard": "EN_1092_1",
+        "nominal_dn": 50,
+        "rating_or_table_code": "PN_16",
+        "facing_or_thread_form": "RF",
+        "schedule_code": null,
+        "flange_material_code": "",
+        "nozzle_liner_radial_mm": "0.00",
+        "weld_bead_radial_mm": null,
+        "nozzle_standoff_length_mm": null
+      },
+      "instrument_conn": {
+        "connection_kind": "FLANGED",
+        "norm_standard": "ASME_B16_5",
+        "nominal_dn": 50,
+        "rating_or_table_code": "CLASS_150",
+        "facing_or_thread_form": "RF",
+        "schedule_code": null,
+        "flange_material_code": "",
+        "nozzle_liner_radial_mm": "0.00",
+        "weld_bead_radial_mm": null,
+        "nozzle_standoff_length_mm": null
+      }
+    },
+    {
+      "probe_label": "ASME B1.20.1 1\" NPT (60 deg, 11.5 TPI) vs ISO 7-1 R 1\" BSPT (55 deg, 11 TPI)",
+      "buyer_conn": {
+        "connection_kind": "THREADED_FEMALE",
+        "norm_standard": "ASME_B1_20_1_NPT",
+        "nominal_dn": 25,
+        "rating_or_table_code": "1\"",
+        "facing_or_thread_form": "TAPERED_60_DEG",
+        "schedule_code": null,
+        "flange_material_code": "",
+        "nozzle_liner_radial_mm": "0.00",
+        "weld_bead_radial_mm": null,
+        "nozzle_standoff_length_mm": null
+      },
+      "instrument_conn": {
+        "connection_kind": "THREADED_MALE",
+        "norm_standard": "ISO_7_1_BSPT",
+        "nominal_dn": 25,
+        "rating_or_table_code": "1\"",
+        "facing_or_thread_form": "TAPERED_55_DEG",
+        "schedule_code": null,
+        "flange_material_code": "",
+        "nozzle_liner_radial_mm": "0.00",
+        "weld_bead_radial_mm": null,
+        "nozzle_standoff_length_mm": null
+      }
+    }
+  ],
+  "pack_semver": "1.0.0"
+}

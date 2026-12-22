@@ -1,0 +1,4602 @@
+{
+  "schema_version": "2.1.0",
+  "physics_constants": {
+    "standard_atm_pressure_bar": "1.01325",
+    "kelvin_offset": "273.15",
+    "mpa_per_bar": "0.1",
+    "iapws_if97_region4_n": [
+      "1167.0521452767",
+      "-724213.16703206",
+      "-17.073846940092",
+      "12020.824702470",
+      "-3232555.0322333",
+      "14.915108613530",
+      "-4823.2657361591",
+      "405113.40542057",
+      "-0.23855557567849",
+      "650.17534844798"
+    ],
+    "saturation_beta_exponent_num": 1,
+    "saturation_beta_exponent_den": 4,
+    "abstention_sentinels": [
+      "SPECIFY",
+      "UNKNOWN",
+      "TBD",
+      "TBC",
+      "TO BE CONFIRMED",
+      "TO BE SPECIFIED",
+      "TO BE DECIDED",
+      "-"
+    ],
+    "open_world_sentinels": [
+      "NON-STANDARD",
+      "CUSTOM MOC",
+      "CUSTOM CONNECTION",
+      "CUSTOM ENCLOSURE",
+      "SPECIAL CONSTRUCTION",
+      "EXOTIC ALLOY"
+    ]
+  },
+  "unit_conversions": [
+    {
+      "unit_alias": "bar",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "barg",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bara",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kg/cm2",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kg/cm2g",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kg/cm2a",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kgcm2",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kgf/cm2",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "ksc",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "psi",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0689476",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "psig",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0689476",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "psia",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0689476",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mpa",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "10.0",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mpag",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "10.0",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kpa",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.01",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kpag",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.01",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mmwc",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0000980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mmh2o",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0000980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mwc",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mh2o",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "atm",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1.01325",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mbar",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.001",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "c",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "degc",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "celsius",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "centigrade",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "f",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-32",
+      "scale_factor": "0.5555555556",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "degf",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-32",
+      "scale_factor": "0.5555555556",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "fahrenheit",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-32",
+      "scale_factor": "0.5555555556",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "k",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-273.15",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "kelvin",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-273.15",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "mm",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "cm",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "10",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "m",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "1000",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "mtr",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "1000",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "meter",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "1000",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "in",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "25.4",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "inch",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "25.4",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "ft",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "304.8",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "mmhg",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.001333223684",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "torr",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.001333223684",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "inhg",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.03386389",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bar_g",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bar_a",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bar(g)",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bar(a)",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kpa_g",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.01",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mpa_g",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "10.0",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    }
+  ],
+  "material_nodes": [
+    {
+      "material_id": "CS",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "350",
+      "min_operating_temp_c": "-20",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "SS304",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "350",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "150",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "SS316",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "400",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "SS316L",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "400",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "DUPLEX",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "350",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "HASTELLOY",
+      "structural_class": "EXOTIC_ALLOY",
+      "max_operating_temp_c": "400",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "TITANIUM",
+      "structural_class": "EXOTIC_ALLOY",
+      "max_operating_temp_c": "350",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "PP",
+      "structural_class": "THERMOPLASTIC_POLYMER",
+      "max_operating_temp_c": "70",
+      "min_operating_temp_c": "0",
+      "max_pressure_bar": "6",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "PVDF",
+      "structural_class": "THERMOPLASTIC_POLYMER",
+      "max_operating_temp_c": "120",
+      "min_operating_temp_c": "-20",
+      "max_pressure_bar": "10",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "PTFE",
+      "structural_class": "FLUOROPOLYMER_LINED",
+      "max_operating_temp_c": "200",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "25",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "PVC",
+      "structural_class": "THERMOPLASTIC_POLYMER",
+      "max_operating_temp_c": "60",
+      "min_operating_temp_c": "0",
+      "max_pressure_bar": "6",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "BOROSILICATE_GLASS",
+      "structural_class": "GLASS",
+      "max_operating_temp_c": "250",
+      "min_operating_temp_c": "-20",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    }
+  ],
+  "fluid_nodes": [
+    {
+      "fluid_id": "WATER",
+      "phase_regime": "LIQUID",
+      "reference_sg": "1.00",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "STEAM",
+      "phase_regime": "SATURATED_VAPOR_COUPLED",
+      "reference_sg": "0.85",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": true
+    },
+    {
+      "fluid_id": "HCL",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.15",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "H2SO4",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.84",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "HNO3",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.41",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "NAOH",
+      "phase_regime": "ALKALINE_LIQUID",
+      "reference_sg": "1.35",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "NAOCL",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.20",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "FECL3",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.42",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "DIESEL",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.84",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "OIL",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.86",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "SOLVENT",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.82",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "LPG",
+      "phase_regime": "LIQUEFIED_GAS",
+      "reference_sg": "0.51",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "EFFLUENT",
+      "phase_regime": "AQUEOUS_MIXTURE",
+      "reference_sg": "1.02",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "SLURRY",
+      "phase_regime": "TWO_PHASE_SLURRY",
+      "reference_sg": "1.25",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "CHEMICAL",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    }
+  ],
+  "surface_rules": [
+    {
+      "rule_id": "SURF_UNICODE_DASH",
+      "pattern": "[\\u2010-\\u2015\\u2212]",
+      "replacement": "-",
+      "ignore_case": false
+    },
+    {
+      "rule_id": "SURF_UNICODE_QUOTES",
+      "pattern": "[\\u201c\\u201d\\u2033]",
+      "replacement": "\"",
+      "ignore_case": false
+    },
+    {
+      "rule_id": "SURF_DOUBLE_SINGLE_QUOTE_INCH",
+      "pattern": "(\\d)\\s*''",
+      "replacement": "\\1\\\"",
+      "ignore_case": false
+    },
+    {
+      "rule_id": "SURF_DEGREE_SPACE",
+      "pattern": "[°º⁰]\\s*([CFcf])",
+      "replacement": " deg\\1",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_DEG_CEL",
+      "pattern": "\\bdeg\\.?\\s*cel(?:sius)?\\b",
+      "replacement": "degC",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_KG_CM2_SUPERSCRIPT",
+      "pattern": "kgf?/cm²",
+      "replacement": "kg/cm2",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_FRAC_ONE_HALF_INCH",
+      "pattern": "\\b1[\\s\\-]+1/2\\s*\\\"",
+      "replacement": "1-1/2\"",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_ONE_POINT_FIVE_INCH",
+      "pattern": "\\b1\\.5\\s*(?:\\\"|inch|nb)\\b",
+      "replacement": "1-1/2\" NB",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_MTRS",
+      "pattern": "\\bmtrs?\\b",
+      "replacement": "m",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_BROKEN_TI_LIGATURE",
+      "pattern": "float\\s+operated\\s+[\\ufffd\\?]?lt\\s+level\\s+switch",
+      "replacement": "float operated tilt level switch",
+      "ignore_case": true
+    }
+  ],
+  "translations": [
+    {
+      "source_phrase": "20NB",
+      "canonical_target": "3/4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "20 NB",
+      "canonical_target": "3/4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 20",
+      "canonical_target": "3/4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN20",
+      "canonical_target": "3/4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "25 NB",
+      "canonical_target": "1\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "25NB",
+      "canonical_target": "1\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 25",
+      "canonical_target": "1\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN25",
+      "canonical_target": "1\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "40 NB",
+      "canonical_target": "1-1/2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "40NB",
+      "canonical_target": "1-1/2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 40",
+      "canonical_target": "1-1/2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN40",
+      "canonical_target": "1-1/2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "50 NB",
+      "canonical_target": "2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "50NB",
+      "canonical_target": "2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 50",
+      "canonical_target": "2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN50",
+      "canonical_target": "2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "80 NB",
+      "canonical_target": "3\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "80NB",
+      "canonical_target": "3\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 80",
+      "canonical_target": "3\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN80",
+      "canonical_target": "3\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "100 NB",
+      "canonical_target": "4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "100NB",
+      "canonical_target": "4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 100",
+      "canonical_target": "4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN100",
+      "canonical_target": "4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ASA 150#",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "LEGACY_ASA_STANDARD",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ASA 150",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "LEGACY_ASA_STANDARD",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ANSI 150#",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "ANSI_B16_5",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "ANSI 150",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "ANSI_B16_5",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "150 LBS",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "EPC_SHORTHAND",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "CLASS 150",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "ASME_B16_5",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "ASA 300#",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "LEGACY_ASA_STANDARD",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ASA 300",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "LEGACY_ASA_STANDARD",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ANSI 300#",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "ANSI_B16_5",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "ANSI 300",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "ANSI_B16_5",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "300 LBS",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "EPC_SHORTHAND",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "CLASS 300",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "ASME_B16_5",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "MURIATIC ACID",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "SPIRIT OF SALT",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SALZSAEURE",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SALZSÄURE",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "ACIDE CHLORHYDRIQUE",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_FR",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "NAMAK KA TEZAB",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_HI_TRANSLIT",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "source_phrase": "OIL OF VITRIOL",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "VITRIOL",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "source_phrase": "SCHWEFELSAEURE",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SCHWEFELSÄURE",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "ACIDE SULFURIQUE",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_FR",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "CAUSTIC LYE",
+      "canonical_target": "NAOH",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "SODA LYE",
+      "canonical_target": "NAOH",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "NATRONLAUGE",
+      "canonical_target": "NAOH",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SOUDE CAUSTIQUE",
+      "canonical_target": "NAOH",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_FR",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "BLEACH LIQUOR",
+      "canonical_target": "NAOCL",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SODIUM HYPOCHLORITE",
+      "canonical_target": "NAOCL",
+      "namespace": "FLUID",
+      "register_origin": "IUPAC_CHEMICAL",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "FERRIC CHLORIDE",
+      "canonical_target": "FECL3",
+      "namespace": "FLUID",
+      "register_origin": "IUPAC_CHEMICAL",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "NITRIC ACID",
+      "canonical_target": "HNO3",
+      "namespace": "FLUID",
+      "register_origin": "IUPAC_CHEMICAL",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "AQUA FORTIS",
+      "canonical_target": "HNO3",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "source_phrase": "SATTDAMPF",
+      "canonical_target": "STEAM",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "VAPEUR SATUREE",
+      "canonical_target": "STEAM",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_FR",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "GAGE",
+      "canonical_target": "GAUGE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "LVL",
+      "canonical_target": "LEVEL",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "MGNTC",
+      "canonical_target": "MAGNETIC",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "MAGNTC",
+      "canonical_target": "MAGNETIC",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "BICOLR",
+      "canonical_target": "BICOLOUR",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "BICOLOR",
+      "canonical_target": "BICOLOUR",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "US_SPELLING",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "FLPPR",
+      "canonical_target": "FLAPPER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "XMTR",
+      "canonical_target": "TRANSMITTER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "ISA_ABBREV",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "TXMTR",
+      "canonical_target": "TRANSMITTER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "TX",
+      "canonical_target": "TRANSMITTER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "ISA_ABBREV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "DISPLCR",
+      "canonical_target": "DISPLACER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "ULTRASNC",
+      "canonical_target": "ULTRASONIC",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "CAPACITNC",
+      "canonical_target": "CAPACITANCE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "HYDROST",
+      "canonical_target": "HYDROSTATIC",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "TUBLR",
+      "canonical_target": "TUBULAR",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "RFLX",
+      "canonical_target": "REFLEX",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "TRNSPRNT",
+      "canonical_target": "TRANSPARENT",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "SWTCH",
+      "canonical_target": "SWITCH",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "INDCTR",
+      "canonical_target": "INDICATOR",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "FLG",
+      "canonical_target": "FLANGE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "GUAGE",
+      "canonical_target": "GAUGE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "FLOT",
+      "canonical_target": "FLOAT",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "BOROSILLICATEDGLASS",
+      "canonical_target": "BOROSILICATE GLASS",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "BOROSILLICATE",
+      "canonical_target": "BOROSILICATE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "VIBRATION FORK",
+      "canonical_target": "VIBRATING FORK",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_NOUN_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "TUNNING FORK",
+      "canonical_target": "TUNING FORK",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "FLAMPROOF",
+      "canonical_target": "FLAMEPROOF",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "MECHINCAL",
+      "canonical_target": "MECHANICAL",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "SLURY",
+      "canonical_target": "SLURRY",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    }
+  ],
+  "synonyms": [
+    {
+      "alias_token": "CF8M",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ASTM A351 CF8M",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "SUS316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "JIS_EQUIV",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "AISI 316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "AISI_EQUIV",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "1.4401",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "DIN_EN_WERKSTOFF",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "SS 316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "SURFACE_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SS-316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "SURFACE_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SS316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CF3M",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SUS316L",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "JIS_EQUIV",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "AISI 316L",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "AISI_EQUIV",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "1.4404",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "DIN_EN_WERKSTOFF",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "SS 316L",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "SURFACE_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SS316L",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CF8",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SUS304",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "JIS_EQUIV",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "AISI 304",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "AISI_EQUIV",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "1.4301",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "DIN_EN_WERKSTOFF",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "SS 304",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "SURFACE_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SS304",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "WCB",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "ASTM A216 WCB",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ASTM A105",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_FORGED_EQUIV",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "A105",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_FORGED_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "IS 2062",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "IS_STANDARD",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "IS2062",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "IS_STANDARD",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "MILD STEEL",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "EPC_SHORTHAND",
+      "fidelity_alpha": "0.93"
+    },
+    {
+      "alias_token": "CARBON STEEL",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "CS",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "POLYPROPYLENE",
+      "canonical_concept_id": "PP",
+      "namespace": "MATERIAL",
+      "scope": "IUPAC_POLYMER",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "PP+FRP",
+      "canonical_concept_id": "PP",
+      "namespace": "MATERIAL",
+      "scope": "COMPOSITE_VARIANT",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "alias_token": "PPH",
+      "canonical_concept_id": "PP",
+      "namespace": "MATERIAL",
+      "scope": "HOMOPOLYMER_VARIANT",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "PP",
+      "canonical_concept_id": "PP",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "KYNAR",
+      "canonical_concept_id": "PVDF",
+      "namespace": "MATERIAL",
+      "scope": "TRADE_NAME",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "SOLEF",
+      "canonical_concept_id": "PVDF",
+      "namespace": "MATERIAL",
+      "scope": "TRADE_NAME",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "PVDF",
+      "canonical_concept_id": "PVDF",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TEFLON",
+      "canonical_concept_id": "PTFE",
+      "namespace": "MATERIAL",
+      "scope": "TRADE_NAME",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "PTFE LINED",
+      "canonical_concept_id": "PTFE",
+      "namespace": "MATERIAL",
+      "scope": "LINING_SPEC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "PTFE COATED",
+      "canonical_concept_id": "PTFE",
+      "namespace": "MATERIAL",
+      "scope": "LINING_SPEC",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "PTFE",
+      "canonical_concept_id": "PTFE",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "HASTELLOY C276",
+      "canonical_concept_id": "HASTELLOY",
+      "namespace": "MATERIAL",
+      "scope": "ALLOY_GRADE",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "HASTELLOY C-276",
+      "canonical_concept_id": "HASTELLOY",
+      "namespace": "MATERIAL",
+      "scope": "ALLOY_GRADE",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "HYDROCHLORIC ACID",
+      "canonical_concept_id": "HCL",
+      "namespace": "FLUID",
+      "scope": "IUPAC_NAME",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "HCL",
+      "canonical_concept_id": "HCL",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "SULPHURIC ACID",
+      "canonical_concept_id": "H2SO4",
+      "namespace": "FLUID",
+      "scope": "IUPAC_NAME",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SULFURIC ACID",
+      "canonical_concept_id": "H2SO4",
+      "namespace": "FLUID",
+      "scope": "IUPAC_NAME",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "H2SO4",
+      "canonical_concept_id": "H2SO4",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CAUSTIC SODA",
+      "canonical_concept_id": "NAOH",
+      "namespace": "FLUID",
+      "scope": "INDUSTRIAL_NAME",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "SODIUM HYDROXIDE",
+      "canonical_concept_id": "NAOH",
+      "namespace": "FLUID",
+      "scope": "IUPAC_NAME",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "NAOH",
+      "canonical_concept_id": "NAOH",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "DM WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "RAW WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "POTABLE WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "COOLING WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "PROCESS WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "CONDENSATE",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SATURATED STEAM",
+      "canonical_concept_id": "STEAM",
+      "namespace": "FLUID",
+      "scope": "THERMODYNAMIC_PHASE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "BOILER STEAM",
+      "canonical_concept_id": "STEAM",
+      "namespace": "FLUID",
+      "scope": "THERMODYNAMIC_PHASE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "STEAM",
+      "canonical_concept_id": "STEAM",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "EFFLUENT",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "SEWAGE",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "WASTEWATER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "WASTE WATER",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "WASTEWATER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ETP WATER",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "WASTEWATER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "STP WATER",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "WASTEWATER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DIESEL",
+      "canonical_concept_id": "DIESEL",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "HSD",
+      "canonical_concept_id": "DIESEL",
+      "namespace": "FLUID",
+      "scope": "PETROLEUM_GRADE",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "FUEL OIL",
+      "canonical_concept_id": "DIESEL",
+      "namespace": "FLUID",
+      "scope": "PETROLEUM_GRADE",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "alias_token": "OIL",
+      "canonical_concept_id": "OIL",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "LUBE OIL",
+      "canonical_concept_id": "OIL",
+      "namespace": "FLUID",
+      "scope": "PETROLEUM_GRADE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "HYDRAULIC OIL",
+      "canonical_concept_id": "OIL",
+      "namespace": "FLUID",
+      "scope": "PETROLEUM_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "THERMIC FLUID",
+      "canonical_concept_id": "OIL",
+      "namespace": "FLUID",
+      "scope": "HEAT_TRANSFER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SLURRY",
+      "canonical_concept_id": "SLURRY",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "LPG",
+      "canonical_concept_id": "LPG",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "SOLVENT",
+      "canonical_concept_id": "SOLVENT",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "HNO3",
+      "canonical_concept_id": "HNO3",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "NAOCL",
+      "canonical_concept_id": "NAOCL",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FECL3",
+      "canonical_concept_id": "FECL3",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FLAMEPROOF",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "FLAME PROOF",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "EXPLOSION PROOF",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "EX-D",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "EXD",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "EX D",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "HAZARDOUS AREA",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "CCOE",
+      "canonical_concept_id": "STATUTORY_PESO_CCOE",
+      "namespace": "CAPABILITY",
+      "scope": "STATUTORY_BODY_IN",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "PESO",
+      "canonical_concept_id": "STATUTORY_PESO_CCOE",
+      "namespace": "CAPABILITY",
+      "scope": "STATUTORY_BODY_IN",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "ATEX",
+      "canonical_concept_id": "STATUTORY_ATEX",
+      "namespace": "CAPABILITY",
+      "scope": "STATUTORY_BODY_EU",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "IECEX",
+      "canonical_concept_id": "STATUTORY_IECEX",
+      "namespace": "CAPABILITY",
+      "scope": "STATUTORY_BODY_INTL",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "GAS GROUP IIA",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "GAS GROUP IIB",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "GAS GROUP IIC",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "ZONE 1",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ZONE 2",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "ADS",
+      "canonical_concept_id": "ADS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ALLPRONIX",
+      "canonical_concept_id": "ALLPRONIX",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ATMI",
+      "canonical_concept_id": "ATMI",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "AWLR",
+      "canonical_concept_id": "AWLR",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "BTFG",
+      "canonical_concept_id": "BTFG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CCS",
+      "canonical_concept_id": "CCS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CDS",
+      "canonical_concept_id": "CDS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CFPS",
+      "canonical_concept_id": "CFPS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CFS",
+      "canonical_concept_id": "CFS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CFT",
+      "canonical_concept_id": "CFT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CNS",
+      "canonical_concept_id": "CNS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CPLS",
+      "canonical_concept_id": "CPLS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CPS",
+      "canonical_concept_id": "CPS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CPT",
+      "canonical_concept_id": "CPT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "DRFA",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "DTL",
+      "canonical_concept_id": "DTL",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "DTT",
+      "canonical_concept_id": "DTT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ECR",
+      "canonical_concept_id": "ECR",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ECS",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ECT",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FBG",
+      "canonical_concept_id": "FBG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FDG",
+      "canonical_concept_id": "FDG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FGSI",
+      "canonical_concept_id": "FGSI",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FGSO",
+      "canonical_concept_id": "FGSO",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FGT",
+      "canonical_concept_id": "FGT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FPS",
+      "canonical_concept_id": "FPS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FPSB",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FPSO",
+      "canonical_concept_id": "FPSO",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FTG",
+      "canonical_concept_id": "FTG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FTS",
+      "canonical_concept_id": "FTS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "G-TROL",
+      "canonical_concept_id": "G-TROL",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "HLT",
+      "canonical_concept_id": "HLT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "HLT-AQUA",
+      "canonical_concept_id": "HLT-AQUA",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "INTROL",
+      "canonical_concept_id": "INTROL",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "LLT",
+      "canonical_concept_id": "LLT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "LP-CATOR",
+      "canonical_concept_id": "LPCATOR",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "alias_token": "LPCATOR",
+      "canonical_concept_id": "LPCATOR",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MDG",
+      "canonical_concept_id": "MDG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MFDG",
+      "canonical_concept_id": "MFDG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MFGS",
+      "canonical_concept_id": "MFGS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MFPS",
+      "canonical_concept_id": "MFPS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MGS",
+      "canonical_concept_id": "MGS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MGT",
+      "canonical_concept_id": "MGT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MLG",
+      "canonical_concept_id": "MLG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MLGB",
+      "canonical_concept_id": "MLGB",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MLT",
+      "canonical_concept_id": "MLT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MTTG",
+      "canonical_concept_id": "MTTG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "MVFSL",
+      "canonical_concept_id": "MVFSL",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "OLG",
+      "canonical_concept_id": "OLG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "PT-AQUA",
+      "canonical_concept_id": "PT-AQUA",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "PTL",
+      "canonical_concept_id": "PTL",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "RFA",
+      "canonical_concept_id": "RFA",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "RFC",
+      "canonical_concept_id": "RFC",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "RFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "RFGB",
+      "canonical_concept_id": "RFGB",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "RFS",
+      "canonical_concept_id": "RFS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "RPLS",
+      "canonical_concept_id": "RPLS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "RTD",
+      "canonical_concept_id": "RTD",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TAC",
+      "canonical_concept_id": "TAC",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TAPS",
+      "canonical_concept_id": "TAPS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TBCD",
+      "canonical_concept_id": "TBCD",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TBDS",
+      "canonical_concept_id": "TBDS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TBLG",
+      "canonical_concept_id": "TBLG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TBS",
+      "canonical_concept_id": "TBS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TCCT",
+      "canonical_concept_id": "TCCT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TCGS",
+      "canonical_concept_id": "TCGS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TCP",
+      "canonical_concept_id": "TCP",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TDAS",
+      "canonical_concept_id": "TDAS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TFG",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TFGB",
+      "canonical_concept_id": "TFGB",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TLC",
+      "canonical_concept_id": "TLC",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TLIC",
+      "canonical_concept_id": "TLIC",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TLICP",
+      "canonical_concept_id": "TLICP",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TOCF",
+      "canonical_concept_id": "TOCF",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TSC",
+      "canonical_concept_id": "TSC",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TSG",
+      "canonical_concept_id": "TSG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TSI",
+      "canonical_concept_id": "TSI",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TTG",
+      "canonical_concept_id": "TTG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TTGB",
+      "canonical_concept_id": "TTGB",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TTWB",
+      "canonical_concept_id": "TTWB",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TUIC",
+      "canonical_concept_id": "TUIC",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ULTRANXT",
+      "canonical_concept_id": "ULTRANXT",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ULTRATROL",
+      "canonical_concept_id": "ULTRATROL",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ULTRAXI",
+      "canonical_concept_id": "ULTRAXI",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ULTRAXR",
+      "canonical_concept_id": "ULTRAXR",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "UNITROL",
+      "canonical_concept_id": "UNITROL",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "VFSL",
+      "canonical_concept_id": "VFSL",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "VFSS",
+      "canonical_concept_id": "VFSS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "VLC",
+      "canonical_concept_id": "VLC",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "VRS",
+      "canonical_concept_id": "VRS",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "WFG",
+      "canonical_concept_id": "WFG",
+      "namespace": "FAMILY",
+      "scope": "CATALOG_KEYWORD_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FIRE WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "RO WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "DILUTE HCL",
+      "canonical_concept_id": "HCL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "CONC HCL",
+      "canonical_concept_id": "HCL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "30% HCL",
+      "canonical_concept_id": "HCL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "33% HCL",
+      "canonical_concept_id": "HCL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "SODIUM HYPOCHLORITE",
+      "canonical_concept_id": "NAOCL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "HYPO",
+      "canonical_concept_id": "NAOCL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "FERRIC CHLORIDE",
+      "canonical_concept_id": "FECL3",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "98% H2SO4",
+      "canonical_concept_id": "H2SO4",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "NITRIC ACID",
+      "canonical_concept_id": "HNO3",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "CAUSTIC",
+      "canonical_concept_id": "NAOH",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "ALKALI",
+      "canonical_concept_id": "NAOH",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "KEROSENE",
+      "canonical_concept_id": "DIESEL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "TRANSFORMER OIL",
+      "canonical_concept_id": "OIL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "LIQUEFIED PETROLEUM GAS",
+      "canonical_concept_id": "LPG",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "PROPANE",
+      "canonical_concept_id": "LPG",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "BUTANE",
+      "canonical_concept_id": "LPG",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "DRAIN WATER",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "STP",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "ETP",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "LIME SLURRY",
+      "canonical_concept_id": "SLURRY",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "ASH SLURRY",
+      "canonical_concept_id": "SLURRY",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "FOAMING SLURRY",
+      "canonical_concept_id": "SLURRY",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "CHEMICAL",
+      "canonical_concept_id": "CHEMICAL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CORROSIVE CHEMICAL",
+      "canonical_concept_id": "CHEMICAL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "DOSING CHEMICAL",
+      "canonical_concept_id": "CHEMICAL",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "ORGANIC SOLVENT",
+      "canonical_concept_id": "SOLVENT",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "TOLUENE",
+      "canonical_concept_id": "SOLVENT",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "METHANOL",
+      "canonical_concept_id": "SOLVENT",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "ETHANOL",
+      "canonical_concept_id": "SOLVENT",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "IPA",
+      "canonical_concept_id": "SOLVENT",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "ACETONE",
+      "canonical_concept_id": "SOLVENT",
+      "namespace": "FLUID",
+      "scope": "COMPAT_ALIAS_AUTO",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "ADMITTANCE FOR",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ADMITTANCE FOR BLOCKED",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ADMITTANCE FOR BLOCKED CHUTE",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ADMITTANCE FOR BLOCKED CHUTE DETECTION",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "AIR DIAPHRAGM SWITCH",
+      "canonical_concept_id": "ADS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "AIR OPERATED DIAPHRAGM SWITCH",
+      "canonical_concept_id": "ADS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ALARM CONTROL PANEL",
+      "canonical_concept_id": "TAC",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "AND WITHOUT EXTERNAL",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "AND WITHOUT EXTERNAL CHAMBER",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "AUTOMATIC WATER LEVEL RECORDING SYSTEM",
+      "canonical_concept_id": "AWLR",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "AUTOMATION PUMP SYSTEM",
+      "canonical_concept_id": "TAPS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BAR SCREEN DIFFERENTIAL LEVEL CONTROL SYSTEM",
+      "canonical_concept_id": "TBDS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BICOLOR MULTIPORT LEVEL GAUGE",
+      "canonical_concept_id": "TBLG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BICOLOR TRANSPARENT GLASS GAUGE",
+      "canonical_concept_id": "BTFG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BILGE LEVEL SWITCH",
+      "canonical_concept_id": "TBS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BLOCKED CHUTE",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BLOCKED CHUTE DETECTION",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BLOCKED CHUTE DETECTOR",
+      "canonical_concept_id": "TBCD",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BOILERS WITH AND",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BOILERS WITH AND WITHOUT",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BOILERS WITH AND WITHOUT EXTERNAL",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "BOILERS WITH AND WITHOUT EXTERNAL CHAMBER",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CABLE SUSPENDED FLOAT SWITCHES",
+      "canonical_concept_id": "ATMI",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CABLE SUSPENDED FLOAT SWITCHES FOR LIQUIDS",
+      "canonical_concept_id": "ATMI",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CALIBRATION POT",
+      "canonical_concept_id": "TCP",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CAPACITANCE FUEL LEVEL TRANSMITTER",
+      "canonical_concept_id": "CFT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CAPACITANCE LEVEL SWITCH",
+      "canonical_concept_id": "CPS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CAPACITANCE LEVEL TRANSMITTER",
+      "canonical_concept_id": "CPT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CAPACITANCE POINT LEVEL SWITCH",
+      "canonical_concept_id": "CPLS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CAPACITANCE TYPE LEVEL SWITCH",
+      "canonical_concept_id": "CPS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CAPACITANCE TYPE LEVEL SWITCH FOR LIQUIDS",
+      "canonical_concept_id": "CPS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CAPACITANCE TYPE LEVEL TRANSMITTER",
+      "canonical_concept_id": "CPT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBER FLOAT SWITCH",
+      "canonical_concept_id": "CFS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBER FOR TOP",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBER FOR TOP MOUNTED",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBER FOR TOP MOUNTED SWITCHES",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBER FOR TOP MOUNTED SWITCHES TRANSMITTERS",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBERS FOR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBERS FOR SIDE",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBERS FOR SIDE MOUNTED",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBERS FOR SIDE MOUNTED SWITCHES",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHAMBERS FOR SIDE MOUNTED SWITCHES FOR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CHUTE DETECTION",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "COMPACT DISPLACER LEVEL SWITCH",
+      "canonical_concept_id": "CDS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "COMPACT DISPLACER LEVEL SWITCH FOR WATER",
+      "canonical_concept_id": "CDS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "COMPACT FLOAT OPERATED PIVOTED SWITCH",
+      "canonical_concept_id": "CFPS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "COMPACT FLOAT PIVOTED SWITCH",
+      "canonical_concept_id": "CFPS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CONDUCTIVITY CONTAMINATION SENSOR",
+      "canonical_concept_id": "CCS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CONDUCTIVITY LEVEL SWITCH",
+      "canonical_concept_id": "CNS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CONDUCTIVITY TYPE LEVEL SWITCH",
+      "canonical_concept_id": "CNS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CONTINUOUS LASER LEVEL DISTANCE TRANSMITTER",
+      "canonical_concept_id": "ALLPRONIX",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "CONTROLLER COUNTER AND TOTALISER",
+      "canonical_concept_id": "TCCT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DATA ACQUISITION SYSTEM",
+      "canonical_concept_id": "TDAS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISC RF",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISC RF ADMITTANCE",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISC RF ADMITTANCE FOR",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISC RF ADMITTANCE FOR BLOCKED",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISC RF ADMITTANCE FOR BLOCKED CHUTE",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISPLACER LEVEL SWITCH",
+      "canonical_concept_id": "DS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISPLACER LEVEL TRANSMITTER WITH LVDT",
+      "canonical_concept_id": "DTL",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISPLACER MAGNETIC LEVEL SWITCH",
+      "canonical_concept_id": "DS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISPLACER TORQUE TUBE LEVEL TRANSMITTER",
+      "canonical_concept_id": "DTT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DISPLACER TYPE MAGNETIC LEVEL SWITCH",
+      "canonical_concept_id": "DS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DS",
+      "canonical_concept_id": "DS",
+      "namespace": "FAMILY",
+      "scope": "CANONICAL_FAMILY_ID",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBER FOR",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBER FOR RADAR",
+      "canonical_concept_id": "ECR",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBER FOR TOP",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBER FOR TOP MOUNTED",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBER FOR TOP MOUNTED SWITCHES",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBERS",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBERS FOR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBERS FOR SIDE",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBERS FOR SIDE MOUNTED",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "EXTERNAL CHAMBERS FOR SIDE MOUNTED SWITCHES",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLAT GLASS",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLAT GLASS",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLAT GLASS LEVEL",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLAT GLASS LEVEL",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLAT GLASS LEVEL GAUGE",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLAT GLASS LEVEL GAUGE",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLAT GLASS LEVEL GAUGE RFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLAT GLASS LEVEL GAUGE RFG",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLAT GLASS LEVEL GAUGE RFG TFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT BOARD TANK GAUGE",
+      "canonical_concept_id": "FBG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT DIAL GAUGE",
+      "canonical_concept_id": "FDG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT GUIDED LEVEL SWITCH",
+      "canonical_concept_id": "FGSI",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLOAT GUIDED LEVEL SWITCH",
+      "canonical_concept_id": "FGSO",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLOAT OPERATED GUIDED LEVEL SWITCH",
+      "canonical_concept_id": "FGSI",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLOAT OPERATED GUIDED LEVEL SWITCH",
+      "canonical_concept_id": "FGSO",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLOAT OPERATED PIVOTED LEVEL SWITCH",
+      "canonical_concept_id": "FPSO",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT OPERATED TILT SWITCH",
+      "canonical_concept_id": "FTS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT OPERATED TILT SWITCH FOR LIQUIDS",
+      "canonical_concept_id": "FTS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT PIVOTED LEVEL",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT PIVOTED LEVEL SWITCH",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLOAT PIVOTED LEVEL SWITCH",
+      "canonical_concept_id": "FPSO",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "FLOAT PIVOTED LEVEL SWITCH FOR",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT PIVOTED LEVEL SWITCH FOR BOILERS",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT TAPE TANK GAUGE",
+      "canonical_concept_id": "FTG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FLOAT TILT SWITCH",
+      "canonical_concept_id": "FTS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR BLOCKED",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR BLOCKED CHUTE",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR BLOCKED CHUTE DETECTION",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR BOILERS WITH AND",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR BOILERS WITH AND WITHOUT",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR BOILERS WITH AND WITHOUT EXTERNAL",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR IBR OPTION",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR SIDE MOUNTED",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR SIDE MOUNTED SWITCHES",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR SIDE MOUNTED SWITCHES FOR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR SIDE MOUNTED SWITCHES FOR IBR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR TOP MOUNTED",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR TOP MOUNTED SWITCHES",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR TOP MOUNTED SWITCHES TRANSMITTERS",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FOR TOP MOUNTED SWITCHES TRANSMITTERS WITH",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "FULL VIEW SIGHT GLASS",
+      "canonical_concept_id": "TSG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "GAUGE RFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "GAUGE RFG",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "GAUGE RFG TFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "GLASS LEVEL",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "GLASS LEVEL",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "GLASS LEVEL GAUGE",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "GLASS LEVEL GAUGE",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "GLASS LEVEL GAUGE RFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "GLASS LEVEL GAUGE RFG",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "GLASS LEVEL GAUGE RFG TFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "GUIDED WAVE RADAR LEVEL TRANSMITTER",
+      "canonical_concept_id": "G-TROL",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "HYDROSTATIC LEVEL TRANSMITTER",
+      "canonical_concept_id": "HLT",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "HYDROSTATIC LEVEL TRANSMITTER",
+      "canonical_concept_id": "HLT-AQUA",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "IBR APPROVED BICOLOR TRANSPARENT GLASS GAUGE",
+      "canonical_concept_id": "BTFG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "IBR APPROVED MAGNETIC LEVEL GAUGE",
+      "canonical_concept_id": "MLGB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "IBR APPROVED REFLEX FLAT GLASS GAUGE",
+      "canonical_concept_id": "RFGB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "IBR APPROVED TRANSPARENT TUBULAR LEVEL GAUGE",
+      "canonical_concept_id": "TTGB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LASER LEVEL DISTANCE TRANSMITTER",
+      "canonical_concept_id": "TFGB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LASER LEVEL TRANSMITTER",
+      "canonical_concept_id": "LLT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LEVEL CONTROLLER",
+      "canonical_concept_id": "TLC",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LEVEL GAUGE RFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "LEVEL GAUGE RFG",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "LEVEL GAUGE RFG TFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LEVEL INDICATOR CONTROLLER",
+      "canonical_concept_id": "TLIC",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LEVEL INDICATOR CONTROLLER PROGRAMMABLE",
+      "canonical_concept_id": "TLICP",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LEVEL SWITCH FOR BOILERS",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LEVEL SWITCH FOR BOILERS WITH",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LEVEL SWITCH FOR BOILERS WITH AND",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "LOOP POWERED INDICATOR LP",
+      "canonical_concept_id": "LPCATOR",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETIC FLOAT GUIDED LEVEL TRANSMITTER",
+      "canonical_concept_id": "FGT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETIC FLOAT OPERATED GUIDED LEVEL TRANSMITTER",
+      "canonical_concept_id": "FGT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETIC FLOAT OPERATED PIVOTED LEVEL SWITCH",
+      "canonical_concept_id": "FPS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETIC FLOAT PIVOTED LEVEL SWITCH",
+      "canonical_concept_id": "FPS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETIC LEVEL GAUGE",
+      "canonical_concept_id": "MLG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETIC LEVEL GAUGE SUPPLEMENTARY DEVICES",
+      "canonical_concept_id": "MGS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETIC LEVEL GAUGE SUPPLEMENTARY DEVICES MGS",
+      "canonical_concept_id": "MGT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETIC LIQUID LEVEL GAUGE",
+      "canonical_concept_id": "MLG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETIC OIL LEVEL GAUGE",
+      "canonical_concept_id": "MFDG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MAGNETOSTRICTIVE LEVEL TRANSMITTER",
+      "canonical_concept_id": "MLT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MINI DIPSTICK LEVEL GAUGE",
+      "canonical_concept_id": "MDG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MINI TUBULAR LEVEL GAUGE",
+      "canonical_concept_id": "MTTG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MINI TUBULAR LEVEL GAUGE FOR LIQUIDS",
+      "canonical_concept_id": "MTTG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MINI VIBRATING FORK LEVEL SWITCH",
+      "canonical_concept_id": "MVFSL",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MINIATURE FLOAT GUIDED LEVEL SWITCH",
+      "canonical_concept_id": "MFGS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MINIATURE FLOAT PIVOTED LEVEL SWITCH",
+      "canonical_concept_id": "MFPS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MOUNTED SWITCHES FOR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MOUNTED SWITCHES FOR IBR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MOUNTED SWITCHES FOR IBR OPTION",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MOUNTED SWITCHES TRANSMITTERS",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MOUNTED SWITCHES TRANSMITTERS WITH",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MOUNTED SWITCHES TRANSMITTERS WITH IBR",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "MOUNTED SWITCHES TRANSMITTERS WITH IBR OPTION",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "OIL LEVEL GAUGE",
+      "canonical_concept_id": "OLG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "PIVOTED LEVEL SWITCH FOR",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "PIVOTED LEVEL SWITCH FOR BOILERS",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "PIVOTED LEVEL SWITCH FOR BOILERS WITH",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "PRESSURE TRANSMITTER",
+      "canonical_concept_id": "PT",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "PRESSURE TRANSMITTER",
+      "canonical_concept_id": "PT-AQUA",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "PT",
+      "canonical_concept_id": "PT",
+      "namespace": "FAMILY",
+      "scope": "CANONICAL_FAMILY_ID",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "RADAR LEVEL TRANSMITTER",
+      "canonical_concept_id": "INTROL",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT FLAT",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT FLAT",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT FLAT GLASS",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT FLAT GLASS",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT FLAT GLASS LEVEL",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT FLAT GLASS LEVEL",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT FLAT GLASS LEVEL GAUGE",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "REFLEX TRANSPARENT FLAT GLASS LEVEL GAUGE",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "RESISTANCE TEMPERATURE DETECTOR SENSOR",
+      "canonical_concept_id": "RTD",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "RF ADMITTANCE",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "RF ADMITTANCE FOR",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "RF ADMITTANCE FOR BLOCKED",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "RF ADMITTANCE FOR BLOCKED CHUTE",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "RF ADMITTANCE FOR BLOCKED CHUTE DETECTION",
+      "canonical_concept_id": "DRFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "RF ADMITTANCE LEVEL SWITCH",
+      "canonical_concept_id": "RFA",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "RF CAPACITANCE LEVEL SWITCH",
+      "canonical_concept_id": "RFC",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "RF CAPACITANCE LEVEL SWITCH",
+      "canonical_concept_id": "RFS",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "RF CAPACITANCE TYPE LEVEL SWITCH",
+      "canonical_concept_id": "RFS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "RFG TFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ROTARY PADDLE LEVEL SWITCH",
+      "canonical_concept_id": "RPLS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SIDE MOUNTED SWITCHES",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SIDE MOUNTED SWITCHES FOR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SIDE MOUNTED SWITCHES FOR IBR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SIDE MOUNTED SWITCHES FOR IBR OPTION",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SIGNAL CONVERTOR",
+      "canonical_concept_id": "TSC",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SIGNAL SPLITTER CUM ISOLATOR",
+      "canonical_concept_id": "TSI",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SWITCH FOR BOILERS WITH",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SWITCH FOR BOILERS WITH AND",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SWITCH FOR BOILERS WITH AND WITHOUT",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SWITCHES FOR IBR",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SWITCHES FOR IBR OPTION",
+      "canonical_concept_id": "ECS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SWITCHES TRANSMITTERS WITH",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SWITCHES TRANSMITTERS WITH IBR",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SWITCHES TRANSMITTERS WITH IBR OPTION",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TANK CONTENT GAUGING SYSTEM MARINE",
+      "canonical_concept_id": "TCGS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TC",
+      "canonical_concept_id": "TC",
+      "namespace": "FAMILY",
+      "scope": "CANONICAL_FAMILY_ID",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "THERMOCOUPLE SENSOR",
+      "canonical_concept_id": "TC",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TOP MOUNTED SWITCHES",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TOP MOUNTED SWITCHES TRANSMITTERS",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TOP MOUNTED SWITCHES TRANSMITTERS WITH",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TOP MOUNTED SWITCHES TRANSMITTERS WITH IBR",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TRANSMITTERS WITH IBR OPTION",
+      "canonical_concept_id": "ECT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TRANSPARENT FLAT",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TRANSPARENT FLAT GLASS",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "TRANSPARENT FLAT GLASS",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "TRANSPARENT FLAT GLASS LEVEL",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "TRANSPARENT FLAT GLASS LEVEL",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "TRANSPARENT FLAT GLASS LEVEL GAUGE",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "TRANSPARENT FLAT GLASS LEVEL GAUGE",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "TRANSPARENT FLAT GLASS LEVEL GAUGE RFG",
+      "canonical_concept_id": "RFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "TRANSPARENT FLAT GLASS LEVEL GAUGE RFG",
+      "canonical_concept_id": "TFG",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "TRANSPARENT TUBULAR LEVEL GAUGE",
+      "canonical_concept_id": "TTG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "TW",
+      "canonical_concept_id": "TW",
+      "namespace": "FAMILY",
+      "scope": "CANONICAL_FAMILY_ID",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ULTRASONIC LEVEL TRANSMITTER",
+      "canonical_concept_id": "ULTRANXT",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "ULTRASONIC LEVEL TRANSMITTER",
+      "canonical_concept_id": "ULTRATROL",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "ULTRASONIC LEVEL TRANSMITTER FOR EXTENDED RANGE",
+      "canonical_concept_id": "ULTRAXR",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ULTRASONIC LEVEL TRANSMITTER FOR HAZARDOUS AREA",
+      "canonical_concept_id": "ULTRAXI",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ULTRASONIC LEVEL TRANSMITTER FOR LIQUIDS",
+      "canonical_concept_id": "ULTRANXT",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "UNIVERSAL INDICATOR CONTROLLER",
+      "canonical_concept_id": "TUIC",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "VERTICAL LEVEL CONTROL",
+      "canonical_concept_id": "VLC",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "VERTICAL LEVEL CONTROL FOR BOILER",
+      "canonical_concept_id": "VLC",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "VIBRATING FORK LEVEL SWITCH",
+      "canonical_concept_id": "VFSL",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "VIBRATING FORK LEVEL SWITCH",
+      "canonical_concept_id": "VFSS",
+      "namespace": "FAMILY",
+      "scope": "COUSIN_SHARED_PHRASE",
+      "fidelity_alpha": "0.86"
+    },
+    {
+      "alias_token": "VIBRATING FORK LEVEL SWITCH FOR LIQUIDS",
+      "canonical_concept_id": "VFSL",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "VIBRATING FORK LEVEL SWITCH FOR SOLIDS",
+      "canonical_concept_id": "VFSS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "VIBRATING ROD POINT SWITCH",
+      "canonical_concept_id": "VRS",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "WELD PAD FLAT GLASS LEVEL GAUGE",
+      "canonical_concept_id": "WFG",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "WITH AND WITHOUT EXTERNAL",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "WITH AND WITHOUT EXTERNAL CHAMBER",
+      "canonical_concept_id": "FPSB",
+      "namespace": "FAMILY",
+      "scope": "CLEAN_TITLE_PHRASE",
+      "fidelity_alpha": "0.96"
+    }
+  ]
+}

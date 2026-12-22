@@ -1,0 +1,188 @@
+{
+  "schema_version": "stratum_beta.physics_and_lexicon.v2",
+  "vertical_slug": "industrial_valves_api6d",
+  "pack_semver": "1.0.0",
+  "global_policy_attributes": [
+    "fluid",
+    "temperature_c",
+    "pressure_bar",
+    "nominal_dn",
+    "pressure_class",
+    "fire_safe_cert",
+    "body_material",
+    "seat_material",
+    "end_connection"
+  ],
+  "material_preference_order": [
+    "WCB",
+    "LCB",
+    "CF8",
+    "CF8M",
+    "DUPLEX_F51",
+    "PTFE_SEAT",
+    "PEEK_SEAT"
+  ],
+  "physics_constants": {
+    "standard_atm_pressure_bar": "1.01325",
+    "kelvin_offset": "273.15",
+    "mpa_per_bar": "0.1",
+    "abstention_sentinels": [
+      "SPECIFY",
+      "UNKNOWN",
+      "TBD",
+      "TBC"
+    ],
+    "open_world_sentinels": [
+      "NON-STANDARD",
+      "CUSTOM BODY",
+      "EXOTIC TRIM"
+    ]
+  },
+  "unit_conversions": [
+    {
+      "unit_alias": "bar",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6,
+      "si_dimension_signature": "M1L-1T-2",
+      "si_scale_factor_decimal": "100000",
+      "si_offset_decimal": "0"
+    },
+    {
+      "unit_alias": "barg",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6,
+      "si_dimension_signature": "M1L-1T-2",
+      "si_scale_factor_decimal": "100000",
+      "si_offset_decimal": "0"
+    },
+    {
+      "unit_alias": "psi",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0689476",
+      "post_offset": "0",
+      "quantize_exponent": -6,
+      "si_dimension_signature": "M1L-1T-2",
+      "si_scale_factor_decimal": "6894.76",
+      "si_offset_decimal": "0"
+    }
+  ],
+  "material_nodes": [
+    {
+      "material_code": "WCB",
+      "display_name": "ASTM A216 WCB Carbon Steel",
+      "group_key": "GR_1_1_CARBON_STEEL",
+      "t_min_c": "-29.00",
+      "t_max_c": "425.00"
+    },
+    {
+      "material_code": "CF8M",
+      "display_name": "ASTM A351 CF8M SS316 Cast",
+      "group_key": "GR_2_2_AUSTENITIC_F316",
+      "t_min_c": "-196.00",
+      "t_max_c": "538.00"
+    },
+    {
+      "material_code": "DUPLEX_F51",
+      "display_name": "ASTM A182 F51 Duplex",
+      "group_key": "GR_2_8_DUPLEX",
+      "t_min_c": "-50.00",
+      "t_max_c": "315.00"
+    }
+  ],
+  "fluid_nodes": [
+    {
+      "fluid_key": "NATURAL_GAS",
+      "species_id": "CH4",
+      "aliases": [
+        "NATURAL GAS",
+        "METHANE",
+        "FUEL GAS"
+      ]
+    },
+    {
+      "fluid_key": "SOUR_GAS_H2S",
+      "species_id": "H2S",
+      "aliases": [
+        "SOUR GAS",
+        "H2S",
+        "SOUR SERVICE"
+      ]
+    },
+    {
+      "fluid_key": "CRUDE_OIL",
+      "species_id": "CRUDE",
+      "aliases": [
+        "CRUDE OIL",
+        "HYDROCARBON LIQUID"
+      ]
+    }
+  ],
+  "fluid_compatibility_rules": [
+    {
+      "species_id": "H2S",
+      "material_code": "WCB",
+      "verdict_state": "GUARDED_CONDITIONAL_B",
+      "note": "NACE MR0175 HRC <= 22 required"
+    },
+    {
+      "species_id": "CH4",
+      "material_code": "CF8M",
+      "verdict_state": "COMPATIBLE_A",
+      "note": "API 6D dry gas pipeline compatible"
+    }
+  ],
+  "auto_synonym_policy": {
+    "min_fidelity": "0.85",
+    "max_ambiguity_k": 4
+  },
+  "generic_brochure_headers": {
+    "table_headers": [
+      "NOMINAL SIZE",
+      "PRESSURE CLASS",
+      "FACE TO FACE",
+      "BODY MOC"
+    ]
+  },
+  "surface_rules": [
+    {
+      "rule_id": "VALVE_FULL_BORE",
+      "pattern": "\\bFB\\b",
+      "replacement": "FULL BORE",
+      "ignore_case": true
+    }
+  ],
+  "cross_standard_translations": [
+    {
+      "source_phrase": "CL150",
+      "canonical_target": "CLASS_150",
+      "namespace": "RATING",
+      "register_origin": "ASME_B16_34",
+      "fidelity_alpha": "0.99"
+    }
+  ],
+  "universal_synonyms": [
+    {
+      "phrase": "BALL VALVE",
+      "target": "TRUNNION_BALL",
+      "scope": "FAMILY"
+    }
+  ],
+  "material_upgrade_edges": [
+    {
+      "from_material": "WCB",
+      "to_material": "CF8M",
+      "reason": "CORROSION_UPGRADE"
+    }
+  ],
+  "dataset_sha256": "c99544b2a36bd56ba4a694a2e02d3d35d73cfd0e3df5c017f95aaafab3ea6bfe"
+}

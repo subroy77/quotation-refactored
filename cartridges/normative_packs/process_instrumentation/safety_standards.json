@@ -1,0 +1,2794 @@
+{
+  "schema_version": "stratum_beta.safety_standards.v2",
+  "vertical_slug": "process_instrumentation",
+  "dataset_sha256": "437c09780d8fb1eb34b0dd8392100171ecef1d45f5b147542286354d9e62cc8f",
+  "exact_kgf_cm2_to_bar": "0.980665",
+  "pack_descriptors": [
+    {
+      "pack_code": "PACK_PT_ASME_EN_IAPWS_2024",
+      "domain_label": "Q-SS-05 · P-T & 3-Zone Thermal",
+      "title": "ASME B16.5-2020, EN 1092-1:2018 & Polymer Derating Curves",
+      "bibliographic_citation": "ASME B16.5-2020 Tables 2-1.1/2-2.2; EN 1092-1:2018; ISO 15494 / DVS 2205",
+      "dataset_sha256": "caeb0ee64569541689cbabee3bff7f2bf9b23b21e1929491b403f3ad2a57c27f",
+      "item_count": 11
+    },
+    {
+      "pack_code": "PACK_CORROSION_DECHEMA_NACE_ISO15156_2024",
+      "domain_label": "Q-SS-06 · 5-Role 2D Corrosion",
+      "title": "DECHEMA Corrosion Handbook, NACE MR0175 / ISO 15156 & API RP 751",
+      "bibliographic_citation": "DECHEMA Werkstoff-Tabelle; NACE MR0175/ISO 15156-3; API RP 751; Chlorine Inst. Pamphlet 6",
+      "dataset_sha256": "6805565dfd36e114b2bf43d2af710172adc5fc8f7c737deb5e7fe89f89e9680e",
+      "item_count": 97
+    },
+    {
+      "pack_code": "PACK_FLANGE_PIPE_THREAD_GEOMETRY_2024",
+      "domain_label": "Q-SS-08 · Flange & Bore Clearance",
+      "title": "ASME B16.5, EN 1092-1, BS 10, JIS B2220, ASME B36.10M & NPT/BSP Geometry",
+      "bibliographic_citation": "ASME B16.5-2020; EN 1092-1:2018; ASME B36.10M/B36.19M; ASME B1.20.1; ISO 7-1/228-1",
+      "dataset_sha256": "cd1d5a6476e16b35dd95d64b886f8a39d3f8251bf4dbf517cc7fc780f2fe3f69",
+      "item_count": 40
+    },
+    {
+      "pack_code": "PACK_STATUTORY_IEC60079_IBR_2024",
+      "domain_label": "Q-SS-09 · Statutory KG & IBR",
+      "title": "IEC 60079-0/1/11/14/26 Hazardous Poset, PESO/ATEX/IECEx & IBR 1950",
+      "bibliographic_citation": "IEC 60079 Series; Petroleum Rules 2002 (PESO/CCOE); Directive 2014/34/EU; IBR 1950",
+      "dataset_sha256": "78e60c48fd1c4f464f838d5a342e6500ca78cec47e8b5dabf33307cd55555de5",
+      "item_count": 47
+    }
+  ],
+  "pt_curves": {
+    "ASME_B16_5_150_GR1_1_CS": {
+      "curve_id": "ASME_B16_5_150_GR1_1_CS",
+      "standard_code": "ASME_B16_5_2020",
+      "rating_class_key": "CLASS_150",
+      "material_group_key": "GR_1_1_CARBON_STEEL_A105",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-1.013250",
+      "t_min_c": "-29.00",
+      "t_max_c": "425.00",
+      "knots": [
+        {
+          "temp_c": "-29.00",
+          "p_max_bar_g": "19.600000"
+        },
+        {
+          "temp_c": "38.00",
+          "p_max_bar_g": "19.600000"
+        },
+        {
+          "temp_c": "100.00",
+          "p_max_bar_g": "17.700000"
+        },
+        {
+          "temp_c": "200.00",
+          "p_max_bar_g": "13.800000"
+        },
+        {
+          "temp_c": "300.00",
+          "p_max_bar_g": "10.200000"
+        },
+        {
+          "temp_c": "400.00",
+          "p_max_bar_g": "6.500000"
+        },
+        {
+          "temp_c": "425.00",
+          "p_max_bar_g": "5.500000"
+        }
+      ],
+      "citation": "ASME B16.5-2020 Table 2-1.1 Material Group 1.1 (A105 / WCB) Class 150"
+    },
+    "ASME_B16_5_300_GR1_1_CS": {
+      "curve_id": "ASME_B16_5_300_GR1_1_CS",
+      "standard_code": "ASME_B16_5_2020",
+      "rating_class_key": "CLASS_300",
+      "material_group_key": "GR_1_1_CARBON_STEEL_A105",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-1.013250",
+      "t_min_c": "-29.00",
+      "t_max_c": "425.00",
+      "knots": [
+        {
+          "temp_c": "-29.00",
+          "p_max_bar_g": "51.100000"
+        },
+        {
+          "temp_c": "38.00",
+          "p_max_bar_g": "51.100000"
+        },
+        {
+          "temp_c": "100.00",
+          "p_max_bar_g": "46.600000"
+        },
+        {
+          "temp_c": "200.00",
+          "p_max_bar_g": "43.800000"
+        },
+        {
+          "temp_c": "300.00",
+          "p_max_bar_g": "39.800000"
+        },
+        {
+          "temp_c": "425.00",
+          "p_max_bar_g": "28.800000"
+        }
+      ],
+      "citation": "ASME B16.5-2020 Table 2-1.1 Material Group 1.1 (A105 / WCB) Class 300"
+    },
+    "ASME_B16_5_600_GR1_1_CS": {
+      "curve_id": "ASME_B16_5_600_GR1_1_CS",
+      "standard_code": "ASME_B16_5_2020",
+      "rating_class_key": "CLASS_600",
+      "material_group_key": "GR_1_1_CARBON_STEEL_A105",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-1.013250",
+      "t_min_c": "-29.00",
+      "t_max_c": "425.00",
+      "knots": [
+        {
+          "temp_c": "-29.00",
+          "p_max_bar_g": "102.100000"
+        },
+        {
+          "temp_c": "38.00",
+          "p_max_bar_g": "102.100000"
+        },
+        {
+          "temp_c": "100.00",
+          "p_max_bar_g": "93.200000"
+        },
+        {
+          "temp_c": "200.00",
+          "p_max_bar_g": "87.600000"
+        },
+        {
+          "temp_c": "300.00",
+          "p_max_bar_g": "79.600000"
+        },
+        {
+          "temp_c": "425.00",
+          "p_max_bar_g": "57.500000"
+        }
+      ],
+      "citation": "ASME B16.5-2020 Table 2-1.1 Material Group 1.1 (A105 / WCB) Class 600"
+    },
+    "ASME_B16_5_150_GR2_2_SS316": {
+      "curve_id": "ASME_B16_5_150_GR2_2_SS316",
+      "standard_code": "ASME_B16_5_2020",
+      "rating_class_key": "CLASS_150",
+      "material_group_key": "GR_2_2_AUSTENITIC_F316",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-1.013250",
+      "t_min_c": "-196.00",
+      "t_max_c": "538.00",
+      "knots": [
+        {
+          "temp_c": "-196.00",
+          "p_max_bar_g": "19.000000"
+        },
+        {
+          "temp_c": "38.00",
+          "p_max_bar_g": "19.000000"
+        },
+        {
+          "temp_c": "100.00",
+          "p_max_bar_g": "16.200000"
+        },
+        {
+          "temp_c": "200.00",
+          "p_max_bar_g": "13.700000"
+        },
+        {
+          "temp_c": "300.00",
+          "p_max_bar_g": "12.100000"
+        },
+        {
+          "temp_c": "450.00",
+          "p_max_bar_g": "9.700000"
+        },
+        {
+          "temp_c": "538.00",
+          "p_max_bar_g": "1.400000"
+        }
+      ],
+      "citation": "ASME B16.5-2020 Table 2-2.2 Material Group 2.2 (F316 / CF8M) Class 150"
+    },
+    "ASME_B16_5_300_GR2_2_SS316": {
+      "curve_id": "ASME_B16_5_300_GR2_2_SS316",
+      "standard_code": "ASME_B16_5_2020",
+      "rating_class_key": "CLASS_300",
+      "material_group_key": "GR_2_2_AUSTENITIC_F316",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-1.013250",
+      "t_min_c": "-196.00",
+      "t_max_c": "538.00",
+      "knots": [
+        {
+          "temp_c": "-196.00",
+          "p_max_bar_g": "49.600000"
+        },
+        {
+          "temp_c": "38.00",
+          "p_max_bar_g": "49.600000"
+        },
+        {
+          "temp_c": "100.00",
+          "p_max_bar_g": "42.200000"
+        },
+        {
+          "temp_c": "200.00",
+          "p_max_bar_g": "35.700000"
+        },
+        {
+          "temp_c": "300.00",
+          "p_max_bar_g": "31.600000"
+        },
+        {
+          "temp_c": "450.00",
+          "p_max_bar_g": "27.700000"
+        }
+      ],
+      "citation": "ASME B16.5-2020 Table 2-2.2 Material Group 2.2 (F316 / CF8M) Class 300"
+    },
+    "EN_1092_1_PN16_316L": {
+      "curve_id": "EN_1092_1_PN16_316L",
+      "standard_code": "EN_1092_1_2018",
+      "rating_class_key": "PN_16",
+      "material_group_key": "GR_14E0_316L",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-1.013250",
+      "t_min_c": "-60.00",
+      "t_max_c": "400.00",
+      "knots": [
+        {
+          "temp_c": "-60.00",
+          "p_max_bar_g": "16.000000"
+        },
+        {
+          "temp_c": "20.00",
+          "p_max_bar_g": "16.000000"
+        },
+        {
+          "temp_c": "100.00",
+          "p_max_bar_g": "14.500000"
+        },
+        {
+          "temp_c": "200.00",
+          "p_max_bar_g": "12.200000"
+        },
+        {
+          "temp_c": "300.00",
+          "p_max_bar_g": "11.000000"
+        },
+        {
+          "temp_c": "400.00",
+          "p_max_bar_g": "10.200000"
+        }
+      ],
+      "citation": "EN 1092-1:2018 Annex G Material Group 14E0 (1.4404 / 316L) PN 16"
+    },
+    "POLYMER_PP_ISO15494": {
+      "curve_id": "POLYMER_PP_ISO15494",
+      "standard_code": "ISO_15494_DVS_2205",
+      "rating_class_key": "PN_10_THERMOPLASTIC",
+      "material_group_key": "PP_HOMOPOLYMER",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-0.500000",
+      "t_min_c": "0.00",
+      "t_max_c": "80.00",
+      "knots": [
+        {
+          "temp_c": "0.00",
+          "p_max_bar_g": "10.000000"
+        },
+        {
+          "temp_c": "20.00",
+          "p_max_bar_g": "10.000000"
+        },
+        {
+          "temp_c": "50.00",
+          "p_max_bar_g": "6.000000"
+        },
+        {
+          "temp_c": "70.00",
+          "p_max_bar_g": "3.200000"
+        },
+        {
+          "temp_c": "80.00",
+          "p_max_bar_g": "2.000000"
+        }
+      ],
+      "citation": "ISO 15494 / DVS 2205-1 Polypropylene Homopolymer Thermal Derating Curve"
+    },
+    "POLYMER_PVDF_ISO10931": {
+      "curve_id": "POLYMER_PVDF_ISO10931",
+      "standard_code": "ISO_10931_DVS_2205",
+      "rating_class_key": "PN_16_THERMOPLASTIC",
+      "material_group_key": "PVDF_FLUOROPOLYMER",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-0.800000",
+      "t_min_c": "-20.00",
+      "t_max_c": "120.00",
+      "knots": [
+        {
+          "temp_c": "-20.00",
+          "p_max_bar_g": "16.000000"
+        },
+        {
+          "temp_c": "20.00",
+          "p_max_bar_g": "16.000000"
+        },
+        {
+          "temp_c": "70.00",
+          "p_max_bar_g": "10.000000"
+        },
+        {
+          "temp_c": "100.00",
+          "p_max_bar_g": "6.500000"
+        },
+        {
+          "temp_c": "120.00",
+          "p_max_bar_g": "4.000000"
+        }
+      ],
+      "citation": "ISO 10931 Polyvinylidene Fluoride (PVDF) Pressure-Temperature Derating"
+    }
+  },
+  "chemical_species": {
+    "H2SO4": {
+      "species_id": "H2SO4",
+      "canonical_name": "Sulfuric Acid",
+      "cas_registry_number": "7664-93-9",
+      "regime_flags": [
+        "CONC_OXIDIZING_ACID",
+        "REDUCING_MINERAL_ACID"
+      ]
+    },
+    "HNO3": {
+      "species_id": "HNO3",
+      "canonical_name": "Nitric Acid",
+      "cas_registry_number": "7697-37-2",
+      "regime_flags": [
+        "STRONG_OXIDIZER"
+      ]
+    },
+    "HCL": {
+      "species_id": "HCL",
+      "canonical_name": "Hydrochloric Acid",
+      "cas_registry_number": "7647-01-0",
+      "regime_flags": [
+        "HALIDE_SCC",
+        "REDUCING_MINERAL_ACID"
+      ]
+    },
+    "HF": {
+      "species_id": "HF",
+      "canonical_name": "Hydrofluoric Acid",
+      "cas_registry_number": "7664-39-3",
+      "regime_flags": [
+        "FLUORIDE_SILICA_ETCHANT",
+        "HALIDE_SCC"
+      ]
+    },
+    "NAOH": {
+      "species_id": "NAOH",
+      "canonical_name": "Sodium Hydroxide (Caustic Soda)",
+      "cas_registry_number": "1310-73-2",
+      "regime_flags": [
+        "HOT_CAUSTIC_SILICA_ETCHANT"
+      ]
+    },
+    "WET_CL2": {
+      "species_id": "WET_CL2",
+      "canonical_name": "Wet Chlorine Gas / Chlorinated Brine",
+      "cas_registry_number": "7782-50-5",
+      "regime_flags": [
+        "HALIDE_SCC",
+        "HALOGEN_GAS_PERMEATION",
+        "STRONG_OXIDIZER"
+      ]
+    },
+    "TOLUENE": {
+      "species_id": "TOLUENE",
+      "canonical_name": "Toluene (Aromatic Solvent)",
+      "cas_registry_number": "108-88-3",
+      "regime_flags": [
+        "AROMATIC_HYDROCARBON_SOLVENT"
+      ]
+    },
+    "H2S_SOUR": {
+      "species_id": "H2S_SOUR",
+      "canonical_name": "Sour Hydrocarbon / Wet H2S Service",
+      "cas_registry_number": "7783-06-4",
+      "regime_flags": [
+        "SOUR_SULFIDE_STRESS_CRACKING"
+      ]
+    },
+    "WATER": {
+      "species_id": "WATER",
+      "canonical_name": "Demineralized / Cooling / Potable Water",
+      "cas_registry_number": "7732-18-5",
+      "regime_flags": [
+        "NEUTRAL_AQUEOUS"
+      ]
+    },
+    "BOILER_STEAM": {
+      "species_id": "BOILER_STEAM",
+      "canonical_name": "High-Pressure Boiler Feedwater & Saturated Steam",
+      "cas_registry_number": "7732-18-5",
+      "regime_flags": [
+        "HIGH_TEMP_STEAM_SILICA_LEACH"
+      ]
+    },
+    "DIESEL": {
+      "species_id": "DIESEL",
+      "canonical_name": "Diesel / Light Fuel Oil",
+      "cas_registry_number": "68334-30-5",
+      "regime_flags": [
+        "ALIPHATIC_HYDROCARBON"
+      ]
+    }
+  },
+  "isocorrosion_bands": [
+    {
+      "band_id": "B_H2SO4_CS_DILUTE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "CS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "92.99",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "RAPID_HYDROGEN_ACID_DISSOLUTION",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA Sulfuric Acid Table CS"
+    },
+    {
+      "band_id": "B_H2SO4_CS_CONC_AMB",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "CS",
+      "conc_min_pct": "93.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-10",
+      "t_max_c": "40",
+      "verdict_state": "GUARDED_CONDITIONAL_B",
+      "degradation_mechanism": "IRON_SULFATE_FILM_VELOCITY_SENSITIVE",
+      "guard_code": "MAX_VELOCITY_0_9_MPS",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "NACE SP0294 Conc H2SO4"
+    },
+    {
+      "band_id": "B_H2SO4_CS_CONC_HOT",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "CS",
+      "conc_min_pct": "93.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "40.01",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "PASSIVE_SULFATE_FILM_STRIPPING",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "NACE SP0294 >40C"
+    },
+    {
+      "band_id": "B_H2SO4_SS316_MID",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "SS316",
+      "conc_min_pct": "5.01",
+      "conc_max_pct": "92.99",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "ACTIVE_REDUCING_ACID_DISSOLUTION_GT_1MM_YR",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA H2SO4 Isocorrosion >1.0 mm/yr"
+    },
+    {
+      "band_id": "B_H2SO4_SS316_DIL",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "SS316",
+      "conc_min_pct": "0",
+      "conc_max_pct": "5.00",
+      "t_min_c": "0",
+      "t_max_c": "35",
+      "verdict_state": "GUARDED_CONDITIONAL_B",
+      "degradation_mechanism": "LOW_CONC_AERATION_DEPENDENT",
+      "guard_code": "AERATION_FREE_ONLY",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA H2SO4 0-5%"
+    },
+    {
+      "band_id": "B_H2SO4_SS316_CONC",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "SS316",
+      "conc_min_pct": "93.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "0",
+      "t_max_c": "45",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PASSIVE_CONCENTRATED_ACID",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA H2SO4 >=93% <=45C"
+    },
+    {
+      "band_id": "B_H2SO4_SS316_CONC_HOT",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "SS316",
+      "conc_min_pct": "93.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "45.01",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "HIGH_TEMP_CONC_ACID_ATTACK",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA H2SO4 >=93% >45C"
+    },
+    {
+      "band_id": "B_H2SO4_SS316L_MID",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "SS316L",
+      "conc_min_pct": "5.01",
+      "conc_max_pct": "92.99",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "ACTIVE_REDUCING_ACID_DISSOLUTION_GT_1MM_YR",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA H2SO4 Isocorrosion >1.0 mm/yr"
+    },
+    {
+      "band_id": "B_H2SO4_SS316L_CONC",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "SS316L",
+      "conc_min_pct": "93.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "0",
+      "t_max_c": "45",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PASSIVE_CONCENTRATED_ACID",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA H2SO4 >=93% <=45C"
+    },
+    {
+      "band_id": "B_H2SO4_PP_DILUTE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "PP",
+      "conc_min_pct": "0",
+      "conc_max_pct": "80.00",
+      "t_min_c": "0",
+      "t_max_c": "70",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "INERT_POLYOLEFIN_DILUTE_ACID",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DVS 2205 / DECHEMA PP H2SO4 <=80%"
+    },
+    {
+      "band_id": "B_H2SO4_PP_CONC_COOL",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "PP",
+      "conc_min_pct": "80.01",
+      "conc_max_pct": "96.00",
+      "t_min_c": "0",
+      "t_max_c": "40",
+      "verdict_state": "GUARDED_CONDITIONAL_B",
+      "degradation_mechanism": "SLOW_SURFACE_OXIDATION",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PP 80-96% <=40C"
+    },
+    {
+      "band_id": "B_H2SO4_PP_CONC_CHAR",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "PP",
+      "conc_min_pct": "80.01",
+      "conc_max_pct": "100.00",
+      "t_min_c": "40.01",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "OXIDIZING_SULFONATION_CHARRING",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PP 98% H2SO4 Charring >40C"
+    },
+    {
+      "band_id": "B_H2SO4_PVDF",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "PVDF",
+      "conc_min_pct": "0",
+      "conc_max_pct": "98.00",
+      "t_min_c": "-20",
+      "t_max_c": "100",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "FLUOROPOLYMER_RESISTANT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PVDF H2SO4"
+    },
+    {
+      "band_id": "B_H2SO4_PTFE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "PTFE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-50",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PERFLUORO_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PTFE H2SO4"
+    },
+    {
+      "band_id": "B_H2SO4_C276",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "HASTELLOY_C276",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-40",
+      "t_max_c": "110",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "NI_MO_CR_PASSIVE",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "ISO 21457 Alloy C-276 H2SO4"
+    },
+    {
+      "band_id": "B_H2SO4_GLASS",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "SILICATE_ACID_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DIN 7080 Borosilicate Acid"
+    },
+    {
+      "band_id": "B_H2SO4_FKM",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "FKM_VITON",
+      "conc_min_pct": "0",
+      "conc_max_pct": "98.00",
+      "t_min_c": "-15",
+      "t_max_c": "120",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "FLUOROELASTOMER_ACID_RESISTANT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "ISO 1629 FKM Acid"
+    },
+    {
+      "band_id": "B_H2SO4_NBR_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2SO4",
+      "material_code": "NBR_BUNA",
+      "conc_min_pct": "10.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "120",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "NITRILE_ACID_EMBRITTLEMENT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "ISO 1629 NBR H2SO4 Veto"
+    },
+    {
+      "band_id": "B_HNO3_CS_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HNO3",
+      "material_code": "CS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "RAPID_NOX_DISSOLUTION",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA HNO3 Carbon Steel"
+    },
+    {
+      "band_id": "B_HNO3_PP_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HNO3",
+      "material_code": "PP",
+      "conc_min_pct": "10.01",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-10",
+      "t_max_c": "120",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "OXIDATIVE_POLYMER_CHAIN_SCISSION",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA HNO3 Polypropylene Veto"
+    },
+    {
+      "band_id": "B_HNO3_SS316",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HNO3",
+      "material_code": "SS316",
+      "conc_min_pct": "0",
+      "conc_max_pct": "65.00",
+      "t_min_c": "-20",
+      "t_max_c": "75",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "OXIDIZING_CHROMIUM_PASSIVATION",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA HNO3 Austenitic 316"
+    },
+    {
+      "band_id": "B_HNO3_SS316L",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HNO3",
+      "material_code": "SS316L",
+      "conc_min_pct": "0",
+      "conc_max_pct": "68.00",
+      "t_min_c": "-20",
+      "t_max_c": "85",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "LOW_CARBON_INTERGRANULAR_RESISTANT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA HNO3 316L"
+    },
+    {
+      "band_id": "B_HNO3_PVDF",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HNO3",
+      "material_code": "PVDF",
+      "conc_min_pct": "0",
+      "conc_max_pct": "65.00",
+      "t_min_c": "-20",
+      "t_max_c": "80",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "FLUOROPOLYMER_HNO3",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PVDF HNO3"
+    },
+    {
+      "band_id": "B_HNO3_PTFE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HNO3",
+      "material_code": "PTFE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-50",
+      "t_max_c": "180",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PERFLUORO_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PTFE HNO3"
+    },
+    {
+      "band_id": "B_HNO3_GLASS",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HNO3",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "SILICATE_ACID_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DIN 7080 Borosilicate"
+    },
+    {
+      "band_id": "B_HNO3_FKM",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HNO3",
+      "material_code": "FKM_VITON",
+      "conc_min_pct": "0",
+      "conc_max_pct": "65.00",
+      "t_min_c": "-10",
+      "t_max_c": "80",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "FLUOROELASTOMER_OXIDIZER_OK",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA FKM HNO3"
+    },
+    {
+      "band_id": "B_HF_GLASS_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "0.01",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-40",
+      "t_max_c": "250",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "SILICON_TETRAFLUORIDE_GLASS_DISSOLUTION",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA HF Silicate Glass Veto"
+    },
+    {
+      "band_id": "B_HF_MICA_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "MICA_ALUMINOSILICATE",
+      "conc_min_pct": "0.01",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-40",
+      "t_max_c": "350",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "FLUORIDE_SILICATE_LATTICE_ATTACK",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "IEC 60371 / DECHEMA HF Mica Veto"
+    },
+    {
+      "band_id": "B_HF_SS316_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "SS316",
+      "conc_min_pct": "0.10",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "FLUORIDE_ACTIVE_PITTING_AND_SCC",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "NACE SP0403 HF Austenitic Veto"
+    },
+    {
+      "band_id": "B_HF_CS_DIL_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "CS",
+      "conc_min_pct": "0.10",
+      "conc_max_pct": "69.99",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "DILUTE_HF_HYDROGEN_BLISTERING",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "API RP 751 HF Carbon Steel"
+    },
+    {
+      "band_id": "B_HF_PCTFE_OK",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "PCTFE_FLUOROSHIELD",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-40",
+      "t_max_c": "120",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "NON_SILICATE_FLUOROPOLYMER_SHIELD",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "API RP 751 PCTFE Non-Glass Gauge Shield"
+    },
+    {
+      "band_id": "B_HF_MONEL400",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "MONEL_400",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-40",
+      "t_max_c": "120",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "NI_CU_FLUORIDE_RESISTANT_OXYGEN_FREE",
+      "guard_code": "OXYGEN_FREE_REQUIRED",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "API RP 751 Alloy 400 HF"
+    },
+    {
+      "band_id": "B_HF_C276",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "HASTELLOY_C276",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-40",
+      "t_max_c": "100",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "NI_MO_CR_FLUORIDE_RESISTANT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA Alloy C-276 HF"
+    },
+    {
+      "band_id": "B_HF_PP",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "PP",
+      "conc_min_pct": "0",
+      "conc_max_pct": "50.00",
+      "t_min_c": "0",
+      "t_max_c": "60",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "POLYOLEFIN_DILUTE_HF",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PP HF <=50%"
+    },
+    {
+      "band_id": "B_HF_PTFE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "PTFE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-50",
+      "t_max_c": "180",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PERFLUORO_FLUORIDE_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PTFE HF"
+    },
+    {
+      "band_id": "B_HF_FFKM",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HF",
+      "material_code": "FFKM_PERFLUORO",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "180",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PERFLUOROELASTOMER_HF",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA FFKM HF"
+    },
+    {
+      "band_id": "B_HCL_CS_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HCL",
+      "material_code": "CS",
+      "conc_min_pct": "0.01",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "HYDROCHLORIC_RAPID_DISSOLUTION",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA HCl CS"
+    },
+    {
+      "band_id": "B_HCL_SS316_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HCL",
+      "material_code": "SS316",
+      "conc_min_pct": "0.05",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "CHLORIDE_PITTING_AND_SCC",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA HCl Austenitic SS"
+    },
+    {
+      "band_id": "B_HCL_SS316L_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HCL",
+      "material_code": "SS316L",
+      "conc_min_pct": "0.05",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "CHLORIDE_PITTING_AND_SCC",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA HCl Austenitic SS"
+    },
+    {
+      "band_id": "B_HCL_PP",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HCL",
+      "material_code": "PP",
+      "conc_min_pct": "0",
+      "conc_max_pct": "37.00",
+      "t_min_c": "0",
+      "t_max_c": "70",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "POLYOLEFIN_HCL_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DVS 2205 PP HCl"
+    },
+    {
+      "band_id": "B_HCL_PVDF",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HCL",
+      "material_code": "PVDF",
+      "conc_min_pct": "0",
+      "conc_max_pct": "37.00",
+      "t_min_c": "-20",
+      "t_max_c": "110",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "FLUOROPOLYMER_HCL_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "ISO 10931 PVDF HCl"
+    },
+    {
+      "band_id": "B_HCL_PTFE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HCL",
+      "material_code": "PTFE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-50",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PERFLUORO_HCL_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PTFE HCl"
+    },
+    {
+      "band_id": "B_HCL_GLASS",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HCL",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "SILICATE_HCL_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DIN 7080 Borosilicate"
+    },
+    {
+      "band_id": "B_HCL_FKM",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "HCL",
+      "material_code": "FKM_VITON",
+      "conc_min_pct": "0",
+      "conc_max_pct": "37.00",
+      "t_min_c": "-15",
+      "t_max_c": "100",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "FLUOROELASTOMER_HCL",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA FKM HCl"
+    },
+    {
+      "band_id": "B_NAOH_GLASS_HOT_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "NAOH",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "5.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "60.00",
+      "t_max_c": "250",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "HOT_CAUSTIC_SILICATE_GLASS_ETCHING",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DIN 7080 / DECHEMA Hot NaOH Glass Etch"
+    },
+    {
+      "band_id": "B_NAOH_GLASS_COOL",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "NAOH",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "50.00",
+      "t_min_c": "0",
+      "t_max_c": "59.99",
+      "verdict_state": "GUARDED_CONDITIONAL_B",
+      "degradation_mechanism": "SLOW_ALKALINE_GLASS_THINNING",
+      "guard_code": "RECOMMEND_MICA_SHIELD",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DIN 7080 NaOH <60C"
+    },
+    {
+      "band_id": "B_NAOH_MICA_OK",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "NAOH",
+      "material_code": "MICA_ALUMINOSILICATE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "50.00",
+      "t_min_c": "0",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "MICA_SHIELD_ALKALI_BARRIER",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "IEC 60371 Muscovite Mica Shield"
+    },
+    {
+      "band_id": "B_NAOH_SS316",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "NAOH",
+      "material_code": "SS316",
+      "conc_min_pct": "0",
+      "conc_max_pct": "50.00",
+      "t_min_c": "0",
+      "t_max_c": "95",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "ALKALINE_PASSIVE_AUSTENITIC",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA NaOH 316 <=95C"
+    },
+    {
+      "band_id": "B_NAOH_PP",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "NAOH",
+      "material_code": "PP",
+      "conc_min_pct": "0",
+      "conc_max_pct": "50.00",
+      "t_min_c": "0",
+      "t_max_c": "70",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "POLYOLEFIN_ALKALI_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PP NaOH"
+    },
+    {
+      "band_id": "B_NAOH_PTFE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "NAOH",
+      "material_code": "PTFE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-40",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PERFLUORO_ALKALI_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PTFE NaOH"
+    },
+    {
+      "band_id": "B_NAOH_EPDM",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "NAOH",
+      "material_code": "EPDM",
+      "conc_min_pct": "0",
+      "conc_max_pct": "50.00",
+      "t_min_c": "-20",
+      "t_max_c": "100",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "EPDM_CAUSTIC_RESISTANT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA EPDM NaOH"
+    },
+    {
+      "band_id": "B_NAOH_FKM_HOT_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "NAOH",
+      "material_code": "FKM_VITON",
+      "conc_min_pct": "10.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "50.00",
+      "t_max_c": "200",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "CAUSTIC_DEHYDROFLUORINATION_CRACKING",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA FKM Hot Caustic Veto"
+    },
+    {
+      "band_id": "B_WETCL2_CS_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WET_CL2",
+      "material_code": "CS",
+      "conc_min_pct": "0.01",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "FERRIC_CHLORIDE_RAPID_CORROSION",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "Chlorine Institute Pamphlet 6 CS Veto"
+    },
+    {
+      "band_id": "B_WETCL2_SS316_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WET_CL2",
+      "material_code": "SS316",
+      "conc_min_pct": "0.01",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "150",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "WET_CHLORINE_PITTING_AND_SCC",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "Chlorine Institute Pamphlet 6 316 Veto"
+    },
+    {
+      "band_id": "B_WETCL2_PTFE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WET_CL2",
+      "material_code": "PTFE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-40",
+      "t_max_c": "150",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "BULK_PTFE_CHLORINE_RESISTANT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "Chlorine Institute Heavy Liner >=1.5mm"
+    },
+    {
+      "band_id": "B_WETCL2_PVDF",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WET_CL2",
+      "material_code": "PVDF",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "100",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "SOLID_PVDF_WET_CL2_RESISTANT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "Chlorine Institute PVDF"
+    },
+    {
+      "band_id": "B_WETCL2_C276",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WET_CL2",
+      "material_code": "HASTELLOY_C276",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "90",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "ALLOY_C276_WET_CL2_RESISTANT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "Chlorine Institute Alloy C-276"
+    },
+    {
+      "band_id": "B_TOLUENE_PP_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "TOLUENE",
+      "material_code": "PP",
+      "conc_min_pct": "1.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-10",
+      "t_max_c": "120",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "AROMATIC_SOLVENT_SWELLING_SOFTENING",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA Toluene Polypropylene Veto"
+    },
+    {
+      "band_id": "B_TOLUENE_EPDM_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "TOLUENE",
+      "material_code": "EPDM",
+      "conc_min_pct": "1.00",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "120",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "HYDROCARBON_ELASTOMER_SWELLING",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA EPDM Toluene Veto"
+    },
+    {
+      "band_id": "B_TOLUENE_CS",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "TOLUENE",
+      "material_code": "CS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-29",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "NON_CORROSIVE_HYDROCARBON",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA Toluene CS"
+    },
+    {
+      "band_id": "B_TOLUENE_SS316",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "TOLUENE",
+      "material_code": "SS316",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-50",
+      "t_max_c": "250",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "AUSTENITIC_SOLVENT_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA Toluene 316"
+    },
+    {
+      "band_id": "B_TOLUENE_SS316L",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "TOLUENE",
+      "material_code": "SS316L",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-50",
+      "t_max_c": "250",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "AUSTENITIC_SOLVENT_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA Toluene 316L"
+    },
+    {
+      "band_id": "B_TOLUENE_PTFE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "TOLUENE",
+      "material_code": "PTFE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-50",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PERFLUORO_SOLVENT_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PTFE Toluene"
+    },
+    {
+      "band_id": "B_TOLUENE_FKM",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "TOLUENE",
+      "material_code": "FKM_VITON",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-15",
+      "t_max_c": "150",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "FKM_AROMATIC_RESISTANT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA FKM Toluene"
+    },
+    {
+      "band_id": "B_TOLUENE_GLASS",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "TOLUENE",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "GLASS_SOLVENT_INERT",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DIN 7080 Borosilicate"
+    },
+    {
+      "band_id": "B_H2S_SS316_STD",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2S_SOUR",
+      "material_code": "SS316",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "60",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "NON_SOUR_BELOW_0_3_KPA_ONLY",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": "0.3000",
+      "citation_ref": "NACE MR0175 / ISO 15156-3"
+    },
+    {
+      "band_id": "B_H2S_SS316L_NACE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2S_SOUR",
+      "material_code": "SS316L_NACE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-20",
+      "t_max_c": "60",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "SOLUTION_ANNEALED_HRC_LE_22_NACE",
+      "guard_code": "NACE_MR0175_CERT_HRC22",
+      "max_halide_ppm": "50.00",
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "NACE MR0175 / ISO 15156-3 Table A.2"
+    },
+    {
+      "band_id": "B_H2S_C276",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2S_SOUR",
+      "material_code": "HASTELLOY_C276",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-40",
+      "t_max_c": "150",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "SOUR_HALIDE_IMMUNE_NI_MO_CR",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "NACE MR0175 / ISO 15156-3 Alloy C-276"
+    },
+    {
+      "band_id": "B_WATER_CS",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WATER",
+      "material_code": "CS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "0",
+      "t_max_c": "100",
+      "verdict_state": "GUARDED_CONDITIONAL_B",
+      "degradation_mechanism": "GENERAL_OXYGEN_RUSTING",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA Water CS"
+    },
+    {
+      "band_id": "B_WATER_SS316",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WATER",
+      "material_code": "SS316",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "0",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PASSIVE_AQUEOUS",
+      "guard_code": "NONE",
+      "max_halide_ppm": "1000.00",
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA Water 316"
+    },
+    {
+      "band_id": "B_WATER_PP",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WATER",
+      "material_code": "PP",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "0",
+      "t_max_c": "80",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "POLYOLEFIN_WATER",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DVS 2205 PP"
+    },
+    {
+      "band_id": "B_WATER_PTFE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WATER",
+      "material_code": "PTFE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "0",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "PERFLUORO_WATER",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA PTFE"
+    },
+    {
+      "band_id": "B_WATER_GLASS",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WATER",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "0",
+      "t_max_c": "200",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "DIN_7080_WATER",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DIN 7080"
+    },
+    {
+      "band_id": "B_WATER_FKM",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "WATER",
+      "material_code": "FKM_VITON",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "0",
+      "t_max_c": "120",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "FKM_WATER",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DECHEMA FKM"
+    },
+    {
+      "band_id": "B_STEAM_GLASS_BARE_VETO",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "BOILER_STEAM",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "215.01",
+      "t_max_c": "350",
+      "verdict_state": "INCOMPATIBLE_VETO",
+      "degradation_mechanism": "HIGH_PRESSURE_STEAM_SILICA_DISSOLUTION",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "BS EN 12953 / DIN 7080 >20 bar Steam"
+    },
+    {
+      "band_id": "B_STEAM_GLASS_LOW",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "BOILER_STEAM",
+      "material_code": "BOROSILICATE_GLASS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "100.00",
+      "t_max_c": "215.00",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "SATURATED_STEAM_LE_20_BAR",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "DIN 7080 <=215C"
+    },
+    {
+      "band_id": "B_STEAM_MICA_OK",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "BOILER_STEAM",
+      "material_code": "MICA_ALUMINOSILICATE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "100.00",
+      "t_max_c": "350",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "IEC_60371_MICA_STEAM_SHIELD",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "IEC 60371 Grade V-1 Muscovite Mica"
+    },
+    {
+      "band_id": "B_STEAM_CS",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "BOILER_STEAM",
+      "material_code": "CS",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "100.00",
+      "t_max_c": "350",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "FORGED_BOILER_CARBON_STEEL",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "ASME SA-105 Boiler Steam"
+    },
+    {
+      "band_id": "B_STEAM_SS316",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "BOILER_STEAM",
+      "material_code": "SS316",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "100.00",
+      "t_max_c": "350",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "AUSTENITIC_STEAM_TRIM",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "ASME SA-182 F316"
+    },
+    {
+      "band_id": "B_STEAM_GRAPHITE",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "BOILER_STEAM",
+      "material_code": "FLEXIBLE_GRAPHITE",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100.00",
+      "t_min_c": "-50",
+      "t_max_c": "450",
+      "verdict_state": "COMPATIBLE_A",
+      "degradation_mechanism": "EXFOLIATED_GRAPHITE_STEAM_GASKET",
+      "guard_code": "NONE",
+      "max_halide_ppm": null,
+      "max_h2s_partial_kpa": null,
+      "citation_ref": "ASME B16.20 Spiral Wound Graphite"
+    }
+  ],
+  "shield_rules": {
+    "IEC_60371_MICA_SHIELD": {
+      "shield_code": "IEC_60371_MICA_SHIELD",
+      "substituted_material_code": "MICA_ALUMINOSILICATE",
+      "bypassed_by_regime_tags": [
+        "FLUORIDE_SILICA_ETCHANT"
+      ],
+      "description": "Muscovite mica sight-glass shield protecting borosilicate from hot steam/caustic (dissolved by HF fluorides!)."
+    },
+    "PCTFE_KEL_F_SHIELD": {
+      "shield_code": "PCTFE_KEL_F_SHIELD",
+      "substituted_material_code": "PCTFE_FLUOROSHIELD",
+      "bypassed_by_regime_tags": [],
+      "description": "Non-silicate polychlorotrifluoroethylene (PCTFE / Kel-F) sight-glass shield for hydrofluoric acid service."
+    }
+  },
+  "permeation_policies": [
+    {
+      "policy_id": "PERM_HALOGEN_FLUOROPOLYMER_1_5MM",
+      "permeating_regime_tag": "HALOGEN_GAS_PERMEATION",
+      "lined_material_tags": [
+        "FEP",
+        "PFA",
+        "PTFE"
+      ],
+      "min_barrier_thickness_mm": "1.50",
+      "onset_temp_c": "40.00",
+      "degradation_mechanism": "THIN_FLUOROPOLYMER_GAS_PERMEATION_SUBSTRATE_BLISTER",
+      "guard_code": "REQUIRES_HEAVY_ISOSTATIC_LINER_GE_2_5MM_OR_SOLID_ALLOY"
+    }
+  ],
+  "upgrade_edges": [
+    {
+      "wetted_role": "*",
+      "from_material_code": "CS",
+      "to_material_code": "SS316",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [
+        "HALIDE_SCC"
+      ],
+      "step_cost_proxy_rank": 1
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "CS",
+      "to_material_code": "SS316L",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [
+        "HALIDE_SCC"
+      ],
+      "step_cost_proxy_rank": 2
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "CS",
+      "to_material_code": "PP",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [
+        "AROMATIC_HYDROCARBON_SOLVENT",
+        "CONC_OXIDIZING_ACID",
+        "STRONG_OXIDIZER"
+      ],
+      "step_cost_proxy_rank": 2
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "SS316",
+      "to_material_code": "SS316L",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [
+        "HALIDE_SCC"
+      ],
+      "step_cost_proxy_rank": 1
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "SS316",
+      "to_material_code": "PP",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [
+        "AROMATIC_HYDROCARBON_SOLVENT",
+        "STRONG_OXIDIZER"
+      ],
+      "step_cost_proxy_rank": 2
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "SS316",
+      "to_material_code": "PVDF",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [
+        "AROMATIC_HYDROCARBON_SOLVENT"
+      ],
+      "step_cost_proxy_rank": 3
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "SS316",
+      "to_material_code": "PTFE",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [],
+      "step_cost_proxy_rank": 4
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "SS316",
+      "to_material_code": "MONEL_400",
+      "allowed_regime_flags": [
+        "FLUORIDE_SILICA_ETCHANT"
+      ],
+      "forbidden_regime_flags": [],
+      "step_cost_proxy_rank": 5
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "SS316",
+      "to_material_code": "HASTELLOY_C276",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [],
+      "step_cost_proxy_rank": 6
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "PP",
+      "to_material_code": "SS316L",
+      "allowed_regime_flags": [
+        "AROMATIC_HYDROCARBON_SOLVENT",
+        "STRONG_OXIDIZER"
+      ],
+      "forbidden_regime_flags": [],
+      "step_cost_proxy_rank": 2
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "PP",
+      "to_material_code": "PVDF",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [
+        "AROMATIC_HYDROCARBON_SOLVENT"
+      ],
+      "step_cost_proxy_rank": 2
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "PP",
+      "to_material_code": "PTFE",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [],
+      "step_cost_proxy_rank": 3
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "BOROSILICATE_GLASS",
+      "to_material_code": "PCTFE_FLUOROSHIELD",
+      "allowed_regime_flags": [
+        "FLUORIDE_SILICA_ETCHANT"
+      ],
+      "forbidden_regime_flags": [],
+      "step_cost_proxy_rank": 2
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "BOROSILICATE_GLASS",
+      "to_material_code": "MICA_ALUMINOSILICATE",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [
+        "FLUORIDE_SILICA_ETCHANT"
+      ],
+      "step_cost_proxy_rank": 1
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "NBR_BUNA",
+      "to_material_code": "FKM_VITON",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [],
+      "step_cost_proxy_rank": 1
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "FKM_VITON",
+      "to_material_code": "EPDM",
+      "allowed_regime_flags": [
+        "HOT_CAUSTIC_SILICA_ETCHANT"
+      ],
+      "forbidden_regime_flags": [],
+      "step_cost_proxy_rank": 1
+    },
+    {
+      "wetted_role": "*",
+      "from_material_code": "FKM_VITON",
+      "to_material_code": "PTFE",
+      "allowed_regime_flags": [],
+      "forbidden_regime_flags": [],
+      "step_cost_proxy_rank": 2
+    }
+  ],
+  "clearance_policy": {
+    "default_weld_bead_radial_mm": "1.00",
+    "default_min_radial_clearance_mm": "2.00",
+    "brittle_flange_materials": [
+      "CPVC",
+      "FRP",
+      "PP",
+      "PTFE_SOLID",
+      "PVC",
+      "PVDF"
+    ]
+  },
+  "flange_drillings": [
+    {
+      "norm_standard": "ASME_B16_5",
+      "nominal_dn": 25,
+      "nps_label": "1\"",
+      "rating_or_table_code": "CLASS_150",
+      "default_facing": "RF",
+      "flange_od_mm": "108.00",
+      "pcd_mm": "79.40",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "15.90",
+      "flange_thickness_mm": "14.20",
+      "raised_face_height_mm": "2.00",
+      "rtj_ring_number": null,
+      "citation": "ASME B16.5-2020 Table 8 NPS 1 Cl 150"
+    },
+    {
+      "norm_standard": "ASME_B16_5",
+      "nominal_dn": 40,
+      "nps_label": "1-1/2\"",
+      "rating_or_table_code": "CLASS_150",
+      "default_facing": "RF",
+      "flange_od_mm": "127.00",
+      "pcd_mm": "98.40",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "15.90",
+      "flange_thickness_mm": "17.50",
+      "raised_face_height_mm": "2.00",
+      "rtj_ring_number": null,
+      "citation": "ASME B16.5-2020 Table 8 NPS 1.5 Cl 150"
+    },
+    {
+      "norm_standard": "ASME_B16_5",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "rating_or_table_code": "CLASS_150",
+      "default_facing": "RF",
+      "flange_od_mm": "152.40",
+      "pcd_mm": "120.65",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "19.05",
+      "flange_thickness_mm": "19.05",
+      "raised_face_height_mm": "2.00",
+      "rtj_ring_number": null,
+      "citation": "ASME B16.5-2020 Table 8 NPS 2 Cl 150"
+    },
+    {
+      "norm_standard": "ASME_B16_5",
+      "nominal_dn": 80,
+      "nps_label": "3\"",
+      "rating_or_table_code": "CLASS_150",
+      "default_facing": "RF",
+      "flange_od_mm": "190.50",
+      "pcd_mm": "152.40",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "19.05",
+      "flange_thickness_mm": "23.80",
+      "raised_face_height_mm": "2.00",
+      "rtj_ring_number": null,
+      "citation": "ASME B16.5-2020 Table 8 NPS 3 Cl 150"
+    },
+    {
+      "norm_standard": "ASME_B16_5",
+      "nominal_dn": 100,
+      "nps_label": "4\"",
+      "rating_or_table_code": "CLASS_150",
+      "default_facing": "RF",
+      "flange_od_mm": "228.60",
+      "pcd_mm": "190.50",
+      "bolt_count": 8,
+      "bolt_hole_dia_mm": "19.05",
+      "flange_thickness_mm": "23.80",
+      "raised_face_height_mm": "2.00",
+      "rtj_ring_number": null,
+      "citation": "ASME B16.5-2020 Table 8 NPS 4 Cl 150"
+    },
+    {
+      "norm_standard": "ASME_B16_5",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "rating_or_table_code": "CLASS_300",
+      "default_facing": "RF",
+      "flange_od_mm": "165.10",
+      "pcd_mm": "127.00",
+      "bolt_count": 8,
+      "bolt_hole_dia_mm": "19.05",
+      "flange_thickness_mm": "22.30",
+      "raised_face_height_mm": "2.00",
+      "rtj_ring_number": null,
+      "citation": "ASME B16.5-2020 Table 11 NPS 2 Cl 300"
+    },
+    {
+      "norm_standard": "ASME_B16_5",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "rating_or_table_code": "CLASS_600",
+      "default_facing": "RTJ",
+      "flange_od_mm": "165.10",
+      "pcd_mm": "127.00",
+      "bolt_count": 8,
+      "bolt_hole_dia_mm": "19.05",
+      "flange_thickness_mm": "25.40",
+      "raised_face_height_mm": "6.35",
+      "rtj_ring_number": "R23",
+      "citation": "ASME B16.5-2020 Table 14 NPS 2 Cl 600 RTJ"
+    },
+    {
+      "norm_standard": "EN_1092_1",
+      "nominal_dn": 25,
+      "nps_label": "DN25",
+      "rating_or_table_code": "PN_16",
+      "default_facing": "RF",
+      "flange_od_mm": "115.00",
+      "pcd_mm": "85.00",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "14.00",
+      "flange_thickness_mm": "18.00",
+      "raised_face_height_mm": "2.00",
+      "rtj_ring_number": null,
+      "citation": "EN 1092-1:2018 Table 13 DN 25 PN 16"
+    },
+    {
+      "norm_standard": "EN_1092_1",
+      "nominal_dn": 40,
+      "nps_label": "DN40",
+      "rating_or_table_code": "PN_16",
+      "default_facing": "RF",
+      "flange_od_mm": "150.00",
+      "pcd_mm": "110.00",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "18.00",
+      "flange_thickness_mm": "18.00",
+      "raised_face_height_mm": "3.00",
+      "rtj_ring_number": null,
+      "citation": "EN 1092-1:2018 Table 13 DN 40 PN 16"
+    },
+    {
+      "norm_standard": "EN_1092_1",
+      "nominal_dn": 50,
+      "nps_label": "DN50",
+      "rating_or_table_code": "PN_16",
+      "default_facing": "RF",
+      "flange_od_mm": "165.00",
+      "pcd_mm": "125.00",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "18.00",
+      "flange_thickness_mm": "20.00",
+      "raised_face_height_mm": "3.00",
+      "rtj_ring_number": null,
+      "citation": "EN 1092-1:2018 Table 13 DN 50 PN 16"
+    },
+    {
+      "norm_standard": "EN_1092_1",
+      "nominal_dn": 80,
+      "nps_label": "DN80",
+      "rating_or_table_code": "PN_16",
+      "default_facing": "RF",
+      "flange_od_mm": "200.00",
+      "pcd_mm": "160.00",
+      "bolt_count": 8,
+      "bolt_hole_dia_mm": "18.00",
+      "flange_thickness_mm": "20.00",
+      "raised_face_height_mm": "3.00",
+      "rtj_ring_number": null,
+      "citation": "EN 1092-1:2018 Table 13 DN 80 PN 16"
+    },
+    {
+      "norm_standard": "EN_1092_1",
+      "nominal_dn": 50,
+      "nps_label": "DN50",
+      "rating_or_table_code": "PN_40",
+      "default_facing": "RF",
+      "flange_od_mm": "165.00",
+      "pcd_mm": "125.00",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "18.00",
+      "flange_thickness_mm": "20.00",
+      "raised_face_height_mm": "3.00",
+      "rtj_ring_number": null,
+      "citation": "EN 1092-1:2018 Table 15 DN 50 PN 40"
+    },
+    {
+      "norm_standard": "BS_10",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "rating_or_table_code": "TABLE_E",
+      "default_facing": "FF",
+      "flange_od_mm": "152.40",
+      "pcd_mm": "114.30",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "17.50",
+      "flange_thickness_mm": "12.70",
+      "raised_face_height_mm": "0.00",
+      "rtj_ring_number": null,
+      "citation": "BS 10:1962 Table E 2 in"
+    },
+    {
+      "norm_standard": "JIS_B2220",
+      "nominal_dn": 50,
+      "nps_label": "50A",
+      "rating_or_table_code": "JIS_10K",
+      "default_facing": "RF",
+      "flange_od_mm": "155.00",
+      "pcd_mm": "120.00",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "19.00",
+      "flange_thickness_mm": "16.00",
+      "raised_face_height_mm": "2.00",
+      "rtj_ring_number": null,
+      "citation": "JIS B 2220:2012 10K 50A"
+    }
+  ],
+  "pipe_schedules": [
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 25,
+      "nps_label": "1\"",
+      "schedule_code": "SCH_40",
+      "pipe_od_mm": "33.40",
+      "wall_thickness_mm": "3.38",
+      "nominal_bore_id_mm": "26.64",
+      "citation": "ASME B36.10M-2018 NPS 1 Sch 40"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 25,
+      "nps_label": "1\"",
+      "schedule_code": "SCH_80",
+      "pipe_od_mm": "33.40",
+      "wall_thickness_mm": "4.55",
+      "nominal_bore_id_mm": "24.30",
+      "citation": "ASME B36.10M-2018 NPS 1 Sch 80"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 40,
+      "nps_label": "1-1/2\"",
+      "schedule_code": "SCH_10S",
+      "pipe_od_mm": "48.30",
+      "wall_thickness_mm": "2.77",
+      "nominal_bore_id_mm": "42.76",
+      "citation": "ASME B36.19M-2018 NPS 1.5 Sch 10S"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 40,
+      "nps_label": "1-1/2\"",
+      "schedule_code": "SCH_40",
+      "pipe_od_mm": "48.30",
+      "wall_thickness_mm": "3.68",
+      "nominal_bore_id_mm": "40.94",
+      "citation": "ASME B36.10M-2018 NPS 1.5 Sch 40"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 40,
+      "nps_label": "1-1/2\"",
+      "schedule_code": "SCH_80",
+      "pipe_od_mm": "48.30",
+      "wall_thickness_mm": "5.08",
+      "nominal_bore_id_mm": "38.14",
+      "citation": "ASME B36.10M-2018 NPS 1.5 Sch 80"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "schedule_code": "SCH_10S",
+      "pipe_od_mm": "60.30",
+      "wall_thickness_mm": "2.77",
+      "nominal_bore_id_mm": "54.76",
+      "citation": "ASME B36.19M-2018 NPS 2 Sch 10S"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "schedule_code": "SCH_40",
+      "pipe_od_mm": "60.30",
+      "wall_thickness_mm": "3.91",
+      "nominal_bore_id_mm": "52.48",
+      "citation": "ASME B36.10M-2018 NPS 2 Sch 40"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "schedule_code": "SCH_80",
+      "pipe_od_mm": "60.30",
+      "wall_thickness_mm": "5.54",
+      "nominal_bore_id_mm": "49.22",
+      "citation": "ASME B36.10M-2018 NPS 2 Sch 80"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "schedule_code": "SCH_160",
+      "pipe_od_mm": "60.30",
+      "wall_thickness_mm": "8.74",
+      "nominal_bore_id_mm": "42.82",
+      "citation": "ASME B36.10M-2018 NPS 2 Sch 160"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 65,
+      "nps_label": "2-1/2\"",
+      "schedule_code": "SCH_40",
+      "pipe_od_mm": "73.00",
+      "wall_thickness_mm": "5.16",
+      "nominal_bore_id_mm": "62.68",
+      "citation": "ASME B36.10M-2018 NPS 2.5 Sch 40"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 65,
+      "nps_label": "2-1/2\"",
+      "schedule_code": "SCH_80",
+      "pipe_od_mm": "73.00",
+      "wall_thickness_mm": "7.01",
+      "nominal_bore_id_mm": "58.98",
+      "citation": "ASME B36.10M-2018 NPS 2.5 Sch 80"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 80,
+      "nps_label": "3\"",
+      "schedule_code": "SCH_40",
+      "pipe_od_mm": "88.90",
+      "wall_thickness_mm": "5.49",
+      "nominal_bore_id_mm": "77.92",
+      "citation": "ASME B36.10M-2018 NPS 3 Sch 40"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 80,
+      "nps_label": "3\"",
+      "schedule_code": "SCH_80",
+      "pipe_od_mm": "88.90",
+      "wall_thickness_mm": "7.62",
+      "nominal_bore_id_mm": "73.66",
+      "citation": "ASME B36.10M-2018 NPS 3 Sch 80"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 100,
+      "nps_label": "4\"",
+      "schedule_code": "SCH_40",
+      "pipe_od_mm": "114.30",
+      "wall_thickness_mm": "6.02",
+      "nominal_bore_id_mm": "102.26",
+      "citation": "ASME B36.10M-2018 NPS 4 Sch 40"
+    },
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 100,
+      "nps_label": "4\"",
+      "schedule_code": "SCH_80",
+      "pipe_od_mm": "114.30",
+      "wall_thickness_mm": "8.56",
+      "nominal_bore_id_mm": "97.18",
+      "citation": "ASME B36.10M-2018 NPS 4 Sch 80"
+    }
+  ],
+  "thread_specs": [
+    {
+      "thread_standard": "ASME_B1_20_1_NPT",
+      "size_code": "1/2\"",
+      "nominal_dn": 15,
+      "is_tapered": true,
+      "flank_angle_deg": "60.00",
+      "tpi_or_pitch_mm": "14.000",
+      "major_od_mm": "21.336",
+      "minor_clear_id_mm": "17.800",
+      "citation": "ASME B1.20.1 1/2-14 NPT (60 deg)"
+    },
+    {
+      "thread_standard": "ASME_B1_20_1_NPT",
+      "size_code": "1\"",
+      "nominal_dn": 25,
+      "is_tapered": true,
+      "flank_angle_deg": "60.00",
+      "tpi_or_pitch_mm": "11.500",
+      "major_od_mm": "33.401",
+      "minor_clear_id_mm": "29.000",
+      "citation": "ASME B1.20.1 1-11.5 NPT (60 deg)"
+    },
+    {
+      "thread_standard": "ASME_B1_20_1_NPT",
+      "size_code": "1-1/2\"",
+      "nominal_dn": 40,
+      "is_tapered": true,
+      "flank_angle_deg": "60.00",
+      "tpi_or_pitch_mm": "11.500",
+      "major_od_mm": "48.260",
+      "minor_clear_id_mm": "43.600",
+      "citation": "ASME B1.20.1 1.5-11.5 NPT (60 deg)"
+    },
+    {
+      "thread_standard": "ASME_B1_20_1_NPT",
+      "size_code": "2\"",
+      "nominal_dn": 50,
+      "is_tapered": true,
+      "flank_angle_deg": "60.00",
+      "tpi_or_pitch_mm": "11.500",
+      "major_od_mm": "60.325",
+      "minor_clear_id_mm": "55.500",
+      "citation": "ASME B1.20.1 2-11.5 NPT (60 deg)"
+    },
+    {
+      "thread_standard": "ISO_7_1_BSPT",
+      "size_code": "1/2\"",
+      "nominal_dn": 15,
+      "is_tapered": true,
+      "flank_angle_deg": "55.00",
+      "tpi_or_pitch_mm": "14.000",
+      "major_od_mm": "20.955",
+      "minor_clear_id_mm": "18.631",
+      "citation": "ISO 7-1 R 1/2 BSPT (55 deg Whitworth)"
+    },
+    {
+      "thread_standard": "ISO_7_1_BSPT",
+      "size_code": "1\"",
+      "nominal_dn": 25,
+      "is_tapered": true,
+      "flank_angle_deg": "55.00",
+      "tpi_or_pitch_mm": "11.000",
+      "major_od_mm": "33.249",
+      "minor_clear_id_mm": "30.291",
+      "citation": "ISO 7-1 R 1 BSPT (55 deg, 11 TPI != NPT 11.5 TPI)"
+    },
+    {
+      "thread_standard": "ISO_7_1_BSPT",
+      "size_code": "1-1/2\"",
+      "nominal_dn": 40,
+      "is_tapered": true,
+      "flank_angle_deg": "55.00",
+      "tpi_or_pitch_mm": "11.000",
+      "major_od_mm": "47.803",
+      "minor_clear_id_mm": "44.845",
+      "citation": "ISO 7-1 R 1.5 BSPT (55 deg)"
+    },
+    {
+      "thread_standard": "ISO_7_1_BSPT",
+      "size_code": "2\"",
+      "nominal_dn": 50,
+      "is_tapered": true,
+      "flank_angle_deg": "55.00",
+      "tpi_or_pitch_mm": "11.000",
+      "major_od_mm": "59.614",
+      "minor_clear_id_mm": "56.656",
+      "citation": "ISO 7-1 R 2 BSPT (55 deg)"
+    },
+    {
+      "thread_standard": "ISO_228_1_BSPP",
+      "size_code": "1\"",
+      "nominal_dn": 25,
+      "is_tapered": false,
+      "flank_angle_deg": "55.00",
+      "tpi_or_pitch_mm": "11.000",
+      "major_od_mm": "33.249",
+      "minor_clear_id_mm": "30.291",
+      "citation": "ISO 228-1 G 1 BSPP Parallel (55 deg)"
+    },
+    {
+      "thread_standard": "ISO_228_1_BSPP",
+      "size_code": "2\"",
+      "nominal_dn": 50,
+      "is_tapered": false,
+      "flank_angle_deg": "55.00",
+      "tpi_or_pitch_mm": "11.000",
+      "major_od_mm": "59.614",
+      "minor_clear_id_mm": "56.656",
+      "citation": "ISO 228-1 G 2 BSPP Parallel (55 deg)"
+    }
+  ],
+  "statutory_poset": {
+    "epl_dominance_rank": {
+      "DA_ZONE_20": 40,
+      "DB_ZONE_21": 20,
+      "DC_ZONE_22": 10,
+      "GA_GB_BOUNDARY": 30,
+      "GA_ZONE_0": 40,
+      "GB_ZONE_1": 20,
+      "GC_ZONE_2": 10
+    },
+    "group_subsumption_closure": {
+      "IIA": [
+        "IIA"
+      ],
+      "IIB": [
+        "IIA",
+        "IIB"
+      ],
+      "IIB_PLUS_H2": [
+        "IIA",
+        "IIB",
+        "IIB_PLUS_H2"
+      ],
+      "IIC": [
+        "IIA",
+        "IIB",
+        "IIB_PLUS_H2",
+        "IIC"
+      ],
+      "IIIA": [
+        "IIIA"
+      ],
+      "IIIB": [
+        "IIIA",
+        "IIIB"
+      ],
+      "IIIC": [
+        "IIIA",
+        "IIIB",
+        "IIIC"
+      ]
+    },
+    "temp_class_ceilings_c": {
+      "T1": "440.00",
+      "T2": "290.00",
+      "T3": "195.00",
+      "T4": "130.00",
+      "T5": "95.00",
+      "T6": "80.00"
+    },
+    "gas_to_group_lexicon": {
+      "ACETYLENE": "IIC",
+      "CARBON_DISULFIDE": "IIC",
+      "CS2": "IIC",
+      "ETHYLENE": "IIB",
+      "H2": "IIB_PLUS_H2",
+      "HYDROGEN": "IIB_PLUS_H2",
+      "METHANE": "IIA",
+      "PROPANE": "IIA"
+    },
+    "steam_statutory_jurisdictions": [
+      "ASME_SEC_I",
+      "CRN_CANADA",
+      "IBR_INDIA"
+    ],
+    "expiry_warning_window_days": 60,
+    "expiry_urgent_window_days": 30
+  },
+  "kg_nodes": [
+    {
+      "node_id": "PESO_CCOE",
+      "node_kind": "JURISDICTION_REGIME",
+      "display_label": "PESO / CCOE Petroleum Rules (India)",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "ATEX_EU",
+      "node_kind": "JURISDICTION_REGIME",
+      "display_label": "EU ATEX Directive 2014/34/EU",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "IECEX",
+      "node_kind": "JURISDICTION_REGIME",
+      "display_label": "IECEx International System",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "FM_UL_CSA",
+      "node_kind": "JURISDICTION_REGIME",
+      "display_label": "North America FM / UL / CSA",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "IBR_INDIA",
+      "node_kind": "JURISDICTION_REGIME",
+      "display_label": "Indian Boiler Regulations 1950 (Form III-C)",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "CRN_CANADA",
+      "node_kind": "JURISDICTION_REGIME",
+      "display_label": "Canadian Registration Number (CSA B51)",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "UKCA",
+      "node_kind": "JURISDICTION_REGIME",
+      "display_label": "UKCA Equipment for Explosive Atmospheres",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "ASME_SEC_I",
+      "node_kind": "JURISDICTION_REGIME",
+      "display_label": "ASME BPVC Section I Power Boilers",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "IIC",
+      "node_kind": "IGNITION_GROUP",
+      "display_label": "Gas Group IIC (Acetylene / CS2 / Hydrogen)",
+      "numeric_ceiling": null,
+      "dominance_rank": 40
+    },
+    {
+      "node_id": "IIB_PLUS_H2",
+      "node_kind": "IGNITION_GROUP",
+      "display_label": "Gas Group IIB+H2 (Hydrogen + Ethylene)",
+      "numeric_ceiling": null,
+      "dominance_rank": 30
+    },
+    {
+      "node_id": "IIB",
+      "node_kind": "IGNITION_GROUP",
+      "display_label": "Gas Group IIB (Ethylene)",
+      "numeric_ceiling": null,
+      "dominance_rank": 20
+    },
+    {
+      "node_id": "IIA",
+      "node_kind": "IGNITION_GROUP",
+      "display_label": "Gas Group IIA (Propane / Methane)",
+      "numeric_ceiling": null,
+      "dominance_rank": 10
+    },
+    {
+      "node_id": "IIIC",
+      "node_kind": "IGNITION_GROUP",
+      "display_label": "Dust Group IIIC (Conductive Metal Dust)",
+      "numeric_ceiling": null,
+      "dominance_rank": 30
+    },
+    {
+      "node_id": "IIIB",
+      "node_kind": "IGNITION_GROUP",
+      "display_label": "Dust Group IIIB (Non-Conductive Dust)",
+      "numeric_ceiling": null,
+      "dominance_rank": 20
+    },
+    {
+      "node_id": "IIIA",
+      "node_kind": "IGNITION_GROUP",
+      "display_label": "Dust Group IIIA (Combustible Flyings)",
+      "numeric_ceiling": null,
+      "dominance_rank": 10
+    },
+    {
+      "node_id": "GA_ZONE_0",
+      "node_kind": "EPL_ZONE_LEVEL",
+      "display_label": "EPL Ga (Zone 0 Continuous)",
+      "numeric_ceiling": null,
+      "dominance_rank": 40
+    },
+    {
+      "node_id": "GA_GB_BOUNDARY",
+      "node_kind": "EPL_ZONE_LEVEL",
+      "display_label": "EPL Ga/Gb (Zone 0 Inside Tank / Zone 1 Head)",
+      "numeric_ceiling": null,
+      "dominance_rank": 30
+    },
+    {
+      "node_id": "GB_ZONE_1",
+      "node_kind": "EPL_ZONE_LEVEL",
+      "display_label": "EPL Gb (Zone 1 Likely)",
+      "numeric_ceiling": null,
+      "dominance_rank": 20
+    },
+    {
+      "node_id": "GC_ZONE_2",
+      "node_kind": "EPL_ZONE_LEVEL",
+      "display_label": "EPL Gc (Zone 2 Abnormal)",
+      "numeric_ceiling": null,
+      "dominance_rank": 10
+    },
+    {
+      "node_id": "T6",
+      "node_kind": "TEMP_CLASS",
+      "display_label": "T6 (85 C gross / 80 C net surface ceiling)",
+      "numeric_ceiling": "80.00",
+      "dominance_rank": 60
+    },
+    {
+      "node_id": "T5",
+      "node_kind": "TEMP_CLASS",
+      "display_label": "T5 (100 C gross / 95 C net surface ceiling)",
+      "numeric_ceiling": "95.00",
+      "dominance_rank": 50
+    },
+    {
+      "node_id": "T4",
+      "node_kind": "TEMP_CLASS",
+      "display_label": "T4 (135 C gross / 130 C net surface ceiling)",
+      "numeric_ceiling": "130.00",
+      "dominance_rank": 40
+    },
+    {
+      "node_id": "T3",
+      "node_kind": "TEMP_CLASS",
+      "display_label": "T3 (200 C gross / 195 C net surface ceiling)",
+      "numeric_ceiling": "195.00",
+      "dominance_rank": 30
+    },
+    {
+      "node_id": "T2",
+      "node_kind": "TEMP_CLASS",
+      "display_label": "T2 (300 C gross / 290 C net surface ceiling)",
+      "numeric_ceiling": "290.00",
+      "dominance_rank": 20
+    },
+    {
+      "node_id": "T1",
+      "node_kind": "TEMP_CLASS",
+      "display_label": "T1 (450 C gross / 440 C net surface ceiling)",
+      "numeric_ceiling": "440.00",
+      "dominance_rank": 10
+    },
+    {
+      "node_id": "EX_D_FLAMEPROOF",
+      "node_kind": "PROTECTION_CONCEPT",
+      "display_label": "Ex d Flameproof Enclosure (IEC 60079-1)",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "EX_IA_INTRINSIC",
+      "node_kind": "PROTECTION_CONCEPT",
+      "display_label": "Ex ia Intrinsic Safety (IEC 60079-11)",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    },
+    {
+      "node_id": "IP68",
+      "node_kind": "INGRESS_IP_CODE",
+      "display_label": "IP68 Continuous Immersion",
+      "numeric_ceiling": null,
+      "dominance_rank": 40
+    },
+    {
+      "node_id": "IP67",
+      "node_kind": "INGRESS_IP_CODE",
+      "display_label": "IP67 Temporary Immersion",
+      "numeric_ceiling": null,
+      "dominance_rank": 30
+    },
+    {
+      "node_id": "IP66",
+      "node_kind": "INGRESS_IP_CODE",
+      "display_label": "IP66 Heavy Seas / Powerful Jets",
+      "numeric_ceiling": null,
+      "dominance_rank": 20
+    },
+    {
+      "node_id": "IP65",
+      "node_kind": "INGRESS_IP_CODE",
+      "display_label": "IP65 Dust-Tight Water Jets",
+      "numeric_ceiling": null,
+      "dominance_rank": 10
+    }
+  ],
+  "kg_edges": [
+    [
+      "IIC",
+      "DOMINATES_GROUP",
+      "IIB_PLUS_H2",
+      "IEC 60079-0 Subsumption"
+    ],
+    [
+      "IIB_PLUS_H2",
+      "DOMINATES_GROUP",
+      "IIB",
+      "IEC 60079-0 Subsumption"
+    ],
+    [
+      "IIB",
+      "DOMINATES_GROUP",
+      "IIA",
+      "IEC 60079-0 Subsumption"
+    ],
+    [
+      "IIIC",
+      "DOMINATES_GROUP",
+      "IIIB",
+      "IEC 60079-0 Dust Subsumption"
+    ],
+    [
+      "IIIB",
+      "DOMINATES_GROUP",
+      "IIIA",
+      "IEC 60079-0 Dust Subsumption"
+    ],
+    [
+      "GA_ZONE_0",
+      "DOMINATES_EPL",
+      "GA_GB_BOUNDARY",
+      "IEC 60079-26 Partition Wall"
+    ],
+    [
+      "GA_GB_BOUNDARY",
+      "DOMINATES_EPL",
+      "GB_ZONE_1",
+      "IEC 60079-26 Partition Wall"
+    ],
+    [
+      "GB_ZONE_1",
+      "DOMINATES_EPL",
+      "GC_ZONE_2",
+      "IEC 60079-14 EPL Hierarchy"
+    ],
+    [
+      "T6",
+      "DOMINATES_TEMP_CLASS",
+      "T5",
+      "IEC 60079-0 Surface Temp Ceiling"
+    ],
+    [
+      "T5",
+      "DOMINATES_TEMP_CLASS",
+      "T4",
+      "IEC 60079-0 Surface Temp Ceiling"
+    ],
+    [
+      "T4",
+      "DOMINATES_TEMP_CLASS",
+      "T3",
+      "IEC 60079-0 Surface Temp Ceiling"
+    ],
+    [
+      "T3",
+      "DOMINATES_TEMP_CLASS",
+      "T2",
+      "IEC 60079-0 Surface Temp Ceiling"
+    ],
+    [
+      "T2",
+      "DOMINATES_TEMP_CLASS",
+      "T1",
+      "IEC 60079-0 Surface Temp Ceiling"
+    ],
+    [
+      "IP68",
+      "DOMINATES_IP",
+      "IP67",
+      "IEC 60529 Ingress Hierarchy"
+    ],
+    [
+      "IP67",
+      "DOMINATES_IP",
+      "IP66",
+      "IEC 60529 Ingress Hierarchy"
+    ],
+    [
+      "IP66",
+      "DOMINATES_IP",
+      "IP65",
+      "IEC 60529 Ingress Hierarchy"
+    ]
+  ],
+  "pack_semver": "1.0.0"
+}

@@ -1,0 +1,377 @@
+# Which business module owns each source file. Checked by tests/fitness/test_module_map.py.
+#
+# Each module lists folders (ending in "/", meaning everything under them) and single files.
+# A file belongs to the most specific entry that matches it. Every file under src/ and web/src/
+# must match an entry, no entry may appear twice, and every entry must match at least one file.
+# __init__.py files are not checked. See docs/modules.md for what each module does.
+
+[catalog_ingestion]
+title = "Catalog ingestion"
+src = [
+    "src/adapters/driven/catalog_ingestion/",
+    "src/adapters/driven/ocr/",
+    "src/adapters/driving/web_api/catalog_cohort_discovery_router.py",
+    "src/adapters/driving/web_api/catalog_triage_router.py",
+    "src/adapters/driving/web_api/catalog_upload_router.py",
+    "src/adapters/driving/workers/catalog_ingestion_worker.py",
+    "src/adapters/driving/workers/ingestion_drain_handlers.py",
+    "src/core/contexts/catalog_stewardship/ingestion/",
+    "src/core/ports/driven/catalog_ingestion_ports.py",
+    "src/core/ports/driven/cohort_discovery_ports.py",
+    "src/core/ports/driven/corpus_triage_ports.py",
+    "src/core/ports/driven/optical_extraction_ports.py",
+    "src/core/ports/driven/pdf_sandbox_ports.py",
+    "src/core/ports/driving/catalog_ingestion_driving_ports.py",
+    "src/core/systems/pdf_annotation_classifier.py",
+    "src/core/use_cases/catalog_stewardship/corpus_triage_use_case.py",
+    "src/core/use_cases/catalog_stewardship/ingestion_and_session_use_cases.py",
+]
+web = [
+    "web/src/components/AdaptiveBatchPoller.tsx",
+    "web/src/components/CatalogReTriageControlsPanel.tsx",
+    "web/src/components/GlobalActivityPill.tsx",
+    "web/src/components/Screen5ADiscoveryTray.tsx",
+    "web/src/components/Screen5ASourceDropDrawer.tsx",
+    "web/src/components/Screen5ATriageStudio.tsx",
+    "web/src/components/SliceRowEditor.tsx",
+    "web/src/components/TriageReasoningSuperscript.tsx",
+    "web/src/utils/supplyFolderPreflight.ts",
+    "web/src/workers/",
+]
+
+[catalog_guild]
+title = "Catalog guild extraction"
+src = [
+    "src/adapters/driven/catalog_guild/",
+    "src/adapters/driving/web_api/catalog_guild_router.py",
+    "src/core/contexts/catalog_stewardship/guild_extraction/",
+    "src/core/ports/driven/guild_specialist_ports.py",
+    "src/core/ports/driven/slice_extractor_ports.py",
+    "src/core/use_cases/catalog_stewardship/guild_compilation_use_case.py",
+]
+web = []
+
+[catalog_compiler]
+title = "Catalog compiler"
+src = [
+    "src/adapters/driven/catalog_compiler/brochure_slice_extractor_adapter.py",
+    "src/adapters/driven/catalog_compiler/pg_catalog_compiler_repository.py",
+    "src/adapters/driven/catalog_compiler/pg_rule_graph_adapter.py",
+    "src/adapters/driving/web_api/catalog_compiler_router.py",
+    "src/adapters/driving/web_api/supply_driving_adapters.py",
+    "src/adapters/driving/web_api/supply_wire_contracts.py",
+    "src/adapters/driving/workers/catalog_compiler_worker.py",
+    "src/core/contexts/catalog_stewardship/ontology_and_morphology/",
+    "src/core/ports/driven/catalog_domain_repository_ports.py",
+    "src/core/ports/driven/rule_graph_ports.py",
+    "src/core/ports/driving/catalog_compilation_driving_ports.py",
+    "src/core/systems/catalog_ontology_engine.py",
+    "src/core/systems/cross_pdf_grafting.py",
+    "src/core/systems/legacy_obsolescence_mapper.py",
+    "src/core/systems/model_string_normalizer.py",
+    "src/core/use_cases/catalog_stewardship/cross_slice_join_lifecycle_use_case.py",
+]
+web = [
+    "web/src/api/studioApi.ts",
+    "web/src/generated/",
+    "web/src/screens/Screen5SupplyStudio/",
+    "web/src/screens/Screen5SupplyStudio/panels/CompilerDiagnosticsInboxPanel.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/CrossSliceJoinLifecyclePanel.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/DialectAndGapInboxPanel.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/FamilyOntologyExplorerPanel.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/MorphologyAndCouplingGraph.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/Stage2CompilerEngineBar.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/SupplyCausalProofDagPanel.tsx",
+]
+
+[safety_engineering]
+title = "Safety engineering"
+src = [
+    "src/adapters/driven/catalog_compiler/pg_safety_compiler_repository.py",
+    "src/adapters/driven/normative_packs/",
+    "src/adapters/driving/web_api/normative_pack_studio_router.py",
+    "src/core/contexts/catalog_stewardship/safety_engineering/",
+    "src/core/ports/driven/normative_pack_authoring_ports.py",
+    "src/core/systems/cad_fabrication_formulas.py",
+    "src/core/systems/open_world_escape_drg.py",
+    "src/core/use_cases/catalog_stewardship/_normative_pack_hydrator.py",
+    "src/core/use_cases/catalog_stewardship/_safety_ir_lowering.py",
+    "src/core/use_cases/catalog_stewardship/safety_standards_use_case.py",
+]
+web = [
+    "web/src/screens/Screen5SupplyStudio/panels/CadSimulatorSubPanel.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/NormativeStandardsAuthoringDrawer.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/SafetyAndStandardsPanel.tsx",
+]
+
+[catalog_studio]
+title = "Catalog studio"
+src = [
+    "src/adapters/driven/catalog_studio/",
+    "src/adapters/driving/web_api/catalog_studio_router.py",
+    "src/adapters/driving/web_api/catalog_template_router.py",
+    "src/adapters/driving/web_api/studio_view_contracts.py",
+    "src/core/contexts/catalog_stewardship/studio_curation/",
+    "src/core/ports/driven/studio_lifecycle_ports.py",
+    "src/core/systems/preference_tiebreaker.py",
+    "src/core/use_cases/catalog_stewardship/catalog_studio_use_case.py",
+]
+web = [
+    "web/src/components/ConfigurationAndPhysicsWorkbench.tsx",
+    "web/src/screens/Screen5BStationeryStudio.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/PreferencesAndHooksPanel.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/RuleStudioDrawer.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/RulesFormulasSkillsDrawer.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/StationeryReadinessCard.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/StudioStageStepperHeader.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/SupplyAdvisoryCopilotDrawer.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/SupplyOccRebaseBanner.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/UnifiedWhatIfSandboxDrawer.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/ZeroTabPriorityInboxPanel.tsx",
+]
+
+[epoch_release]
+title = "Epoch release and cartridge"
+src = [
+    "src/adapters/driven/cartridge_store/",
+    "src/adapters/driven/catalog_compiler/bundle_serializer.py",
+    "src/adapters/driven/catalog_compiler/pg_epoch_release_repository.py",
+    "src/adapters/driven/catalog_compiler/pg_precedent_canary_repository.py",
+    "src/adapters/driving/workers/canary_eval_worker.py",
+    "src/core/contexts/catalog_stewardship/epoch_release/",
+    "src/core/ports/driven/bundle_and_retrieval_ports.py",
+    "src/core/ports/driven/canary_and_miner_ports.py",
+    "src/core/ports/driving/epoch_governance_driving_ports.py",
+    "src/core/systems/bitemporal_epoch_switchgear.py",
+    "src/core/systems/shadow_nursery_and_evolution_engine.py",
+    "src/core/use_cases/catalog_stewardship/cartridge_assembly_use_case.py",
+    "src/core/use_cases/catalog_stewardship/epoch_release_use_case.py",
+    "src/core/use_cases/catalog_stewardship/precedent_and_canary_use_case.py",
+]
+web = [
+    "web/src/screens/Screen5SupplyStudio/panels/PreSealRecallBlastRadiusBanner.tsx",
+    "web/src/screens/Screen5SupplyStudio/panels/ReleaseAndEpochSealPanel.tsx",
+]
+
+[enquiry_intake]
+title = "Enquiry intake"
+src = [
+    "src/adapters/driven/demand_vision/",
+    "src/adapters/driven/document_intake/",
+    "src/adapters/driven/semantic_lifter/",
+    "src/adapters/driven/state_store/postgres_demand_intake_and_projection_adapter.py",
+    "src/adapters/driven/state_store/postgres_demand_job_queue_adapter.py",
+    "src/adapters/driven/state_store/postgres_sanitized_state_handle_adapter.py",
+    "src/adapters/driving/workers/demand_rfq_worker.py",
+    "src/core/contexts/intake_triage/",
+    "src/core/ports/driven/buyer_packet_extraction_port.py",
+    "src/core/ports/driven/demand_optical_ports.py",
+    "src/core/ports/driven/demand_semantic_lifter_port.py",
+    "src/core/ports/driven/demand_vision_ports.py",
+    "src/core/ports/driven/document_intake_ports.py",
+    "src/core/ports/driven/intake_extraction_ports.py",
+    "src/core/ports/driven/schedule_quotient_ports.py",
+    "src/core/systems/excel_formula_ast.py",
+    "src/core/systems/schedule_quotient_engine.py",
+    "src/core/use_cases/quotation/admit_buyer_packet_use_case.py",
+    "src/core/use_cases/quotation/demand_rfq_intake.py",
+    "src/core/use_cases/quotation/intake_dossier_coordinator.py",
+]
+web = [
+    "web/src/screens/demand/DemandProgressPoller.tsx",
+    "web/src/screens/demand/EnquiryInboxWorkspace.tsx",
+    "web/src/screens/demand/demandFolderPreflight.ts",
+]
+
+[quotation_copilot]
+title = "Quotation copilot"
+src = [
+    "src/adapters/driven/commercial_pricing/",
+    "src/adapters/driven/state_store/postgres_deontic_compliance_repository.py",
+    "src/adapters/driven/state_store/postgres_entra_tid_resolver.py",
+    "src/adapters/driven/state_store/postgres_installed_base_history_adapter.py",
+    "src/adapters/driven/state_store/postgres_quote_case_repository.py",
+    "src/adapters/driven/state_store/postgres_technical_sourcing_adapter.py",
+    "src/adapters/driven/state_store/rfq_turn_persistence_adapter.py",
+    "src/adapters/driven/state_store/transactional_quote_repo.py",
+    "src/adapters/driving/web_api/manual_draft_bridge_router.py",
+    "src/adapters/driving/web_api/quotation_rfq_router.py",
+    "src/adapters/driving/web_api/quotation_wire_contracts.py",
+    "src/core/contexts/commercial_pricing/",
+    "src/core/contexts/commercial_terms_risk/",
+    "src/core/contexts/requirements_compliance/",
+    "src/core/contexts/sourcing_costing/",
+    "src/core/contexts/technical_engineering/",
+    "src/core/ports/driven/compliance_precedence_ports.py",
+    "src/core/ports/driven/demand_critic_and_turn_ports.py",
+    "src/core/ports/driven/demand_projection_dtos.py",
+    "src/core/ports/driven/demand_quote_case_repository_port.py",
+    "src/core/ports/driven/demand_use_case_extension_ports.py",
+    "src/core/ports/driven/deontic_compliance_ports.py",
+    "src/core/ports/driven/installed_base_ports.py",
+    "src/core/ports/driven/quotation_driven_ports.py",
+    "src/core/ports/driven/scope_routing_policy_ports.py",
+    "src/core/ports/driven/sourcing_and_valuation_ports.py",
+    "src/core/ports/driven/supply_demand_seam_ports.py",
+    "src/core/ports/driving/quotation_copilot_driving_port.py",
+    "src/core/ports/driving/quotation_driving_ports.py",
+    "src/core/systems/attention_frame_compactor.py",
+    "src/core/systems/commercial_valuation_engine.py",
+    "src/core/systems/configuration_synthesis_engine.py",
+    "src/core/systems/decision_table_engine.py",
+    "src/core/systems/epistemic_glassbox_compiler.py",
+    "src/core/systems/formula_expression_engine.py",
+    "src/core/systems/portfolio_scope_router.py",
+    "src/core/systems/quotation_lifecycle_engine.py",
+    "src/core/systems/quote_state_projections.py",
+    "src/core/systems/skill_playbook_engine.py",
+    "src/core/systems/specification_compliance_engine.py",
+    "src/core/systems/technical_lyapunov_governor.py",
+    "src/core/use_cases/quotation/deontic_compliance_mediator.py",
+    "src/core/use_cases/quotation/execute_copilot_turn_use_case.py",
+    "src/core/use_cases/quotation/fork_quote_revision_use_case.py",
+    "src/core/use_cases/quotation/quotation_workbench.py",
+    "src/core/use_cases/quotation/resolve_engineer_assist_use_case.py",
+    "src/core/use_cases/quotation/turn_mediator.py",
+]
+web = [
+    "web/src/api/demandRfqApi.ts",
+    "web/src/components/ReasoningSuperscript.tsx",
+    "web/src/screens/demand/QuotationCopilotWorkspace.tsx",
+    "web/src/screens/demand/panels/",
+    "web/src/state/activeQuoteContextStore.ts",
+    "web/src/types/demandGlassbox.ts",
+    "web/src/types/generatedDemandApi.ts",
+]
+
+[proposal_issuance]
+title = "Proposal and issuance"
+src = [
+    "src/adapters/driven/proposal_renderer/",
+    "src/adapters/driven/state_store/pg_proposal_issuance_repository.py",
+    "src/core/contexts/proposal_closure/",
+    "src/core/ports/driven/proposal_outbox_renderer_port.py",
+    "src/core/ports/driven/proposal_release_ports.py",
+    "src/core/ports/driven/proposal_template_ports.py",
+    "src/core/systems/proposal_release_gate_engine.py",
+    "src/core/use_cases/quotation/issue_frozen_quote_use_case.py",
+    "src/core/use_cases/quotation/verify_offline_replay_use_case.py",
+]
+web = [
+    "web/src/screens/demand/ProposalReleaseGateWorkspace.tsx",
+    "web/src/screens/demand/panels/RfiAndExportReleasePanel.tsx",
+]
+
+[quotation_governance]
+title = "Quotation governance"
+src = [
+    "src/adapters/driven/calibration/",
+    "src/adapters/driven/ground_truth_parser/",
+    "src/adapters/driven/state_store/postgres_demand_calibration_repository.py",
+    "src/adapters/driven/state_store/postgres_demand_uat_airlock_repository.py",
+    "src/adapters/driven/state_store/postgres_demand_uat_safety_overlay_repository.py",
+    "src/adapters/driving/web_api/demand_governance_router.py",
+    "src/core/ports/driven/demand_control_room_ports.py",
+    "src/core/ports/driven/demand_uat_and_calibration_ports.py",
+    "src/core/ports/driving/demand_governance_driving_port.py",
+    "src/core/systems/multiplicative_uat_gate.py",
+    "src/core/systems/quotation_evaluation_oracle.py",
+    "src/core/use_cases/quotation/demand_governance_use_case.py",
+]
+web = [
+    "web/src/api/demandGovernanceApi.ts",
+    "web/src/screens/demand/DemandControlRoomSection.tsx",
+    "web/src/screens/demand/DemandUatCrucibleSection.tsx",
+    "web/src/screens/demand/panels/DemandAutonomyKillSwitchPanel.tsx",
+    "web/src/screens/demand/panels/DemandFinOpsBurnPanel.tsx",
+    "web/src/screens/demand/panels/DemandQosAndModelSlotsPanel.tsx",
+    "web/src/screens/demand/panels/PavaCalibrationPanel.tsx",
+    "web/src/screens/demand/panels/SupplyPavaCalibrationCard.tsx",
+    "web/src/screens/demand/panels/UatScorecardPanel.tsx",
+]
+
+[tenant_governance]
+title = "Tenant governance and FinOps"
+src = [
+    "src/adapters/driven/catalog_stewardship/",
+    "src/adapters/driven/observability/finops_retail_calibrator.py",
+    "src/adapters/driven/observability/finops_sweep_adapter.py",
+    "src/adapters/driven/observability/pg_demand_finops_and_control_room_repository.py",
+    "src/adapters/driven/observability/pg_finops_ledger_adapter.py",
+    "src/adapters/driven/tenant_governance/",
+    "src/adapters/driving/web_api/tenant_governance_router.py",
+    "src/core/contexts/platform_operations/demand_autonomy_and_qos_policy.py",
+    "src/core/contexts/platform_operations/demand_finops_governor.py",
+    "src/core/contexts/platform_operations/finops_budget_governor.py",
+    "src/core/contexts/platform_operations/finops_calculator.py",
+    "src/core/contexts/platform_operations/turnaround_sla_governor.py",
+    "src/core/use_cases/catalog_stewardship/tenant_governance_and_finops_use_case.py",
+]
+web = [
+    "web/src/api/closureApi.ts",
+    "web/src/screens/Screen5SupplyStudio/panels/ClusterDClosureAndWarmRingPanel.tsx",
+    "web/src/screens/control_plane/ControlPlaneSpendView.tsx",
+]
+
+[platform]
+title = "Platform"
+src = [
+    "src/adapters/driven/blob_vault/",
+    "src/adapters/driven/db/",
+    "src/adapters/driven/observability/otel_bootstrap.py",
+    "src/adapters/driven/observability/pg_workflow_trace_recorder.py",
+    "src/adapters/driven/platform_ops/",
+    "src/adapters/driven/queue/",
+    "src/adapters/driven/security/",
+    "src/adapters/driving/connectors/",
+    "src/adapters/driving/web_api/app.py",
+    "src/adapters/driving/web_api/auth_entra_oidc.py",
+    "src/adapters/driving/web_api/header_text_codec.py",
+    "src/adapters/driving/web_api/local_dev_token_issuer.py",
+    "src/adapters/driving/web_api/ops_platform_router.py",
+    "src/adapters/driving/web_api/ops_trace_router.py",
+    "src/adapters/driving/web_api/ops_user_access_router.py",
+    "src/adapters/driving/web_api/ops_wire_contracts.py",
+    "src/adapters/driving/web_api/server.py",
+    "src/adapters/driving/web_api/spa_static_mount.py",
+    "src/adapters/driving/web_api/trace_middleware.py",
+    "src/bootstrap/",
+    "src/core/contexts/platform_operations/fenced_job_lease_policy.py",
+    "src/core/contexts/platform_operations/model_routing_policy.py",
+    "src/core/contexts/platform_operations/user_access_governance.py",
+    "src/core/ports/driven/fenced_job_queue_ports.py",
+    "src/core/ports/driven/platform_observability_and_ops_ports.py",
+    "src/core/ports/driven/platform_vault_finops_worm_ports.py",
+    "src/core/ports/driven/unit_of_work_and_security_ports.py",
+    "src/core/ports/driven/user_access_governance_ports.py",
+    "src/core/ports/driving/session_security_driving_ports.py",
+    "src/core/systems/instant_drain_admission_guard.py",
+]
+web = [
+    "web/src/api/client.ts",
+    "web/src/api/opsApi.ts",
+    "web/src/auth/",
+    "web/src/components/AppleIcons.tsx",
+    "web/src/components/BpsCanvasViewport.tsx",
+    "web/src/components/GlossaryTerm.tsx",
+    "web/src/components/ScreenErrorBoundary.tsx",
+    "web/src/components/TopTelemetryBar.tsx",
+    "web/src/components/WorkflowTraceXRayDrawer.tsx",
+    "web/src/main.tsx",
+    "web/src/observability/",
+    "web/src/screens/WorkbenchScreens.tsx",
+    "web/src/screens/control_plane/",
+    "web/src/screens/ops/",
+    "web/src/state/coldWakeStore.ts",
+    "web/src/types/api.ts",
+    "web/src/types/supplyPureGuards.ts",
+    "web/src/utils/clientUuid.ts",
+    "web/src/vite-env.d.ts",
+]
+
+[shared_kernel]
+title = "Shared kernel"
+src = [
+    "src/core/shared_kernel/",
+]
+web = []

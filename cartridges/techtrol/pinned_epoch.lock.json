@@ -1,0 +1,11 @@
+{
+  "activation_seq": 1,
+  "cartridge_epoch_id": "EPOCH-TECHTROL-E0-457200518846",
+  "environment_issuer_id": "techtrol-prod-india",
+  "merkle_root_sha256": "457200518846875e0709ccc2b0fc60b449ae3822176237aa3a8b821438ff714b",
+  "notary_key_id": "notary-ed25519-k1-active",
+  "schema_version": "1.0",
+  "tenant_id": "00000000-0000-5000-8000-544543485452",
+  "worm_bundle_blob_uri": "blob://supply-worm-templates/457200518846875e0709ccc2b0fc60b449ae3822176237aa3a8b821438ff714b",
+  "worm_bundle_sha256": "457200518846875e0709ccc2b0fc60b449ae3822176237aa3a8b821438ff714b"
+}

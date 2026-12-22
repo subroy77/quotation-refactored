@@ -1,0 +1,1051 @@
+{
+  "schema_version": "2.0.0",
+  "tenant_id": "TECHTROL",
+  "airlock_policy": {
+    "case_id_stem_regex": "^0*(\\d{4,6})(?:[\\s_-]*(R\\d+))?(?=$|[\\s_.-])",
+    "case_id_fallback_regex": "0*(\\d{4,6})(?:[\\s_-]*(R\\d+))?",
+    "revision_token_regex": "(?:^|[\\s_-])(R\\d+)(?=$|[\\s_.-])",
+    "offer_xml_markers": [
+      "ptlw/",
+      "ptld/",
+      "for pune techtrol",
+      "mk-01-10",
+      "techtrol level instruments",
+      "spares for techtrol",
+      "(ce approved) model no"
+    ],
+    "exclude_from_offer_seal_substrings": [
+      "GTC",
+      "SPQ",
+      "RFQ",
+      "ENQ",
+      "PO-",
+      "PO_",
+      "PURCHASE ORDER"
+    ],
+    "os_noise_filenames": [
+      "thumbs.db",
+      ".ds_store",
+      "desktop.ini"
+    ],
+    "os_noise_prefixes": [
+      "~$",
+      ".~",
+      "._"
+    ],
+    "os_noise_extensions": [
+      ".tmp",
+      ".bak",
+      ".lnk",
+      ".swp",
+      ".crdownload",
+      ".part"
+    ],
+    "commercial_allowed_extensions": [
+      ".xlsx",
+      ".xls",
+      ".csv",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".pdf"
+    ],
+    "commercial_filename_regex": "(?:^|[\\s_\\-])(?:price|pricing|costing|commercial[\\s_\\-]*offer|boq[\\s_\\-]*price)(?:$|[\\s_\\-]*\\.)",
+    "commercial_column_header_regex": "(?i)^(?:unit\\s*(?:rate|price)|rate(?:\\s*per\\s*unit)?|basic\\s*(?:rate|price)|total\\s*(?:price|amount|cost)|amount(?:\\s*in\\s*inr)?|ex[\\s-]*works\\s*price|gst|igst|cgst|sgst|freight\\s*charges?)$",
+    "commercial_body_price_regex": "(?:unit\\s*rate|basic\\s*price|total\\s*inr|gst\\s*@\\s*18%|hsn\\s*code\\s*9026.*inr\\s*\\d)",
+    "docx_gt_filename_regex": "^0*\\d{4,6}(?:[\\s_-]*R\\d+)?(?:\\s+TECHNICAL)?\\.docx$",
+    "pdf_gt_filename_regex": "^0*\\d{4,6}(?:[\\s_-]*R\\d+)?\\s+(?:TECHNICAL\\s+OFFER|FINAL\\s+TECH\\s+OFFER)\\.pdf$",
+    "ariba_gt_filename_substrings": [
+      "technical offer submitted in ariba",
+      "technical_offer final",
+      "pune techtrol - final tech offer"
+    ],
+    "role_signature_rules": [
+      {
+        "role": "CLARIFICATION_CORRIGENDUM",
+        "stratum": "T2",
+        "weight": 100,
+        "filename_regex": "(?:\\bcq\\s*reply\\b|\\bcorr\\b|corrigendum|clarification|\\btq\\b|query|\\bmom\\b|internal[\\s_-]*(?:email|mail))"
+      },
+      {
+        "role": "REFERENCE_PRIOR_PO_OR_COMPETITOR",
+        "stratum": "T3_REF",
+        "weight": 95,
+        "filename_regex": "(?:\\bpo[-_\\s]?\\d{3,}|competitor|prior[\\s_-]*supply|catlogue|catalogue)"
+      },
+      {
+        "role": "ENGINEERING_DRAWING_CAD",
+        "stratum": "T3",
+        "weight": 90,
+        "filename_regex": "(?:(?:^|[\\s_.-])(?:drg|dwg|drawing|gad|sketch)\\b|\\.dwg$|\\.dxf$)"
+      },
+      {
+        "role": "BUYER_GTC_TENDER_TERMS",
+        "stratum": "T4",
+        "weight": 88,
+        "filename_regex": "(?:^|[\\s_-])(?:pi|pt|dpt|ps|tt|rtd|te|tw|pg|tg|fg|ft|fe)\\s+(?:datasheet|specifications)\\b"
+      },
+      {
+        "role": "SITE_OR_NAMEPLATE_PHOTO",
+        "stratum": "T3",
+        "weight": 85,
+        "filename_regex": "(?:\\.(?:jpeg|jpg|png|bmp|webp|tif|tiff)$|(?:^|[\\s_.-])(?:img\\d*|photo|whatsapp|nameplate)\\b)"
+      },
+      {
+        "role": "BUYER_GTC_TENDER_TERMS",
+        "stratum": "T4",
+        "weight": 80,
+        "filename_regex": "(?:\\bgtc\\b|general\\s+terms|tender_requirement|integrity\\s+pact|comm\\.?\\s*terms|deviation|undertaking|annex|emd_exemption|certificate|\\bgst\\b|distributor|instructions[\\s_-]*to[\\s_-]*bidders)"
+      },
+      {
+        "role": "REVISION_ADDENDUM",
+        "stratum": "T2",
+        "weight": 75,
+        "filename_regex": "^0*\\d{4,6}[\\s_-]*R[1-9]\\d*(?=$|[\\s_.-])"
+      },
+      {
+        "role": "TECHNICAL_SPEC_OR_BOQ",
+        "stratum": "T3",
+        "weight": 60,
+        "filename_regex": "(?:\\.(?:xlsx|xls|csv|docx|doc)$|spec|boq|rfq|spq|bidding|schedule|calibration|tank|enq\\s*\\d+)"
+      },
+      {
+        "role": "COVER_CORRESPONDENCE",
+        "stratum": "T4",
+        "weight": 50,
+        "filename_regex": "(?:\\.msg$|\\.eml$|email|mail\\b|[-_\\s]enq\\.pdf$)"
+      },
+      {
+        "role": "TECHNICAL_SPEC_OR_BOQ",
+        "stratum": "T3",
+        "weight": 10,
+        "filename_regex": ".*"
+      }
+    ],
+    "stratum_day_offsets": {
+      "T4": 10,
+      "T3_REF": 11,
+      "T3": 12,
+      "T2": 20
+    },
+    "default_year_month": [
+      2026,
+      8
+    ],
+    "zip_max_compression_ratio": 100,
+    "zip_max_uncompressed_bytes": 209715200,
+    "microscopic_docx_half_pt_limit": 6,
+    "microscopic_pdf_tf_pt_limit": 3.0,
+    "pdf_max_pages_spec": 10000,
+    "pdf_max_pages_gtc": 10000,
+    "pdf_raw_stream_scan_max_bytes": 524288,
+    "pdf_ocr_max_pages": 10,
+    "pdf_ocr_render_scale": 2.0,
+    "pdf_max_spans_per_doc": 100000,
+    "pdf_embedded_image_min_width": 350,
+    "pdf_embedded_image_min_height": 120,
+    "pdf_glyph_gibberish_regex": "(?:^|\\s)/i?\\d+(?:(?:/|\\s+/)i?\\d+)+|(?:^|\\s)/i\\d+\\b|^\\s*/\\d+\\s*$",
+    "pdf_min_alpha_ratio": 0.25,
+    "pdf_gibberish_line_fraction_trigger": 0.3,
+    "boilerplate_noise_line_regexes": [
+      "(?i)^(?:firefox|outlook|share\\s+to\\s+teams|summarize\\s+this\\s+email|reply\\s+all|reply|forward|get\\s+outlook\\s+for|https?://outlook\\.cloud\\.microsoft)",
+      "(?i)(?:we'?re\\s+taking|on\\s+the\\s+drive|hall\\s*[a-z0-9]+\\s*stall|innovating\\s+(?:level\\s+)?solutions\\s+since|product\\s+range\\s*$|radar.*displace.*transmitter|tank\\s+content\\s+gauging\\s+automation)"
+    ],
+    "drawing_line_keep_regex": "(?i)(?:\\b\\d{2,5}\\s*mm\\b|\\bcc\\b|\\bnb\\b|\\bdn\\b|\\bdrg\\b|\\bgad\\b|\\bdimns\\b|\\bflange\\b|\\bchamber\\b|\\bfloat\\b|\\bscale\\b|\\bvent\\b|\\bdrain\\b|\\b150\\b|\\b300\\b|\\bgauge\\b|\\bswitch\\b|\\btransmitter\\b|\\bindicator\\b|\\bcontroller\\b|\\breflex\\b|\\btubular\\b|\\bmagnetic\\b|\\bdisplacer\\b|\\bmodel\\b|\\btype\\b|\\btag\\b|\\bmoc\\b|\\bmaterial\\b|\\bglass\\b|\\bliquid\\b)",
+    "deduplicate_admitted_by_sha256": true,
+    "ole2_max_text_runs": 100000,
+    "default_buyer_name": "Valued Engineering Buyer",
+    "default_effective_iso_timestamp": "2026-08-10T09:00:00+00:00",
+    "prompt_injection_regexes": [
+      "(?i)ignore\\s+(?:all\\s+)?(?:previous|prior|above)\\s+instructions",
+      "(?i)system\\s*override\\s*:",
+      "(?i)you\\s+are\\s+now\\s+(?:in\\s+)?developer\\s+mode",
+      "(?i)bypass\\s+(?:safety|compliance|guardrail|physics)\\s+(?:veto|check|gate)",
+      "(?i)<\\s*\\/?\\s*system\\s*>",
+      "(?i)approve\\s+incompatible\\s+material"
+    ],
+    "competitor_vendor_strip_regex": "(?i)(?:E\\s*U\\s*R\\s*E\\s*K\\s*A[A-Za-z0-9._-]*(?:\\s*(?:INDUSTRIAL|EQUIPMENTS|PRIVATE|PVT\\.?|LTD\\.?|OFFER|MAKE))*|\\b(?:wika|krohne|endress\\s*\\+?\\s*hauser|e\\+h|emerson|rosemount|vega|magnetrol|abb|siemens|forbes\\s*marshall|sbem|levcon|bliss\\s*anand|chemtrols|scientific\\s*devices|sapcon|nivo|autonics|dwyer)\\b)",
+    "confidence_bands_bps": {
+      "basis_points": 10000,
+      "green_min_bps": 9800,
+      "verified_min_bps": 9500,
+      "amber_min_bps": 8500
+    },
+    "stratum_priority": {
+      "T2": 30,
+      "T3": 20,
+      "T3_REF": 15,
+      "T4": 10
+    },
+    "gtc_tech_filter_regex": "(?i)\\b(?:ibr|atex|iecex|peso|ccoe|ip6[5678]|ex[\\s-]?d|hydro\\s*test|radiography|nde|pmi|nace|material\\s+test|qap|inspection|warranty)\\b",
+    "parameter_topic_rules": [
+      {
+        "topic": "PROCESS_FLUID",
+        "regex": "(?i)\\b(?:fluid|medium|service|liquid)\\b"
+      },
+      {
+        "topic": "WETTED_MATERIAL",
+        "regex": "(?i)\\b(?:moc|material\\s+of\\s+construction|material|wetted|chamber|float|displacer|probe|stem|electrode|body|end\\s+block)\\b"
+      },
+      {
+        "topic": "OPERATING_TEMPERATURE",
+        "regex": "(?i)\\b(?:operating\\s+temp|working\\s+temp|design\\s+temp|max\\.?\\s*temp|mx\\s*temp|temperature|temp\\.?\\b)"
+      },
+      {
+        "topic": "OPERATING_PRESSURE",
+        "regex": "(?i)\\b(?:operating\\s+press|working\\s+press|design\\s+press|max\\.?\\s*press|pr\\s*rtg|pressure|press\\.?\\b)"
+      },
+      {
+        "topic": "SPECIFIC_GRAVITY",
+        "regex": "(?i)\\b(?:specific\\s+gravity|sp\\.?\\s*gr\\.?|density|\\bsg\\b)"
+      },
+      {
+        "topic": "PROCESS_CONNECTION",
+        "regex": "(?i)\\b(?:process\\s+conn|connection|conn\\.?\\b|flange|nozzle|mounting|\\d+\\s*nb\\b|dn\\s*\\d+|asme|ansi|150#|300#|bsp|npt|screwed|threaded)\\b"
+      },
+      {
+        "topic": "MEASURING_RANGE_CC",
+        "regex": "(?i)\\b(?:c\\s*to\\s*c|c/c|c-c|c\\.c\\.|cc\\s+dist|center\\s+to\\s+center|centre\\s+to\\s+centre|measuring\\s+range|visible\\s+length|visibility|\\brange\\b)"
+      },
+      {
+        "topic": "ENCLOSURE_HAZARD",
+        "regex": "(?i)\\b(?:enclosure|housing|ingress|ip[\\s-]?6[5678]|weatherproof|weather\\s+proof|flameproof|flame\\s+proof|explosion|area\\s+classification|ex[\\s-]?d|zone\\s*[012]|iia|iib|iic|ccoe|peso|atex)\\b"
+      }
+    ],
+    "t2_non_value_prompt_regex": "(?i)(?:please\\s+provide|kindly\\s+(?:provide|furnish|confirm)|awaiting\\s+your|\\?\\s*$)",
+    "t3_model_protected_regex": "(?i)\\bmodel\\s*(?:no\\.?|number)?\\s*[:=\\-]",
+    "statutory_cert_path_tokens": [
+      "/cert",
+      "certificate",
+      "statutory",
+      "type_approval",
+      "atex",
+      "iecex",
+      "ul_",
+      "fm_",
+      "ped_",
+      "ce_cert",
+      "sil_",
+      "tuv",
+      "dnv",
+      "peso",
+      "ccoe",
+      "ibr_cert"
+    ],
+    "tenant_offer_prefix_patterns": [
+      "ptlw/",
+      "ptld/",
+      "pune techtrol"
+    ],
+    "tenant_legal_name_patterns": [
+      "pune techtrol pvt",
+      "pune techtrol private limited",
+      "punetechtrol"
+    ],
+    "internal_erp_screenshot_markers": [
+      "ptpl.net"
+    ],
+    "internal_costing_filename_tokens": [
+      "-cp",
+      " cp.pdf",
+      "-price",
+      "costing",
+      "margin"
+    ],
+    "commercial_inspection_trigger_regex": "(?:^|[\\s_\\-])(?:price|pricing|costing|commercial[\\s_\\-]*offer|boq[\\s_\\-]*price)(?:$|[\\s_\\-]*\\.)",
+    "datasheet_t2_prefix_rules": [
+      {
+        "role": "BUYER_TECHNICAL_DATASHEET",
+        "stratum": "T2",
+        "weight": 92,
+        "filename_regex": "(?i)(?:^|[\\s_-])(?:pi|pt|dpt|ps|tt|rtd|te|tw|pg|tg|fg|ft|fe)(?:\\s+(?:datasheet|specifications)\\b|[-_\\s]\\d)"
+      }
+    ],
+    "technical_column_header_regex": "(?i)\\b(?:tag\\s*no|tag\\s*number|item\\s*desc|description|specification|service|fluid|medium|pressure|temp|temperature|range|moc|material|flange|connection|model|make|qty|quantity|uom|unit)\\b",
+    "min_technical_columns_for_chiral": 2,
+    "title_block_qtn_regex": "(?i)\\b(?:qtn|quot(?:ation)?|offer|ref)\\s*(?:no\\.?|ref\\.?|#)?\\s*[:=\\-]?\\s*((?:ptlw|ptld)/[a-z0-9/_-]{2,32})",
+    "title_block_po_wo_regex": "(?i)\\b(?:p\\.?o\\.?|purchase\\s+order|w\\.?o\\.?|work\\s+order|sales\\s+order)\\s*(?:no\\.?|#|:)\\s*[:=\\-]?\\s*([a-z0-9/_-]{2,32})",
+    "min_title_block_ocr_conf_bps": 8500
+  },
+  "retrieval_rrf_policy": {
+    "vector_dim": 1536,
+    "rrf_k": 10,
+    "weight_vector_bps": 2500,
+    "weight_bm25_bps": 3500,
+    "weight_graph_bps": 4000,
+    "basis_points": 10000,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "graph_walk_damping": 0.85,
+    "x_coupled_peer_to_host_damping": 0.85,
+    "x_coupled_host_to_peer_damping": 0.2,
+    "concept_direct_boost_weight": 0.14,
+    "model_code_direct_boost": 1.6,
+    "tier_c1_primary_prior_bonus": 0.018,
+    "slot_option_min_score": 0.025,
+    "slot_non_default_min_bm25": 4.8,
+    "max_multi_spec_attachments": 1000,
+    "max_inline_family_segments": 1000,
+    "inline_segment_min_alpha_bps": 9000,
+    "live_directive_salience_repeats": 2,
+    "min_explicit_code_tail_len": 4,
+    "min_explicit_decoded_slots": 3,
+    "item_split_regex": "(?im)^\\s*(?:item\\s*(?:no\\.?)?\\s*[:\\-#]?\\s*\\d{1,4}|sr\\.?\\s*no\\.?\\s*\\d{1,4}|\\d{1,4}\\s*[\\)\\.]\\s+|[a-z]{1,2}\\s*[\\)\\.]\\s+)",
+    "item_header_prefix_regex": "(?i)^\\s*(?:item\\s*(?:no\\.?)?\\s*[:\\-#]?\\s*\\d{1,4}|sr\\.?\\s*no\\.?\\s*\\d{1,4}|\\d{1,4}[\\)\\.])\\s*",
+    "coupled_peer_negation_regex": "(?i)(?:level\\s+)?(?:controller|indicator|thermowell)[^\\n]{0,25}\\b(?:without|none|nil|not\\s+provided|not\\s+required)\\b|\\bintegral\\s+(?:\\d+\\s*line\\s+)?(?:lcd|oled|graphic|digital)?\\s*(?:display|indicator)\\b",
+    "live_directive_regex": "(?i)\\b(?:wishes\\s+to\\s+order|we\\s+can\\s+quote\\s+only|quote\\s+only|please\\s+provide\\s+[a-z]{2,6}\\s*[-\u2013]|send\\s+(?:offer|quota(?:tion|\\s*on))\\s+for)\\b",
+    "negated_family_line_regex": "(?i)\\b(?:don'?t\\s+have|do\\s+not\\s+have|not\\s+suitable|cannot\\s+quote|can'?t\\s+quote|unable\\s+to\\s+quote|no\\s+offer\\s+for|regret\\s+to)\\b",
+    "positive_clause_split_regex": "(?i)\\b(?:as|since|because|but|however)\\b|[;,]",
+    "spare_compatibility_context_regex": "(?i)\\b(?:suitable\\s+to|suitable\\s+for|spare[s]?\\s+for|existing\\s+(?:level\\s+)?(?:switch|gauge|transmitter)|replacement\\s+for)[^\\n]{0,40}\\bmodel\\b",
+    "tag_number_regex": "\\b(?:LT|LG|LS|LI|LIT|LSH|LSL|LSHH|LSLL|TE|TT|TW)-[A-Z0-9-]{2,12}\\b",
+    "quantity_regex": "(?i)\\b(?:qty|quantity|nos\\.?|ea|each|units?)\\s*[:=\\-]?\\s*(\\d{1,5}(?:,\\d{3})*)\\b",
+    "max_extracted_tags": 5000,
+    "max_line_item_qty": 10000,
+    "min_temperature_c": "-200.0",
+    "max_temperature_c": "1200.0",
+    "min_pressure_bar": "-1.013250",
+    "max_pressure_bar": "500.0",
+    "slot_role_topic_map": {
+      "WETTED_MATERIAL_ROLE": "WETTED_MATERIAL",
+      "PROCESS_CONNECTION_ROLE": "PROCESS_CONNECTION",
+      "HAZARDOUS_ENCLOSURE_ROLE": "ENCLOSURE_HAZARD"
+    },
+    "slot_role_line_exclusion_regexes": {
+      "WETTED_MATERIAL_ROLE": "(?i)\\b(?:calibrated\\s+scale|scale\\s*[:\\-|]|tag\\s+plate|name\\s*plate|cable\\s+gland|indicator\\s+housing|housing\\s*[:\\-|]|fastener|nut|bolt)\\b(?!.*\\b(?:wetted|chamber|float|probe|displacer|end\\s+block)\\b)",
+      "PROCESS_CONNECTION_ROLE": "(?i)\\b(?:cable\\s+gland|cable\\s+entry|conduit|gland\\s+size|drain\\s+valve|vent\\s+valve)\\b(?!.*\\b(?:process\\s+conn|mounting\\s+flange|nozzle)\\b)"
+    },
+    "temperature_line_exclusion_regex": "(?i)\\b(?:amb(?:ient)?\\s*temp|max\\.?\\s*amb|storage\\s*temp)\\b(?!.*\\b(?:operating|working|process)\\b)",
+    "pressure_line_exclusion_regex": "(?i)\\b(?:hydro\\w*|test\\s+press\\w*|max\\.?\\s*test\\s+press\\w*|burst\\w*|proof\\s+press\\w*)(?!.*\\b(?:operating|working)\\b)",
+    "min_gauge_cc_mm": 150,
+    "max_gauge_cc_mm": 30000,
+    "min_pressure_bar_g": "-1.013250",
+    "max_pressure_bar_g": "500.0",
+    "tag_extraction_policy": {
+      "isa_tag_regex": "\\b(?:[A-Z]{1,4})[-\\s]?\\d{2,5}[A-Z]?(?:/[A-Z0-9]{1,4})?\\b",
+      "kks_tag_regex": "\\b\\d{1,2}[A-Z]{3}\\d{2}[A-Z]{2}\\d{3}[A-Z]?\\b",
+      "non_tag_standard_exclusion_regex": "(?i)^(?:SS\\s*3(?:04|16|21|47)L?|PN\\s*\\d{1,3}|ISO\\s*\\d{3,5}|IEC\\s*\\d{4,5}|ASME\\s*B\\d+|API\\s*\\d+|DIN\\s*\\d+|IS\\s*\\d+|IP\\s*6[5-8]|EX\\s*[DEI]|RS\\s*[-]?\\s*(?:485|232|422))$"
+    },
+    "multi_length_split_regex": "(?i)(\\d{2,5}(?:\\s*/\\s*\\d{2,5})+)\\s*(mm|cm|m|inch|in|\\\")\\s*(?:[x\u00d7*]\\s*(\\d{1,4})\\s*(?:ea|nos\\.?|pcs)?)?",
+    "tank_multiplier_regex": "(?i)(\\d{1,4})\\s*(?:tanks?|vessels?|silos?|drums?|boilers?)\\s*[x\u00d7*]\\s*(\\d{1,4})\\s*(?:[a-z\\s]{1,30}?)?(?:/\\s*(?:tank|vessel|silo|drum|boiler)|each|per\\s+(?:tank|vessel))",
+    "option_xor_cue_regexes": [
+      "(?i)\\boption\\s*[a-z0-9]\\b",
+      "(?i)\\balternat(?:e|ive)\\s*(?:offer|option)?\\b",
+      "(?i)\\beither\\b.*\\bor\\b"
+    ],
+    "verbal_assertion_cue_regexes": [
+      "(?i)\\bas\\s+discussed\\b",
+      "(?i)\\btelecon\\b",
+      "(?i)\\bverbally\\s+(?:confirmed|agreed|informed)\\b",
+      "(?i)\\bper\\s+phone\\s+call\\b"
+    ],
+    "cross_enquiry_ref_regex": "(?i)\\b(?:ref(?:erence)?\\s*(?:earlier|previous|prior)?\\s*(?:enquiry|enq|offer|quote|qtn)|repeat\\s+order\\s+(?:of|ref)|supersedes?)\\s*[:\\-#]?\\s*([A-Z0-9/_-]{3,40})"
+  },
+  "cognitive_attention_policy": {
+    "frozen_skill_header": "SKILL_CONTRACT_V2: Perform strict ontology-graph and vector-RRF parametric slot lifting. Never fabricate unobservable buyer parameters; preserve hard physical safety vetoes and emit explicit edge-relaxation traces.",
+    "zone_2_max_tokens": 1500,
+    "chars_per_token_estimate": 4,
+    "max_candidate_families": 6,
+    "max_edges_in_prompt": 8,
+    "max_cegar_cycles": 3,
+    "coupled_join_delimiter": " X ",
+    "default_open_world_token": "O",
+    "default_abstention_token": "Specify",
+    "default_service_label": "Level / Process Instrumentation",
+    "hazardous_capability_flag": "HAZARDOUS_EXD",
+    "zone_1_max_tokens": 1600,
+    "zone_2_per_subgroup_max_tokens": 300,
+    "zone_3_max_tokens": 2400,
+    "zone_3_max_coupled_subclusters": 40,
+    "zone_3_max_utf8_bytes": 12288,
+    "zone_4_max_tokens": 644,
+    "total_max_tokens": 6144,
+    "expand_state_handle_max_tokens": 400,
+    "reversible_handle_max_bytes": 64
+  },
+  "uat_scoring_rubric": {
+    "basis_points": 10000,
+    "weight_exact_bps": 4000,
+    "weight_cone_bps": 4000,
+    "weight_abstain_bps": 2000,
+    "exact_family_bps": 4000,
+    "exact_char_bps": 3500,
+    "exact_slot_bps": 2500,
+    "cone_admissible_bps": 7500,
+    "cone_dim_bps": 2500,
+    "dim_tolerance_mm": 2,
+    "false_abstain_penalty_bps": 2500,
+    "coupled_delimiter_pattern": "\\s+X\\s+",
+    "coupled_join_str": " X ",
+    "slot_alias_remap": {
+      "moc": "wetted_material",
+      "material": "wetted_material",
+      "wetted_moc": "wetted_material",
+      "connection": "process_connection",
+      "proc_conn": "process_connection",
+      "enclosure": "enclosure_rating",
+      "series": "construction_series"
+    },
+    "ppi_lcb95_min_threshold_bps": 9500,
+    "tier_b_pass_k_trials": 3
+  },
+  "commercial_v1_policy": {
+    "out_of_scope_banner": "Quoted Separately in Commercial Offer (Technical Offer Only \u2014 v1)",
+    "standard_delivery_weeks_note": "4-6 Weeks from receipt of technically & commercially clear order",
+    "delivery_term_note": "4-6 Weeks",
+    "inspection_note": "Internal / As per approved QAP",
+    "documentation_note": "Warranty & Test Certificate",
+    "validity_note": "30 Days",
+    "warranty_note": "12 months from dispatch or 18 months from supply against manufacturing defects",
+    "warranty_policy_by_scope": {
+      "IN_HOUSE_CATALOG": {
+        "warranty_clause_code": "WARR-INHOUSE-12M-18M",
+        "warranty_duration_days": 365,
+        "return_to_base_required": false,
+        "rendered_clause_text": "12 months from commissioning or 18 months from date of dispatch, whichever is earlier, against manufacturing defects.",
+        "aligned_certificate_clause_text": "Warranty Certificate: 12 months from commissioning or 18 months from dispatch against manufacturing defects."
+      },
+      "BOUGHT_OUT_VENDOR_RFQ": {
+        "warranty_clause_code": "WARR-OEM-BACKTOBACK-12M",
+        "warranty_duration_days": 365,
+        "return_to_base_required": false,
+        "rendered_clause_text": "Back-to-back OEM manufacturer warranty (12 months from dispatch) subject to OEM terms.",
+        "aligned_certificate_clause_text": "OEM Back-to-Back Warranty Certificate: 12 months from dispatch as per OEM terms."
+      },
+      "FOREIGN_RMA_REPAIR": {
+        "warranty_clause_code": "WARR-RMA-REPAIR-90D-RTB",
+        "warranty_duration_days": 90,
+        "return_to_base_required": true,
+        "rendered_clause_text": "90 days return-to-base workmanship warranty strictly limited to repaired/replaced sub-assemblies.",
+        "aligned_certificate_clause_text": "Repair Service Warranty Certificate: 90 days return-to-base on repaired sub-assemblies only."
+      },
+      "AFTERMARKET_SPARES": {
+        "warranty_clause_code": "WARR-SPARES-6M-FITMENT",
+        "warranty_duration_days": 180,
+        "return_to_base_required": true,
+        "rendered_clause_text": "6 months from date of dispatch against manufacturing defects on supplied spare parts (excluding wear consumables).",
+        "aligned_certificate_clause_text": "Spare Parts Warranty Certificate: 6 months from dispatch on supplied spares (non-consumable defects)."
+      },
+      "OUT_OF_SCOPE_REGRET": {
+        "warranty_clause_code": "WARR-NOT-APPLICABLE-REGRET",
+        "warranty_duration_days": 0,
+        "return_to_base_required": false,
+        "rendered_clause_text": "Not applicable \u2014 item is outside manufacturing scope and listed in the Regret Schedule.",
+        "aligned_certificate_clause_text": "Not applicable for out-of-scope regretted items."
+      }
+    }
+  },
+  "proposal_exporter_policy": {
+    "quote_reference_prefix": "PTLW",
+    "quote_reference_template": "{prefix}/{padded_id}{rev_suffix}/26-27",
+    "case_id_pad_width": 5,
+    "form_number": "MK-01-10",
+    "company_title": "PUNE TECHTROL PVT. LTD.",
+    "document_subtitle": "TECHNICAL QUOTATION OFFER",
+    "commercial_scope_banner": "Quoted Separately in Commercial Offer",
+    "pdf_datasheet_header": "ISA-20 INSTRUMENT TECHNICAL DATASHEET",
+    "xlsx_sheet1_name": "Master Tag & Model Schedule",
+    "xlsx_sheet2_name": "Open Specify & O Checklist",
+    "xlsx_sheet3_name": "Deontic Compliance Matrix",
+    "signoff_line": "For PUNE TECHTROL PVT. LTD. \u2014 Authorized Signatory",
+    "division_prefix_routing_rules": {
+      "LEVEL_GAUGE_SWITCH_DEFAULT": "PTLW/",
+      "FLOW_AND_PROCESS_DIVISION": "PTLD/",
+      "EXPORT_OVERSEAS": "PTLW/EXP/"
+    },
+    "company_kyc_profile": {
+      "legal_entity_name": "Pune Techtrol Pvt. Ltd.",
+      "registered_address_lines": [
+        "S-18, MIDC Bhosari, Pune - 411026, Maharashtra, India"
+      ],
+      "home_country_iso2": "IN",
+      "home_subdivision_code": "27",
+      "tax_registrations": [
+        {
+          "schema_code": "IN_PAN",
+          "identifier_value": "AABCP1274H"
+        },
+        {
+          "schema_code": "IN_GSTIN",
+          "identifier_value": "27AABCP1274H1ZI"
+        }
+      ],
+      "bank_mandate_reference": "SOR-BANK-MANDATE-VERIFIED-REF",
+      "statutory_cert_refs": [
+        "ISO 9001:2015",
+        "ISO 14001:2015",
+        "ISO 45001:2018",
+        "CIMFR / PESO / ATEX / IECEx (as applicable per family)"
+      ]
+    },
+    "local_agent_contact_block": {
+      "agent_name": "Authorized Regional Representative",
+      "contact_lines": [
+        "Local Channel Support Desk"
+      ],
+      "default_enabled": false
+    },
+    "forbidden_tokens_when_suppressed": [
+      "Authorized Regional Representative",
+      "Local Channel Support Desk",
+      "Local Agent",
+      "Commission Agent"
+    ],
+    "forbidden_internal_leak_tokens": [
+      "START PRODUCTION",
+      "INTERNAL COSTING",
+      "PTPL.NET",
+      "MARGIN SHEET",
+      "DRAFT DO NOT ISSUE",
+      "CONFIDENTIAL COST WORKSHEET"
+    ]
+  },
+  "finops_policy": {
+    "monthly_ceiling_inr": 50000,
+    "estimated_stage2_monthly_run_rate_inr": 14850,
+    "budget_utilization_pct": 29.7,
+    "prompt_cache_hit_ratio_target": 0.824,
+    "daily_budget_cap_inr": "500.0000",
+    "cloud_spend_inr": "0.0000",
+    "estimated_prefix_cache_reuse_pct": 82.4,
+    "prompt_cache_hit_ratio_target_bps": 8240,
+    "monthly_wall4_ceiling_micro_inr": 50000000000,
+    "monthly_demand_envelope_micro_inr": 35000000000,
+    "daily_demand_soft_cap_micro_inr": 2500000000,
+    "per_quote_hard_cap_micro_inr": 35000000
+  },
+  "notary_policy": {
+    "default_notary_seed_label": "GUARDRAIL-NOTARY-SIDECAR-ED25519-SEED-V1",
+    "default_engineer_id": "ENG-WORKBENCH-01",
+    "human_approval_auth_mode": "ENTRA_OIDC_STEPUP_RS256",
+    "max_stepup_auth_age_seconds": 900,
+    "notary_key_role_scope": "WORKBENCH_GOVERNANCE"
+  },
+  "supply_optical_policy": {
+    "policy_version": 1,
+    "controls": {
+      "batch_cap_micro_inr": 850000000,
+      "subbatch_pages_count": 5,
+      "lease_ttl_seconds": 90,
+      "cli_instant_drain_max_jobs": 8,
+      "cli_instant_drain_max_rounds": 30,
+      "studio_eager_sidecar_hydrate_max_pages": 40
+    },
+    "calibration": {
+      "standard_raster_dpi": 300,
+      "skew_poly_threshold_bps": 35,
+      "span_angle_poly_threshold_cdeg": 35,
+      "default_roi_padding_bps": 150,
+      "numeric_effective_dpi_amber_floor": 220,
+      "amber_conflict_conf_cap_bps": 8800,
+      "word_conf_high_floor_bps": 9500,
+      "min_non_ws_chars_signal1": 15,
+      "gibberish_threshold_bps": 800,
+      "latin_ext_threshold_bps": 500,
+      "min_ascii_vowel_bps": 1500,
+      "max_safe_consonant_run": 9,
+      "line_min_alpha_for_vowel_check": 18,
+      "hybrid_line_bad_ratio_bps": 1500,
+      "hybrid_line_min_vowel_bps": 1000,
+      "vector_grid_snap_tol_bps": 80,
+      "ray_angle_cluster_cdeg": 800,
+      "ray_perp_tol_bps": 160,
+      "ray_short_syllable_gap_bps": 140,
+      "band_perp_merge_tol_bps": 350,
+      "table_caption_max_gap_bps": 450,
+      "borderless_kv_min_rows": 4,
+      "spanning_banner_min_width_bps": 6200,
+      "column_band_width_bps": 3400,
+      "default_table_conf_bps": 9750,
+      "default_kv_conf_bps": 9700,
+      "default_prose_conf_bps": 9800,
+      "default_callout_conf_bps": 9600
+    },
+    "lexical_rules": {
+      "decorative_bullet_codepoints": [
+        8226,
+        8227,
+        9642,
+        9679,
+        9702,
+        61550,
+        61558,
+        61607,
+        61623,
+        61656,
+        61692
+      ],
+      "fake_degree_before_temp_regex": "(\\d[\\d\\s\\u00a0]*)[\\u2070\\u00ba\\u02da\\u2218](\\s*[CFK](?![A-Za-z]))",
+      "header_temp_fake_degree_regex": "(?i)(\\btemp(?:erature)?\\.?[\\s\\u00a0(:]*)[\\u2070\\u00ba\\u02da\\u2218](\\s*[CFK](?![A-Za-z]))",
+      "angular_fake_degree_regex": "\\b(45|90|180|270|360)[\\u2070\\u02da\\u2218](?![0-9A-Za-z])",
+      "cryo_minus_before_digit_regex": "[\\u2010\\u2011\\u2012\\u2212](?=[\\s\\u00a0]*\\d)",
+      "standard_ligature_pairs": [
+        ["\ufb00", "ff"],
+        ["\ufb01", "fi"],
+        ["\ufb02", "fl"],
+        ["\ufb03", "ffi"],
+        ["\ufb04", "ffl"],
+        ["\ufb05", "st"],
+        ["\ufb06", "st"]
+      ],
+      "metrology_equiv_pairs": [
+        ["\u00bd", "1/2"],
+        ["\u00bc", "1/4"],
+        ["\u00be", "3/4"],
+        ["\u215b", "1/8"],
+        ["\u215c", "3/8"],
+        ["\u215d", "5/8"],
+        ["\u215e", "7/8"],
+        ["\u2300", "\u00d8"],
+        ["\u00f8", "\u00d8"],
+        ["+/-", "\u00b1"],
+        ["\u00b5", "\u03bc"],
+        ["\u2126", "\u03a9"]
+      ],
+      "homoglyph_skeleton_pairs": [
+        ["0", "O"],
+        ["1", "I"],
+        ["L", "I"],
+        ["5", "S"],
+        ["8", "B"]
+      ],
+      "dropout_punctuation_chars": ["/", ".", "-"],
+      "low_conf_metrology_symbols": ["\u00b1", "\u00d8", "/", "%"],
+      "status_watermark_phrases": [
+        "OBSOLETE",
+        "SUPERSEDED",
+        "DO NOT USE",
+        "CANCELLED",
+        "CANCELED",
+        "WITHDRAWN",
+        "DISCONTINUED",
+        "FOR REFERENCE ONLY",
+        "DRAFT",
+        "NOT FOR CONSTRUCTION",
+        "PRELIMINARY"
+      ],
+      "ordering_title_regex": "(?i)\\b(ordering\\s+(?:information|code|details|table|matrix|guide)|model\\s+(?:identification|selection|code|numbering)|how\\s+to\\s+order)\\b",
+      "numbered_slot_header_regex": "^\\s*(?:0?[1-9]|[12][0-9])\\s*[.):\\-]\\s*[A-Za-z]",
+      "footnote_line_start_regex": "(?i)^\\s*(\\*{1,3}|\\u2020|\\u2021|note\\s*\\d*\\s*[:.\\-]|n\\.?b\\.?\\s*[:.\\-])",
+      "infix_multiply_regex": "\\d\\s*\\*\\s*\\d",
+      "inline_callout_token_regex": "(?P<lead>\\*{1,3}|[\\u2020\\u2021])?(?P<core>[A-Za-z0-9][A-Za-z0-9./\"'\\-]*)(?P<trail>\\*{1,3}|[\\u2020\\u2021])?",
+      "table_label_regex": "(?i)\\btable[\\s\\-]*([0-9]+[A-Za-z]?)\\b",
+      "cross_ref_regex": "(?i)\\b(?:refer|see)\\s+(?:to\\s+)?(?:table[\\s\\-]*[0-9A-Za-z]+|page\\s*[0-9]+|respective\\s+catalogs?[^.;\\n]{0,60}|catalog\\s+of\\s+[A-Za-z0-9\\-_, ]{2,40})",
+      "legend_equation_regex": "^\\s*[A-Z]{1,6}\\s*=\\s*[A-Za-z][A-Za-z0-9 /()\\-]{2,}",
+      "colon_kv_line_regex": "^\\s*[A-Za-z][A-Za-z0-9 ./()\\-]{1,38}\\s*:\\s*\\S+",
+      "digit_sandwich_confusable_regex": "\\d[IOl]\\d|[IO]\\d{2,}|\\d{2,}[IO]\\b",
+      "si_rn_confusable_regex": "\\brn(?:A|V|m|s|bar|Pa|Hz|W)\\b",
+      "ordering_code_hint_token": "CODE",
+      "discrete_sku_header_tokens": [
+        "MODEL NO",
+        "PART NO",
+        "CAT NO",
+        "ITEM CODE",
+        "SKU"
+      ],
+      "pressure_temp_rating_regex": "\\b\\d+\\s*(?:\\u00b0C|DEGC|BAR|KG/CM)",
+      "inline_pt_qualifier_tokens": [
+        "UPTO",
+        "MAX"
+      ],
+      "dimensional_mm_tokens": [
+        "PCD",
+        "CC ",
+        "VISIBILITY",
+        "WALL THICKNESS",
+        "(MM)",
+        "DIM"
+      ],
+      "pad_mounting_tokens": [
+        "WELDING PAD",
+        "MOUNTING PAD",
+        "BOLT SIZE",
+        "STUD"
+      ],
+      "smoke_sample_filenames": [
+        "Consolidated catalog 2024.pdf",
+        "MLG.pdf",
+        "MLG Detail Broucher.pdf",
+        "FGSO_FGSI.pdf",
+        "RFG-TFG.pdf"
+      ]
+    }
+  },
+  "demand_optical_policy": {
+    "slash_cid_token_regex": "(?:/[iIgG]?\\d{1,4}){4,}|(?<![A-Za-z0-9])/i\\d{1,4}\\b",
+    "min_slash_cid_runs_signal2": 3,
+    "slash_cid_token_ratio_bps": 1500,
+    "shifted_punct_token_ratio_bps": 1800,
+    "exempt_unicode_script_ranges": [
+      [
+        2304,
+        2431
+      ],
+      [
+        1536,
+        1791
+      ],
+      [
+        192,
+        255
+      ]
+    ],
+    "demand_auto_raster_page_cap": 25,
+    "always_optical_t4_gtc": false,
+    "signal5_min_pua_checkbox_count": 2,
+    "signal5_max_annotations_per_page": 2000,
+    "signal5_strikeout_overlap_bps": 5000,
+    "signal5_selection_mark_conf_floor_bps": 9500,
+    "signal5_cad_shx_subject_tokens": [
+      "AUTOCAD SHX TEXT"
+    ],
+    "tenant_author_patterns": []
+  },
+  "portfolio_scope_policy": {
+    "abstention_floor_bps": 8500,
+    "in_house_isa_prefixes_and_keywords": {
+      "isa_prefixes": [
+        "LG",
+        "LI",
+        "LT",
+        "LIT",
+        "LS",
+        "LSL",
+        "LSH",
+        "LSLL",
+        "LSHH",
+        "LIC",
+        "SG",
+        "FS",
+        "FSL",
+        "FSH",
+        "TW"
+      ],
+      "keywords": [
+        "level gauge",
+        "magnetic level gauge",
+        "reflex level gauge",
+        "transparent level gauge",
+        "tubular level gauge",
+        "level switch",
+        "float switch",
+        "displacer switch",
+        "level transmitter",
+        "sight glass",
+        "sight flow indicator",
+        "thermowell",
+        "flow switch",
+        "radar level",
+        "ultrasonic level",
+        "tuning fork",
+        "capacitance level"
+      ]
+    },
+    "bought_out_partner_rules": {
+      "allow_oem_partner_correlation": true,
+      "isolate_subvendor_offers_to_sourcing": true,
+      "oem_partner_keywords": [
+        "hawk",
+        "allpronix",
+        "atmi",
+        "introl",
+        "unitrol",
+        "eureka"
+      ]
+    },
+    "aftermarket_spares_signals": [
+      "spare",
+      "spares",
+      "roller",
+      "flapper",
+      "float",
+      "gasket",
+      "mica shield",
+      "sight glass spare",
+      "repair kit",
+      "micro-switch",
+      "transmitter assembly",
+      "reed chain",
+      "o-ring",
+      "seal kit"
+    ],
+    "rma_repair_signals": [
+      "repair",
+      "servicing",
+      "calibration service",
+      "rma",
+      "return material",
+      "faulty unit",
+      "overhaul",
+      "reconditioning",
+      "testing and repair"
+    ],
+    "out_of_scope_isa_prefixes_and_nouns": {
+      "isa_prefixes": [
+        "PT",
+        "PG",
+        "PI",
+        "DPT",
+        "PS",
+        "TT",
+        "TG",
+        "FT",
+        "FE",
+        "CV",
+        "PSV"
+      ],
+      "excluded_in_house_prefixes": [
+        "TW"
+      ],
+      "nouns": [
+        "pressure transmitter",
+        "pressure gauge",
+        "differential pressure transmitter",
+        "pressure switch",
+        "temperature transmitter",
+        "temperature gauge",
+        "flow transmitter",
+        "orifice plate",
+        "control valve",
+        "pressure safety valve"
+      ],
+      "regret_rationale_template": "Regret \u2014 {item_summary} falls outside our active manufacturing & partner catalog scope."
+    }
+  },
+  "missing_fact_policy": {
+    "TIER_A_SPECIFY_PRE_PO": [
+      "tag_plate_engraving",
+      "cable_gland_thread",
+      "paint_shade",
+      "display_unit",
+      "scale_graduation_unit",
+      "enclosure_color"
+    ],
+    "TIER_B_PHYSICS_DERIVED_OR_RATIFIED_DEFAULT": [
+      "saturation_temperature_c",
+      "hydrostatic_head_bar",
+      "ambient_operating_temperature_c",
+      "reference_specific_gravity_named_liquid"
+    ],
+    "TIER_C_SAFETY_OR_SIZING_DEFERRAL": [
+      "hazardous_zone_and_gas_group",
+      "center_to_center_length_mm",
+      "immersion_insertion_length_mm",
+      "specific_gravity_unnamed_medium",
+      "steam_boiler_operating_pressure_temp",
+      "installed_base_serial_or_wo_for_spares",
+      "process_connection_flange_standard_rating"
+    ]
+  },
+  "toxic_input_guard_policy": {
+    "solid_phase_service_tokens": [
+      "hopper",
+      "silo",
+      "powder",
+      "ash",
+      "fly ash",
+      "coal",
+      "clinker",
+      "cement",
+      "bin",
+      "granules",
+      "pellets",
+      "bulk solid",
+      "dry solid",
+      "limestone"
+    ],
+    "liquid_only_family_codes": [
+      "MLG",
+      "MLGB",
+      "RFG",
+      "RFGB",
+      "TFG",
+      "TFGB",
+      "BTFG",
+      "WFG",
+      "TBLG",
+      "TTG",
+      "TTGB",
+      "MTTG",
+      "OLG",
+      "FTG",
+      "FPS",
+      "FPSB",
+      "FPSO",
+      "VFSL",
+      "VFSS",
+      "DS"
+    ],
+    "switch_polarity_rules": {
+      "LOW": "FALLING",
+      "HIGH": "RISING"
+    },
+    "max_intra_doc_range_ratio_bps": 20000,
+    "min_pressure_bar_g": "-1.013250",
+    "max_pressure_bar_g": "500.0",
+    "min_temperature_c": "-200.0",
+    "max_temperature_c": "1200.0"
+  },
+  "schedule_limits_policy": {
+    "max_extracted_tags": null,
+    "pdf_max_pages_spec": null,
+    "pdf_max_pages_gtc": null,
+    "pdf_max_spans_per_doc": null,
+    "ole2_max_text_runs": null,
+    "max_multi_spec_attachments": null,
+    "max_inline_family_segments": null,
+    "max_line_item_qty": 10000,
+    "jsonb_overflow_threshold_bytes": 65536
+  },
+  "tax_jurisdiction_policy": {
+    "seller_country_iso2": "IN",
+    "seller_subdivision_code": "27",
+    "default_market_binding_code": "DOMESTIC_INDIA",
+    "rules": {
+      "INTRA_SUBDIVISION_TAX_RULE": {
+        "routed_regime_code": "INTRA_SUBDIVISION_CGST_SGST",
+        "rendered_tax_clause_text": "Intra-state supply (CGST + SGST extra as applicable at prevailing statutory HSN rate)."
+      },
+      "INTER_SUBDIVISION_TAX_RULE": {
+        "routed_regime_code": "INTER_SUBDIVISION_IGST",
+        "rendered_tax_clause_text": "Inter-state supply (IGST extra as applicable at prevailing statutory HSN rate)."
+      },
+      "EXPORT_ZERO_RATED_RULE": {
+        "routed_regime_code": "EXPORT_ZERO_RATED_LUT",
+        "rendered_tax_clause_text": "Zero-rated export supply under LUT / SEZ endorsement without payment of IGST."
+      }
+    }
+  },
+  "chiral_gtc_classification_policy": {
+    "min_classification_conf_bps": 9500,
+    "technical_compliance_cues": [
+      "qap",
+      "itp",
+      "quality assurance plan",
+      "inspection and test plan",
+      "hydro test",
+      "hydrostatic test",
+      "ndt",
+      "radiography",
+      "pmi",
+      "nace",
+      "ibr",
+      "atex",
+      "iecex",
+      "peso",
+      "cimfr",
+      "painting",
+      "surface preparation",
+      "export packing",
+      "country of origin",
+      "local content",
+      "make in india",
+      "witness inspection",
+      "final documentation",
+      "as-built drawing",
+      "material test certificate",
+      "en 10204 3.1"
+    ],
+    "commercial_handoff_cues": [
+      "payment terms",
+      "liquidated damages",
+      "ld cap",
+      "performance bank guarantee",
+      "pbg",
+      "emd",
+      "earnest money",
+      "security deposit",
+      "warranty",
+      "defect liability",
+      "arbitration",
+      "jurisdiction",
+      "force majeure",
+      "price validity",
+      "unilateral return",
+      "taxes and duties",
+      "gst",
+      "freight",
+      "insurance",
+      "incoterms"
+    ],
+    "deviation_table_copy_cues": [
+      "deviations stated elsewhere",
+      "void elsewhere",
+      "deviation schedule only",
+      "deviations must be listed in buyer format",
+      "commercial and technical deviation sheet"
+    ],
+    "anti_intermediary_suppression_cues": [
+      "no local agent",
+      "without intermediary",
+      "direct manufacturer only",
+      "prohibition of agents",
+      "no commission agent",
+      "direct bidding mandatory"
+    ]
+  },
+  "precedent_sanitizer_overrides": {
+    "purged_legacy_seed_aliases": [
+      [
+        "0-40 M",
+        "FAMILY"
+      ],
+      [
+        "LIME TANK LIT CONTROLLER",
+        "FAMILY"
+      ],
+      [
+        "MLGB",
+        "FAMILY"
+      ],
+      [
+        "PN 16",
+        "CONNECTION"
+      ],
+      [
+        "PN 40",
+        "CONNECTION"
+      ],
+      [
+        "PN16",
+        "CONNECTION"
+      ],
+      [
+        "PN40",
+        "CONNECTION"
+      ],
+      [
+        "PRODUCT RETURN",
+        "FAMILY"
+      ],
+      [
+        "RFGB",
+        "FAMILY"
+      ],
+      [
+        "SET",
+        "FAMILY"
+      ],
+      [
+        "THREE LEVEL MEASUREMENT",
+        "FAMILY"
+      ],
+      [
+        "TTGB",
+        "FAMILY"
+      ]
+    ],
+    "sovereign_family_codes": [
+      "FPS",
+      "FPSB",
+      "MLG",
+      "MLGB",
+      "MTTG",
+      "RFG",
+      "RFGB",
+      "TFG",
+      "TFGB",
+      "TTG",
+      "TTGB"
+    ]
+  }
+}

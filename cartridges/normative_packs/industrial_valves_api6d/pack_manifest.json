@@ -1,0 +1,399 @@
+{
+  "schema_version": "stratum-beta-pack/v2",
+  "vertical_slug": "industrial_valves_api6d",
+  "pack_semver": "1.0.0",
+  "vertical_extensions": {
+    "industrial_valves_api6d_v1": {
+      "family_classification_rules": {
+        "material_track": [
+          {
+            "keywords": [
+              "sour",
+              "nace",
+              "duplex"
+            ],
+            "track": "INDUSTRIAL_SS_NATIVE"
+          }
+        ],
+        "sensing_geometry": [
+          {
+            "keywords": [
+              "trunnion",
+              "ball",
+              "gate",
+              "butterfly"
+            ],
+            "geometry": "VALVE_FULL_BORE_PORT"
+          }
+        ],
+        "application_archetype": [
+          {
+            "keywords": [
+              "ball valve",
+              "gate valve",
+              "butterfly valve"
+            ],
+            "archetype": "ISOLATION_SHUTOFF_VALVE"
+          }
+        ]
+      }
+    }
+  },
+  "linker_profile": {
+    "vertical_slug": "industrial_valves_api6d",
+    "pack_semver": "1.0.0",
+    "expected_decision_table_ids": [
+      "VALVE_DT01",
+      "VALVE_DT02",
+      "VALVE_DT03"
+    ],
+    "expected_total_drg_states": 24,
+    "geometry_clearance_probes": [
+      {
+        "probe_id": "VALVE_FLANGE_RATING_MISMATCH",
+        "left_norm": "ASME_B16_5",
+        "right_norm": "EN_1092_1"
+      }
+    ],
+    "statutory_cousin_regime_codes": [
+      "API_6D",
+      "API_607",
+      "ASME_B16_34",
+      "ATEX",
+      "CE_PED",
+      "NACE_MR0175"
+    ],
+    "vertical_vocabulary_blocklist_for_alpha_ast": [
+      "trunnion ball valve",
+      "api 6d",
+      "api 607",
+      "fire safe valve",
+      "industrial_valves_api6d",
+      "gate valve",
+      "butterfly valve"
+    ]
+  },
+  "declarative_formulas": [
+    {
+      "formula_code": "industrial_valves_api6d.stem_breakaway_torque_nm",
+      "display_label": "API 6D Stem Breakaway Torque",
+      "output_var_key": "breakaway_torque_nm",
+      "output_unit_symbol": "Nm",
+      "output_si_exponents": [
+        1,
+        2,
+        -2,
+        0,
+        0
+      ],
+      "variables": [
+        {
+          "var_key": "dp_bar",
+          "si_exponents": [
+            1,
+            -1,
+            -2,
+            0,
+            0
+          ],
+          "min_val": "0",
+          "max_val": "420"
+        }
+      ],
+      "root": {
+        "op": "MUL",
+        "args": [
+          {
+            "op": "VAR",
+            "name": "dp_bar"
+          },
+          {
+            "op": "CONST",
+            "value": "25"
+          }
+        ]
+      },
+      "quantize_step": "0.1"
+    }
+  ],
+  "declarative_decision_tables": [
+    {
+      "table_id": "VALVE_DT01",
+      "hit_policy": "UNIQUE",
+      "input_axes": [
+        "valve_type",
+        "pressure_class"
+      ],
+      "rules": [
+        {
+          "rule_id": "VDT01_R01",
+          "conditions": {
+            "state_idx": 1
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R02",
+          "conditions": {
+            "state_idx": 2
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R03",
+          "conditions": {
+            "state_idx": 3
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R04",
+          "conditions": {
+            "state_idx": 4
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R05",
+          "conditions": {
+            "state_idx": 5
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R06",
+          "conditions": {
+            "state_idx": 6
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R07",
+          "conditions": {
+            "state_idx": 7
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R08",
+          "conditions": {
+            "state_idx": 8
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R09",
+          "conditions": {
+            "state_idx": 9
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R10",
+          "conditions": {
+            "state_idx": 10
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R11",
+          "conditions": {
+            "state_idx": 11
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT01_R12",
+          "conditions": {
+            "state_idx": 12
+          },
+          "verdict": "ADMISSIBLE"
+        }
+      ]
+    },
+    {
+      "table_id": "VALVE_DT02",
+      "hit_policy": "UNIQUE",
+      "input_axes": [
+        "fluid_service",
+        "firesafe"
+      ],
+      "rules": [
+        {
+          "rule_id": "VDT02_R01",
+          "conditions": {
+            "state_idx": 1
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT02_R02",
+          "conditions": {
+            "state_idx": 2
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT02_R03",
+          "conditions": {
+            "state_idx": 3
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT02_R04",
+          "conditions": {
+            "state_idx": 4
+          },
+          "verdict": "ADMISSIBLE"
+        }
+      ]
+    },
+    {
+      "table_id": "VALVE_DT03",
+      "hit_policy": "SAFETY_MONOTONE_MINIMUM",
+      "input_axes": [
+        "actuator_torque",
+        "stem_margin"
+      ],
+      "rules": [
+        {
+          "rule_id": "VDT03_R01",
+          "conditions": {
+            "state_idx": 1
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT03_R02",
+          "conditions": {
+            "state_idx": 2
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT03_R03",
+          "conditions": {
+            "state_idx": 3
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT03_R04",
+          "conditions": {
+            "state_idx": 4
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT03_R05",
+          "conditions": {
+            "state_idx": 5
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT03_R06",
+          "conditions": {
+            "state_idx": 6
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT03_R07",
+          "conditions": {
+            "state_idx": 7
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "VDT03_R08",
+          "conditions": {
+            "state_idx": 8
+          },
+          "verdict": "ADMISSIBLE"
+        }
+      ]
+    }
+  ],
+  "adaptive_ui_panels": [
+    {
+      "panel_id": "industrial_valves_api6d.torque_safety_checker",
+      "widget_kind": "ENVELOPE_AND_RATING_CHECKER",
+      "visibility_tier": "L1_STANDARD_TAB",
+      "display_label": "Actuator Torque & P-T Rating Checker",
+      "activation_attribute_key": "pressure_class",
+      "activation_expected_values": [
+        "CLASS_150",
+        "CLASS_300",
+        "CLASS_600"
+      ],
+      "formula_or_table_ref_id": "industrial_valves_api6d.stem_breakaway_torque_nm"
+    },
+    {
+      "panel_id": "industrial_valves_api6d.valve_drg_matrix",
+      "widget_kind": "DECISION_TABLE_MATRIX",
+      "visibility_tier": "L1_STANDARD_TAB",
+      "display_label": "API 6D Valve Isolation Rules",
+      "activation_attribute_key": "fire_safe_cert",
+      "activation_expected_values": [
+        "API_607",
+        "ISO_10497"
+      ],
+      "formula_or_table_ref_id": "VALVE_DT02"
+    }
+  ],
+  "subpack_digest_rules": [
+    {
+      "pack_code": "PACK_VALVE_PT_ASME_B16_34",
+      "component_file": "safety_standards.json",
+      "json_section_keys": [
+        "pt_curves"
+      ]
+    },
+    {
+      "pack_code": "PACK_VALVE_CORROSION_NACE",
+      "component_file": "safety_standards.json",
+      "json_section_keys": [
+        "isocorrosion_bands"
+      ]
+    },
+    {
+      "pack_code": "PACK_VALVE_FLANGE_GEOMETRY",
+      "component_file": "safety_standards.json",
+      "json_section_keys": [
+        "flange_drillings",
+        "pipe_schedules",
+        "thread_specs"
+      ]
+    },
+    {
+      "pack_code": "PACK_VALVE_API6D_STATUTORY",
+      "component_file": "safety_standards.json",
+      "json_section_keys": [
+        "statutory_poset",
+        "kg_edges"
+      ]
+    }
+  ],
+  "registered_component_files": [
+    {
+      "filename": "physics_and_lexicon.json",
+      "dataset_sha256": "c99544b2a36bd56ba4a694a2e02d3d35d73cfd0e3df5c017f95aaafab3ea6bfe",
+      "is_mandatory": true
+    },
+    {
+      "filename": "safety_standards.json",
+      "dataset_sha256": "4bd79cf2fb912f7b2143e8d7d35fbf3f1dfdafdf75899f13a1d060f090ad62da",
+      "is_mandatory": true
+    },
+    {
+      "filename": "tax_and_kyc_standards.json",
+      "dataset_sha256": "96734da9ee2a3d45c398ca04aacc7d4a8e7782ac35379d6621bbfe13b7be5355",
+      "is_mandatory": true
+    }
+  ],
+  "pack_jcs_sha256": "029a8fd76a7c24315d1a49227e768f736269f6584d8d070f5537772ab984050e",
+  "signer_key_id": "platform-stratum-beta-k1",
+  "ed25519_sig_hex": "c513c4d76a627c35441481d8e190e2c1021026a5a0ec3d5a037acc28ade6976cc36d31b04463a3d54879ee08ca324aa22c41b91dbe4601c38fa4578dc4f91f0a"
+}

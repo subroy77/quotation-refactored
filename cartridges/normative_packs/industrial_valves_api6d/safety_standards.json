@@ -1,0 +1,278 @@
+{
+  "schema_version": "stratum_beta.safety_standards.v2",
+  "vertical_slug": "industrial_valves_api6d",
+  "pack_semver": "1.0.0",
+  "exact_kgf_cm2_to_bar": "0.980665",
+  "pt_curves": {
+    "ASME_B16_34_150_WCB": {
+      "curve_id": "ASME_B16_34_150_WCB",
+      "standard_code": "ASME_B16_34_2020",
+      "rating_class_key": "CLASS_150",
+      "material_group_key": "GR_1_1_CARBON_STEEL",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-1.013250",
+      "t_min_c": "-29.00",
+      "t_max_c": "425.00",
+      "knots": [
+        {
+          "temp_c": "-29.00",
+          "p_max_bar_g": "19.600000"
+        },
+        {
+          "temp_c": "38.00",
+          "p_max_bar_g": "19.600000"
+        },
+        {
+          "temp_c": "200.00",
+          "p_max_bar_g": "13.800000"
+        }
+      ],
+      "citation": "ASME B16.34-2020 Class 150 WCB Standard Class"
+    },
+    "ASME_B16_34_300_CF8M": {
+      "curve_id": "ASME_B16_34_300_CF8M",
+      "standard_code": "ASME_B16_34_2020",
+      "rating_class_key": "CLASS_300",
+      "material_group_key": "GR_2_2_AUSTENITIC_F316",
+      "interpolation_mode": "PIECEWISE_LINEAR",
+      "min_test_to_mawp_divisor": "1.500",
+      "p_min_bar_g": "-1.013250",
+      "t_min_c": "-196.00",
+      "t_max_c": "538.00",
+      "knots": [
+        {
+          "temp_c": "-196.00",
+          "p_max_bar_g": "49.600000"
+        },
+        {
+          "temp_c": "38.00",
+          "p_max_bar_g": "49.600000"
+        },
+        {
+          "temp_c": "200.00",
+          "p_max_bar_g": "35.700000"
+        }
+      ],
+      "citation": "ASME B16.34-2020 Class 300 CF8M Standard Class"
+    }
+  },
+  "chemical_species": {
+    "HCL": {
+      "species_id": "HCL",
+      "canonical_name": "Hydrochloric Acid",
+      "cas_registry_number": "7647-01-0",
+      "regime_flags": [
+        "HALIDE_SCC",
+        "REDUCING_MINERAL_ACID"
+      ]
+    },
+    "WATER": {
+      "species_id": "WATER",
+      "canonical_name": "Demineralized / Cooling / Potable Water",
+      "cas_registry_number": "7732-18-5",
+      "regime_flags": [
+        "NEUTRAL_AQUEOUS"
+      ]
+    },
+    "CH4": {
+      "species_id": "CH4",
+      "canonical_name": "Sulfuric Acid",
+      "cas_registry_number": "7664-93-9",
+      "regime_flags": [
+        "CONC_OXIDIZING_ACID",
+        "REDUCING_MINERAL_ACID"
+      ]
+    }
+  },
+  "isocorrosion_bands": [
+    {
+      "band_id": "VALVE_H2S_CF8M",
+      "authority_tier": "T3_NORMATIVE_HANDBOOK_PACK",
+      "species_id": "H2S",
+      "material_code": "CF8M",
+      "conc_min_pct": "0",
+      "conc_max_pct": "100",
+      "t_min_c": "-29",
+      "t_max_c": "150",
+      "verdict_state": "GUARDED_CONDITIONAL_B",
+      "degradation_mechanism": "SULFIDE_STRESS_CRACKING",
+      "guard_code": "NACE_MR0175_MAX_22HRC",
+      "max_halide_ppm": "50",
+      "max_h2s_partial_kpa": "0.35",
+      "citation_ref": "NACE MR0175 / ISO 15156-3"
+    }
+  ],
+  "shield_rules": {},
+  "permeation_policies": [],
+  "upgrade_edges": [],
+  "clearance_policy": {
+    "default_weld_bead_radial_mm": "1.00",
+    "default_min_radial_clearance_mm": "2.00",
+    "brittle_flange_materials": [
+      "PTFE_SOLID"
+    ]
+  },
+  "flange_drillings": [
+    {
+      "norm_standard": "ASME_B16_5",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "rating_or_table_code": "CLASS_150",
+      "default_facing": "RF",
+      "flange_od_mm": "150.00",
+      "pcd_mm": "120.70",
+      "bolt_count": 4,
+      "bolt_hole_dia_mm": "19.00",
+      "flange_thickness_mm": "19.10",
+      "raised_face_height_mm": "2.00",
+      "rtj_ring_number": null,
+      "citation": "ASME B16.5-2020 2\" Class 150"
+    }
+  ],
+  "pipe_schedules": [
+    {
+      "pipe_standard": "ASME_B36_10M",
+      "nominal_dn": 50,
+      "nps_label": "2\"",
+      "schedule_code": "SCH_40",
+      "pipe_od_mm": "60.30",
+      "wall_thickness_mm": "3.91",
+      "nominal_bore_id_mm": "52.48",
+      "citation": "ASME B36.10M 2\" Sch 40"
+    }
+  ],
+  "thread_specs": [
+    {
+      "thread_standard": "ASME_B1_20_1_NPT",
+      "size_code": "1/2\"",
+      "nominal_dn": 15,
+      "is_tapered": true,
+      "flank_angle_deg": "60.00",
+      "tpi_or_pitch_mm": "14.000",
+      "major_od_mm": "21.336",
+      "minor_clear_id_mm": "17.800",
+      "citation": "ASME B1.20.1 1/2-14 NPT (60 deg)"
+    }
+  ],
+  "statutory_poset": {
+    "epl_dominance_rank": {
+      "DA_ZONE_20": 40,
+      "DB_ZONE_21": 20,
+      "DC_ZONE_22": 10,
+      "GA_GB_BOUNDARY": 30,
+      "GA_ZONE_0": 40,
+      "GB_ZONE_1": 20,
+      "GC_ZONE_2": 10
+    },
+    "group_subsumption_closure": {
+      "IIA": [
+        "IIA"
+      ],
+      "IIB": [
+        "IIA",
+        "IIB"
+      ],
+      "IIB_PLUS_H2": [
+        "IIA",
+        "IIB",
+        "IIB_PLUS_H2"
+      ],
+      "IIC": [
+        "IIA",
+        "IIB",
+        "IIB_PLUS_H2",
+        "IIC"
+      ],
+      "IIIA": [
+        "IIIA"
+      ],
+      "IIIB": [
+        "IIIA",
+        "IIIB"
+      ],
+      "IIIC": [
+        "IIIA",
+        "IIIB",
+        "IIIC"
+      ]
+    },
+    "temp_class_ceilings_c": {
+      "T1": "440.00",
+      "T2": "290.00",
+      "T3": "195.00",
+      "T4": "130.00",
+      "T5": "95.00",
+      "T6": "80.00"
+    },
+    "gas_to_group_lexicon": {
+      "ACETYLENE": "IIC",
+      "CARBON_DISULFIDE": "IIC",
+      "CS2": "IIC",
+      "ETHYLENE": "IIB",
+      "H2": "IIB_PLUS_H2",
+      "HYDROGEN": "IIB_PLUS_H2",
+      "METHANE": "IIA",
+      "PROPANE": "IIA"
+    },
+    "steam_statutory_jurisdictions": [
+      "ASME_SEC_I",
+      "CRN_CANADA",
+      "IBR_INDIA"
+    ],
+    "expiry_warning_window_days": 60,
+    "expiry_urgent_window_days": 30
+  },
+  "kg_nodes": [
+    {
+      "node_id": "API_607",
+      "node_kind": "HAZARD_REGIME",
+      "display_label": "API 607 Fire-Test Standard",
+      "numeric_ceiling": null,
+      "dominance_rank": null
+    }
+  ],
+  "kg_edges": [
+    [
+      "API_6D",
+      "REQUIRES_FIRESAFE_WHEN_FLAMMABLE",
+      "API_607",
+      "API 6D § 5.5 Fire Test Requirement"
+    ]
+  ],
+  "pack_descriptors": [
+    {
+      "pack_code": "PACK_VALVE_PT_ASME_B16_34",
+      "domain_label": "API 6D · PACK_VALVE_PT_ASME_B16_34",
+      "title": "Industrial Valves PACK_VALVE_PT_ASME_B16_34",
+      "bibliographic_citation": "API 6D-25th Ed; ASME B16.34-2020; API 607-7th Ed",
+      "dataset_sha256": "abb04ae4881a0f646cb9974d3d9f54438f685791203c7abaa44ccd526f522868",
+      "item_count": 2
+    },
+    {
+      "pack_code": "PACK_VALVE_CORROSION_NACE",
+      "domain_label": "API 6D · PACK_VALVE_CORROSION_NACE",
+      "title": "Industrial Valves PACK_VALVE_CORROSION_NACE",
+      "bibliographic_citation": "API 6D-25th Ed; ASME B16.34-2020; API 607-7th Ed",
+      "dataset_sha256": "c9e94480f0891b35bba78b0c0ccff25523b505f9696c5e089a1e07e1a5dde2cd",
+      "item_count": 1
+    },
+    {
+      "pack_code": "PACK_VALVE_FLANGE_GEOMETRY",
+      "domain_label": "API 6D · PACK_VALVE_FLANGE_GEOMETRY",
+      "title": "Industrial Valves PACK_VALVE_FLANGE_GEOMETRY",
+      "bibliographic_citation": "API 6D-25th Ed; ASME B16.34-2020; API 607-7th Ed",
+      "dataset_sha256": "5888785c4ca71de62eda6d6b541c1fc1331c6207de8231c42d14909b19326320",
+      "item_count": 3
+    },
+    {
+      "pack_code": "PACK_VALVE_API6D_STATUTORY",
+      "domain_label": "API 6D · PACK_VALVE_API6D_STATUTORY",
+      "title": "Industrial Valves PACK_VALVE_API6D_STATUTORY",
+      "bibliographic_citation": "API 6D-25th Ed; ASME B16.34-2020; API 607-7th Ed",
+      "dataset_sha256": "68cc03ec3e5e6940d5c9c45de8caa3375d731c621317064050c56c6c3549ae05",
+      "item_count": 8
+    }
+  ],
+  "dataset_sha256": "4bd79cf2fb912f7b2143e8d7d35fbf3f1dfdafdf75899f13a1d060f090ad62da"
+}

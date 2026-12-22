@@ -1,0 +1,25 @@
+{
+  "schema_version": "stratum_beta.precedent_miner_lexicon.v2",
+  "vertical_slug": "process_instrumentation",
+  "dataset_sha256": "69f6ba7d89903fe492278dbde60a5597fb42bd5681601e57b5176d9949afe53d",
+  "min_distinct_cases": 2,
+  "disjoint_connection_pairs": [
+    [
+      "PN",
+      "ASME"
+    ],
+    [
+      "NPT",
+      "BSP"
+    ],
+    [
+      "BSPT",
+      "NPT"
+    ],
+    [
+      "BSPP",
+      "NPT"
+    ]
+  ],
+  "pack_semver": "1.0.0"
+}

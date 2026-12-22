@@ -1,0 +1,2371 @@
+{
+  "schema_version": "stratum-beta-pack/v2",
+  "vertical_slug": "process_instrumentation",
+  "pack_semver": "1.0.0",
+  "vertical_extensions": {
+    "process_instrumentation_v1": {
+      "gauge_dimensional_rules": [
+        {
+          "rule_id": "RULE_VISIBILITY_CC_MINUS_150",
+          "input_dim_slot": "center_to_center_mm",
+          "derived_output_slot": "visibility_mm",
+          "offset_mm": "-150",
+          "max_single_piece_mm": "3000",
+          "exceed_split_action": "FLANGED_COUPLER_JOIN",
+          "auto_remark_template": "Provided with intermediate flanged coupler for CC {input_mm} mm ({half_mm} mm x 2 sections)",
+          "material_split_overrides": {
+            "PP": "MULTI_SET_DUAL_GAUGE",
+            "PVDF": "MULTI_SET_DUAL_GAUGE",
+            "PVC": "MULTI_SET_DUAL_GAUGE"
+          },
+          "material_remark_templates": {
+            "PP": "{half_mm} mm x 2 sets (Total CC {input_mm} mm)",
+            "PVDF": "{half_mm} mm x 2 sets (Total CC {input_mm} mm)",
+            "PVC": "{half_mm} mm x 2 sets (Total CC {input_mm} mm)"
+          },
+          "structural_class_split_overrides": {
+            "THERMOPLASTIC_POLYMER": "MULTI_SET_DUAL_GAUGE"
+          },
+          "structural_class_remark_templates": {
+            "THERMOPLASTIC_POLYMER": "{half_mm} mm x 2 sets (Total CC {input_mm} mm)"
+          },
+          "split_relaxation_alpha": "0.72"
+        },
+        {
+          "rule_id": "RULE_OVERALL_LEN_CC_PLUS_150",
+          "input_dim_slot": "center_to_center_mm",
+          "derived_output_slot": "overall_length_mm",
+          "offset_mm": "150",
+          "max_single_piece_mm": null,
+          "exceed_split_action": "NONE_SINGLE_PIECE",
+          "auto_remark_template": null,
+          "split_relaxation_alpha": "1.0"
+        }
+      ],
+      "flat_glass_steam_modifier_rules": [
+        {
+          "rule_id": "MOD_STEAM_MICA_SHIELD",
+          "regime_key": "STEAM",
+          "modifier_code": "IEC_60371_MICA_SHIELD",
+          "min_p_exclusive_bar_g": "20.000000",
+          "min_t_exclusive_c": "215.00",
+          "max_t_below_c": null,
+          "applicable_scopes": [
+            "*"
+          ],
+          "forbidden_scopes": [
+            "REFLEX_PRISM_GLASS"
+          ],
+          "rationale": "High-temperature boiler steam dissolves bare borosilicate sight glass; requires IEC 60371 mica shield (forbidden on prism-grooved reflex glass)."
+        },
+        {
+          "rule_id": "MOD_STEAM_EXPANSION_LOOP_50KGF",
+          "regime_key": "STEAM",
+          "modifier_code": "THERMAL_EXPANSION_LOOP",
+          "min_p_exclusive_bar_g": "49.033250",
+          "min_t_exclusive_c": null,
+          "max_t_below_c": null,
+          "applicable_scopes": [
+            "*"
+          ],
+          "forbidden_scopes": [],
+          "rationale": "Steam duty above 50 kgf/cm2 (49.033250 bar_g) requires an integral thermal expansion loop."
+        },
+        {
+          "rule_id": "MOD_SUBZERO_FROST_SHIELD",
+          "regime_key": "*",
+          "modifier_code": "ACRYLIC_FROST_EXTENSION",
+          "min_p_exclusive_bar_g": null,
+          "min_t_exclusive_c": null,
+          "max_t_below_c": "0.00",
+          "applicable_scopes": [
+            "*"
+          ],
+          "forbidden_scopes": [],
+          "rationale": "Sub-zero visual gauge service requires a non-frosting perspex/acrylic extension window."
+        }
+      ],
+      "clearance_extensions": {
+        "coaxial_radial_gap_min_mm": "0.25",
+        "coaxial_radial_gap_max_mm": "1.00"
+      },
+      "miner_domain_lexicon": {
+        "vessel_location_words": [
+          "BOILER",
+          "DRUM",
+          "HEADER",
+          "LINE",
+          "PIT",
+          "REACTOR",
+          "RETURN",
+          "SILO",
+          "STORAGE",
+          "SUMP",
+          "TANK",
+          "VESSEL"
+        ],
+        "sensing_principle_words": [
+          "BICOLOR",
+          "BICOLOUR",
+          "BICOLR",
+          "CAPACITANCE",
+          "CAPACITNC",
+          "CONDUCTIVE",
+          "CONDUCTIVITY",
+          "DISPLACER",
+          "DISPLCR",
+          "FLAPPER",
+          "FLOAT",
+          "FLOT",
+          "FLPPR",
+          "FORK",
+          "GAGE",
+          "GAUGE",
+          "HYDROST",
+          "HYDROSTATIC",
+          "INDCTR",
+          "INDICATOR",
+          "MAGNETIC",
+          "MAGNTC",
+          "MGNTC",
+          "PADDLE",
+          "RADAR",
+          "REFLEX",
+          "RFLX",
+          "SWITCH",
+          "SWTCH",
+          "TRANSMITTER",
+          "TRANSPARENT",
+          "TRNSPRNT",
+          "TUBLR",
+          "TUBULAR",
+          "TXMTR",
+          "ULTRASNC",
+          "ULTRASONIC",
+          "XMTR"
+        ]
+      },
+      "family_classification_rules": {
+        "material_track": [
+          {
+            "keywords": [
+              "reflex",
+              "transparent",
+              "flat glass",
+              "boiler",
+              "bi-colour",
+              "bicolour",
+              "weld pad"
+            ],
+            "track": "BOILER_OR_CS_NATIVE"
+          },
+          {
+            "keywords": [
+              "cable float",
+              "sump",
+              "tilt float",
+              "polypropylene float",
+              "plastic float"
+            ],
+            "track": "SUMP_POLYMER_NATIVE"
+          }
+        ],
+        "sensing_geometry": [
+          {
+            "keywords": [
+              "magnetic level",
+              "bypass",
+              "cage",
+              "chamber"
+            ],
+            "geometry": "BYPASS_FLOAT_CAGE"
+          },
+          {
+            "keywords": [
+              "tubular",
+              "reflex",
+              "transparent",
+              "sight",
+              "glass"
+            ],
+            "geometry": "TUBULAR_OR_FLAT_SIGHT_GLASS"
+          },
+          {
+            "keywords": [
+              "hydrostatic",
+              "submersible",
+              "capillary"
+            ],
+            "geometry": "VENTED_HYDROSTATIC_CAPILLARY"
+          },
+          {
+            "keywords": [
+              "ultrasonic"
+            ],
+            "geometry": "ULTRASONIC_AIR_ACOUSTIC"
+          },
+          {
+            "keywords": [
+              "vibrating",
+              "tuning fork"
+            ],
+            "geometry": "TUNING_FORK_VIBRATING"
+          },
+          {
+            "keywords": [
+              "radar",
+              "laser"
+            ],
+            "geometry": "NON_CONTACT_RADAR"
+          },
+          {
+            "keywords": [
+              "conductivity",
+              "capacitance",
+              "probe"
+            ],
+            "geometry": "CONDUCTIVITY_CAPACITANCE_PROBE"
+          }
+        ],
+        "application_archetype": [
+          {
+            "keywords": [
+              "switch",
+              "controller",
+              "relay"
+            ],
+            "archetype": "POINT_LEVEL_SWITCHING"
+          },
+          {
+            "keywords": [
+              "transmitter",
+              "radar",
+              "ultrasonic",
+              "laser",
+              "hydrostatic"
+            ],
+            "archetype": "CONTINUOUS_LEVEL_TRANSMISSION"
+          }
+        ]
+      }
+    }
+  },
+  "linker_profile": {
+    "vertical_slug": "process_instrumentation",
+    "pack_semver": "1.0.0",
+    "expected_decision_table_ids": [
+      "DT-01",
+      "DT-02",
+      "DT-03",
+      "DT-04",
+      "DT-05",
+      "DT-06"
+    ],
+    "expected_total_drg_states": 268,
+    "geometry_clearance_probes": [
+      {
+        "probe_id": "PI_EXTERNAL_CHAMBER_BYPASS",
+        "min_insertion_mm": "20.00",
+        "required_geometry_class": "BYPASS_FLOAT_CAGE"
+      }
+    ],
+    "statutory_cousin_regime_codes": [
+      "IBR",
+      "PESO",
+      "PESO_CCOE",
+      "ATEX",
+      "IECEX",
+      "CE_PED",
+      "ASME",
+      "ROHS"
+    ],
+    "vertical_vocabulary_blocklist_for_alpha_ast": [
+      "borosilicate",
+      "flat glass",
+      "reflex gauge",
+      "bicolour",
+      "magnetic level",
+      "thermowell",
+      "displacer",
+      "tubular gauge",
+      "process_instrumentation",
+      "klinger"
+    ]
+  },
+  "declarative_formulas": [
+    {
+      "formula_code": "process_instrumentation.billable_length_steps",
+      "display_label": "Billable Span Increment Formula",
+      "output_var_key": "billable_steps",
+      "output_unit_symbol": "steps",
+      "output_si_exponents": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "variables": [
+        {
+          "var_key": "span_mm",
+          "si_exponents": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "min_val": "100",
+          "max_val": "30000"
+        }
+      ],
+      "root": {
+        "op": "DIV",
+        "args": [
+          {
+            "op": "VAR",
+            "name": "span_mm"
+          },
+          {
+            "op": "CONST",
+            "value": "100"
+          }
+        ]
+      },
+      "quantize_step": "1"
+    }
+  ],
+  "declarative_decision_tables": [
+    {
+      "table_id": "DT-01",
+      "hit_policy": "UNIQUE",
+      "input_axes": [
+        "role"
+      ],
+      "rules": [
+        {
+          "rule_id": "DT01_R01",
+          "conditions": {
+            "state_idx": 1
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R02",
+          "conditions": {
+            "state_idx": 2
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R03",
+          "conditions": {
+            "state_idx": 3
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R04",
+          "conditions": {
+            "state_idx": 4
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R05",
+          "conditions": {
+            "state_idx": 5
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R06",
+          "conditions": {
+            "state_idx": 6
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R07",
+          "conditions": {
+            "state_idx": 7
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R08",
+          "conditions": {
+            "state_idx": 8
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R09",
+          "conditions": {
+            "state_idx": 9
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R10",
+          "conditions": {
+            "state_idx": 10
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R11",
+          "conditions": {
+            "state_idx": 11
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R12",
+          "conditions": {
+            "state_idx": 12
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R13",
+          "conditions": {
+            "state_idx": 13
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R14",
+          "conditions": {
+            "state_idx": 14
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT01_R15",
+          "conditions": {
+            "state_idx": 15
+          },
+          "verdict": "ADMISSIBLE"
+        }
+      ]
+    },
+    {
+      "table_id": "DT-02",
+      "hit_policy": "UNIQUE",
+      "input_axes": [
+        "fluid_fog"
+      ],
+      "rules": [
+        {
+          "rule_id": "DT02_R01",
+          "conditions": {
+            "state_idx": 1
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R02",
+          "conditions": {
+            "state_idx": 2
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R03",
+          "conditions": {
+            "state_idx": 3
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R04",
+          "conditions": {
+            "state_idx": 4
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R05",
+          "conditions": {
+            "state_idx": 5
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R06",
+          "conditions": {
+            "state_idx": 6
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R07",
+          "conditions": {
+            "state_idx": 7
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R08",
+          "conditions": {
+            "state_idx": 8
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R09",
+          "conditions": {
+            "state_idx": 9
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R10",
+          "conditions": {
+            "state_idx": 10
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R11",
+          "conditions": {
+            "state_idx": 11
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT02_R12",
+          "conditions": {
+            "state_idx": 12
+          },
+          "verdict": "ADMISSIBLE"
+        }
+      ]
+    },
+    {
+      "table_id": "DT-03",
+      "hit_policy": "UNIQUE",
+      "input_axes": [
+        "fouling"
+      ],
+      "rules": [
+        {
+          "rule_id": "DT03_R01",
+          "conditions": {
+            "state_idx": 1
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT03_R02",
+          "conditions": {
+            "state_idx": 2
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT03_R03",
+          "conditions": {
+            "state_idx": 3
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT03_R04",
+          "conditions": {
+            "state_idx": 4
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT03_R05",
+          "conditions": {
+            "state_idx": 5
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT03_R06",
+          "conditions": {
+            "state_idx": 6
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT03_R07",
+          "conditions": {
+            "state_idx": 7
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT03_R08",
+          "conditions": {
+            "state_idx": 8
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT03_R09",
+          "conditions": {
+            "state_idx": 9
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT03_R10",
+          "conditions": {
+            "state_idx": 10
+          },
+          "verdict": "ADMISSIBLE"
+        }
+      ]
+    },
+    {
+      "table_id": "DT-04",
+      "hit_policy": "SAFETY_MONOTONE_MINIMUM",
+      "input_axes": [
+        "nozzle_dn"
+      ],
+      "rules": [
+        {
+          "rule_id": "DT04_R01",
+          "conditions": {
+            "state_idx": 1
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R02",
+          "conditions": {
+            "state_idx": 2
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R03",
+          "conditions": {
+            "state_idx": 3
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R04",
+          "conditions": {
+            "state_idx": 4
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R05",
+          "conditions": {
+            "state_idx": 5
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R06",
+          "conditions": {
+            "state_idx": 6
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R07",
+          "conditions": {
+            "state_idx": 7
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R08",
+          "conditions": {
+            "state_idx": 8
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R09",
+          "conditions": {
+            "state_idx": 9
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R10",
+          "conditions": {
+            "state_idx": 10
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R11",
+          "conditions": {
+            "state_idx": 11
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R12",
+          "conditions": {
+            "state_idx": 12
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R13",
+          "conditions": {
+            "state_idx": 13
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R14",
+          "conditions": {
+            "state_idx": 14
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R15",
+          "conditions": {
+            "state_idx": 15
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R16",
+          "conditions": {
+            "state_idx": 16
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R17",
+          "conditions": {
+            "state_idx": 17
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R18",
+          "conditions": {
+            "state_idx": 18
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R19",
+          "conditions": {
+            "state_idx": 19
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R20",
+          "conditions": {
+            "state_idx": 20
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R21",
+          "conditions": {
+            "state_idx": 21
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R22",
+          "conditions": {
+            "state_idx": 22
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R23",
+          "conditions": {
+            "state_idx": 23
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R24",
+          "conditions": {
+            "state_idx": 24
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R25",
+          "conditions": {
+            "state_idx": 25
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R26",
+          "conditions": {
+            "state_idx": 26
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R27",
+          "conditions": {
+            "state_idx": 27
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R28",
+          "conditions": {
+            "state_idx": 28
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R29",
+          "conditions": {
+            "state_idx": 29
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R30",
+          "conditions": {
+            "state_idx": 30
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R31",
+          "conditions": {
+            "state_idx": 31
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R32",
+          "conditions": {
+            "state_idx": 32
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R33",
+          "conditions": {
+            "state_idx": 33
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R34",
+          "conditions": {
+            "state_idx": 34
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R35",
+          "conditions": {
+            "state_idx": 35
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R36",
+          "conditions": {
+            "state_idx": 36
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R37",
+          "conditions": {
+            "state_idx": 37
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R38",
+          "conditions": {
+            "state_idx": 38
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R39",
+          "conditions": {
+            "state_idx": 39
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R40",
+          "conditions": {
+            "state_idx": 40
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R41",
+          "conditions": {
+            "state_idx": 41
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R42",
+          "conditions": {
+            "state_idx": 42
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R43",
+          "conditions": {
+            "state_idx": 43
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R44",
+          "conditions": {
+            "state_idx": 44
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R45",
+          "conditions": {
+            "state_idx": 45
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R46",
+          "conditions": {
+            "state_idx": 46
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R47",
+          "conditions": {
+            "state_idx": 47
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R48",
+          "conditions": {
+            "state_idx": 48
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R49",
+          "conditions": {
+            "state_idx": 49
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R50",
+          "conditions": {
+            "state_idx": 50
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R51",
+          "conditions": {
+            "state_idx": 51
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R52",
+          "conditions": {
+            "state_idx": 52
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R53",
+          "conditions": {
+            "state_idx": 53
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R54",
+          "conditions": {
+            "state_idx": 54
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R55",
+          "conditions": {
+            "state_idx": 55
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R56",
+          "conditions": {
+            "state_idx": 56
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R57",
+          "conditions": {
+            "state_idx": 57
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R58",
+          "conditions": {
+            "state_idx": 58
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R59",
+          "conditions": {
+            "state_idx": 59
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R60",
+          "conditions": {
+            "state_idx": 60
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R61",
+          "conditions": {
+            "state_idx": 61
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R62",
+          "conditions": {
+            "state_idx": 62
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R63",
+          "conditions": {
+            "state_idx": 63
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R64",
+          "conditions": {
+            "state_idx": 64
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R65",
+          "conditions": {
+            "state_idx": 65
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R66",
+          "conditions": {
+            "state_idx": 66
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R67",
+          "conditions": {
+            "state_idx": 67
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R68",
+          "conditions": {
+            "state_idx": 68
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R69",
+          "conditions": {
+            "state_idx": 69
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R70",
+          "conditions": {
+            "state_idx": 70
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R71",
+          "conditions": {
+            "state_idx": 71
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R72",
+          "conditions": {
+            "state_idx": 72
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R73",
+          "conditions": {
+            "state_idx": 73
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R74",
+          "conditions": {
+            "state_idx": 74
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R75",
+          "conditions": {
+            "state_idx": 75
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R76",
+          "conditions": {
+            "state_idx": 76
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R77",
+          "conditions": {
+            "state_idx": 77
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R78",
+          "conditions": {
+            "state_idx": 78
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R79",
+          "conditions": {
+            "state_idx": 79
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R80",
+          "conditions": {
+            "state_idx": 80
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R81",
+          "conditions": {
+            "state_idx": 81
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R82",
+          "conditions": {
+            "state_idx": 82
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R83",
+          "conditions": {
+            "state_idx": 83
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R84",
+          "conditions": {
+            "state_idx": 84
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R85",
+          "conditions": {
+            "state_idx": 85
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R86",
+          "conditions": {
+            "state_idx": 86
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R87",
+          "conditions": {
+            "state_idx": 87
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R88",
+          "conditions": {
+            "state_idx": 88
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R89",
+          "conditions": {
+            "state_idx": 89
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R90",
+          "conditions": {
+            "state_idx": 90
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R91",
+          "conditions": {
+            "state_idx": 91
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R92",
+          "conditions": {
+            "state_idx": 92
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R93",
+          "conditions": {
+            "state_idx": 93
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R94",
+          "conditions": {
+            "state_idx": 94
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R95",
+          "conditions": {
+            "state_idx": 95
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT04_R96",
+          "conditions": {
+            "state_idx": 96
+          },
+          "verdict": "ADMISSIBLE"
+        }
+      ]
+    },
+    {
+      "table_id": "DT-05",
+      "hit_policy": "UNIQUE",
+      "input_axes": [
+        "hazard"
+      ],
+      "rules": [
+        {
+          "rule_id": "DT05_R01",
+          "conditions": {
+            "state_idx": 1
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R02",
+          "conditions": {
+            "state_idx": 2
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R03",
+          "conditions": {
+            "state_idx": 3
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R04",
+          "conditions": {
+            "state_idx": 4
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R05",
+          "conditions": {
+            "state_idx": 5
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R06",
+          "conditions": {
+            "state_idx": 6
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R07",
+          "conditions": {
+            "state_idx": 7
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R08",
+          "conditions": {
+            "state_idx": 8
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R09",
+          "conditions": {
+            "state_idx": 9
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R10",
+          "conditions": {
+            "state_idx": 10
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R11",
+          "conditions": {
+            "state_idx": 11
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R12",
+          "conditions": {
+            "state_idx": 12
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R13",
+          "conditions": {
+            "state_idx": 13
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R14",
+          "conditions": {
+            "state_idx": 14
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R15",
+          "conditions": {
+            "state_idx": 15
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R16",
+          "conditions": {
+            "state_idx": 16
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R17",
+          "conditions": {
+            "state_idx": 17
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R18",
+          "conditions": {
+            "state_idx": 18
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R19",
+          "conditions": {
+            "state_idx": 19
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R20",
+          "conditions": {
+            "state_idx": 20
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R21",
+          "conditions": {
+            "state_idx": 21
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R22",
+          "conditions": {
+            "state_idx": 22
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R23",
+          "conditions": {
+            "state_idx": 23
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R24",
+          "conditions": {
+            "state_idx": 24
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R25",
+          "conditions": {
+            "state_idx": 25
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R26",
+          "conditions": {
+            "state_idx": 26
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R27",
+          "conditions": {
+            "state_idx": 27
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R28",
+          "conditions": {
+            "state_idx": 28
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R29",
+          "conditions": {
+            "state_idx": 29
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R30",
+          "conditions": {
+            "state_idx": 30
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R31",
+          "conditions": {
+            "state_idx": 31
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R32",
+          "conditions": {
+            "state_idx": 32
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R33",
+          "conditions": {
+            "state_idx": 33
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R34",
+          "conditions": {
+            "state_idx": 34
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R35",
+          "conditions": {
+            "state_idx": 35
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R36",
+          "conditions": {
+            "state_idx": 36
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R37",
+          "conditions": {
+            "state_idx": 37
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R38",
+          "conditions": {
+            "state_idx": 38
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R39",
+          "conditions": {
+            "state_idx": 39
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R40",
+          "conditions": {
+            "state_idx": 40
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R41",
+          "conditions": {
+            "state_idx": 41
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R42",
+          "conditions": {
+            "state_idx": 42
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R43",
+          "conditions": {
+            "state_idx": 43
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R44",
+          "conditions": {
+            "state_idx": 44
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R45",
+          "conditions": {
+            "state_idx": 45
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R46",
+          "conditions": {
+            "state_idx": 46
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R47",
+          "conditions": {
+            "state_idx": 47
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R48",
+          "conditions": {
+            "state_idx": 48
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R49",
+          "conditions": {
+            "state_idx": 49
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R50",
+          "conditions": {
+            "state_idx": 50
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R51",
+          "conditions": {
+            "state_idx": 51
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R52",
+          "conditions": {
+            "state_idx": 52
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R53",
+          "conditions": {
+            "state_idx": 53
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R54",
+          "conditions": {
+            "state_idx": 54
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R55",
+          "conditions": {
+            "state_idx": 55
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R56",
+          "conditions": {
+            "state_idx": 56
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R57",
+          "conditions": {
+            "state_idx": 57
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R58",
+          "conditions": {
+            "state_idx": 58
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R59",
+          "conditions": {
+            "state_idx": 59
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R60",
+          "conditions": {
+            "state_idx": 60
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R61",
+          "conditions": {
+            "state_idx": 61
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R62",
+          "conditions": {
+            "state_idx": 62
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R63",
+          "conditions": {
+            "state_idx": 63
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R64",
+          "conditions": {
+            "state_idx": 64
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R65",
+          "conditions": {
+            "state_idx": 65
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R66",
+          "conditions": {
+            "state_idx": 66
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R67",
+          "conditions": {
+            "state_idx": 67
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R68",
+          "conditions": {
+            "state_idx": 68
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R69",
+          "conditions": {
+            "state_idx": 69
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R70",
+          "conditions": {
+            "state_idx": 70
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R71",
+          "conditions": {
+            "state_idx": 71
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R72",
+          "conditions": {
+            "state_idx": 72
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R73",
+          "conditions": {
+            "state_idx": 73
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R74",
+          "conditions": {
+            "state_idx": 74
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R75",
+          "conditions": {
+            "state_idx": 75
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R76",
+          "conditions": {
+            "state_idx": 76
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R77",
+          "conditions": {
+            "state_idx": 77
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R78",
+          "conditions": {
+            "state_idx": 78
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R79",
+          "conditions": {
+            "state_idx": 79
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R80",
+          "conditions": {
+            "state_idx": 80
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R81",
+          "conditions": {
+            "state_idx": 81
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R82",
+          "conditions": {
+            "state_idx": 82
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R83",
+          "conditions": {
+            "state_idx": 83
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R84",
+          "conditions": {
+            "state_idx": 84
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R85",
+          "conditions": {
+            "state_idx": 85
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R86",
+          "conditions": {
+            "state_idx": 86
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R87",
+          "conditions": {
+            "state_idx": 87
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R88",
+          "conditions": {
+            "state_idx": 88
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R89",
+          "conditions": {
+            "state_idx": 89
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R90",
+          "conditions": {
+            "state_idx": 90
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R91",
+          "conditions": {
+            "state_idx": 91
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R92",
+          "conditions": {
+            "state_idx": 92
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R93",
+          "conditions": {
+            "state_idx": 93
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R94",
+          "conditions": {
+            "state_idx": 94
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R95",
+          "conditions": {
+            "state_idx": 95
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R96",
+          "conditions": {
+            "state_idx": 96
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R97",
+          "conditions": {
+            "state_idx": 97
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R98",
+          "conditions": {
+            "state_idx": 98
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R99",
+          "conditions": {
+            "state_idx": 99
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R100",
+          "conditions": {
+            "state_idx": 100
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R101",
+          "conditions": {
+            "state_idx": 101
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R102",
+          "conditions": {
+            "state_idx": 102
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R103",
+          "conditions": {
+            "state_idx": 103
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R104",
+          "conditions": {
+            "state_idx": 104
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R105",
+          "conditions": {
+            "state_idx": 105
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R106",
+          "conditions": {
+            "state_idx": 106
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R107",
+          "conditions": {
+            "state_idx": 107
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R108",
+          "conditions": {
+            "state_idx": 108
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R109",
+          "conditions": {
+            "state_idx": 109
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R110",
+          "conditions": {
+            "state_idx": 110
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R111",
+          "conditions": {
+            "state_idx": 111
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R112",
+          "conditions": {
+            "state_idx": 112
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R113",
+          "conditions": {
+            "state_idx": 113
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R114",
+          "conditions": {
+            "state_idx": 114
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R115",
+          "conditions": {
+            "state_idx": 115
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R116",
+          "conditions": {
+            "state_idx": 116
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R117",
+          "conditions": {
+            "state_idx": 117
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R118",
+          "conditions": {
+            "state_idx": 118
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R119",
+          "conditions": {
+            "state_idx": 119
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT05_R120",
+          "conditions": {
+            "state_idx": 120
+          },
+          "verdict": "ADMISSIBLE"
+        }
+      ]
+    },
+    {
+      "table_id": "DT-06",
+      "hit_policy": "UNIQUE",
+      "input_axes": [
+        "material"
+      ],
+      "rules": [
+        {
+          "rule_id": "DT06_R01",
+          "conditions": {
+            "state_idx": 1
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R02",
+          "conditions": {
+            "state_idx": 2
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R03",
+          "conditions": {
+            "state_idx": 3
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R04",
+          "conditions": {
+            "state_idx": 4
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R05",
+          "conditions": {
+            "state_idx": 5
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R06",
+          "conditions": {
+            "state_idx": 6
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R07",
+          "conditions": {
+            "state_idx": 7
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R08",
+          "conditions": {
+            "state_idx": 8
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R09",
+          "conditions": {
+            "state_idx": 9
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R10",
+          "conditions": {
+            "state_idx": 10
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R11",
+          "conditions": {
+            "state_idx": 11
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R12",
+          "conditions": {
+            "state_idx": 12
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R13",
+          "conditions": {
+            "state_idx": 13
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R14",
+          "conditions": {
+            "state_idx": 14
+          },
+          "verdict": "ADMISSIBLE"
+        },
+        {
+          "rule_id": "DT06_R15",
+          "conditions": {
+            "state_idx": 15
+          },
+          "verdict": "ADMISSIBLE"
+        }
+      ]
+    }
+  ],
+  "adaptive_ui_panels": [
+    {
+      "panel_id": "process_instrumentation.hazardous_ex_checklist",
+      "widget_kind": "STATUTORY_CERT_CHECKLIST",
+      "visibility_tier": "L0_OVERVIEW_BANNER",
+      "display_label": "Hazardous Area Statutory Checklist",
+      "activation_attribute_key": "hazardous_area_toggled",
+      "activation_expected_values": [
+        "true",
+        "ZONE_1",
+        "ZONE_2"
+      ],
+      "formula_or_table_ref_id": null
+    },
+    {
+      "panel_id": "process_instrumentation.boiler_statutory_cousin",
+      "widget_kind": "DECISION_TABLE_MATRIX",
+      "visibility_tier": "L0_OVERVIEW_BANNER",
+      "display_label": "High-Pressure Steam Statutory Matrix",
+      "activation_attribute_key": "statutory_ibr",
+      "activation_expected_values": [
+        "IBR",
+        "BOILER_STEAM"
+      ],
+      "formula_or_table_ref_id": "DT-05"
+    },
+    {
+      "panel_id": "process_instrumentation.billable_span_preview",
+      "widget_kind": "NUMERIC_FORMULA_PREVIEW",
+      "visibility_tier": "L2_PROGRESSIVE_DRAWER",
+      "display_label": "Discrete Span Step Calculator",
+      "activation_attribute_key": "has_section_split_ast",
+      "activation_expected_values": [
+        "true"
+      ],
+      "formula_or_table_ref_id": "process_instrumentation.billable_length_steps"
+    }
+  ],
+  "subpack_digest_rules": [
+    {
+      "pack_code": "PACK_PT_ASME_EN_IAPWS_2024",
+      "component_file": "safety_standards.json",
+      "json_section_keys": [
+        "pt_curves"
+      ]
+    },
+    {
+      "pack_code": "PACK_CORROSION_DECHEMA_NACE_ISO15156_2024",
+      "component_file": "safety_standards.json",
+      "json_section_keys": [
+        "isocorrosion_bands"
+      ]
+    },
+    {
+      "pack_code": "PACK_FLANGE_PIPE_THREAD_GEOMETRY_2024",
+      "component_file": "safety_standards.json",
+      "json_section_keys": [
+        "flange_drillings",
+        "pipe_schedules",
+        "thread_specs"
+      ]
+    },
+    {
+      "pack_code": "PACK_STATUTORY_IEC60079_IBR_2024",
+      "component_file": "safety_standards.json",
+      "json_section_keys": [
+        "statutory_poset",
+        "kg_edges"
+      ]
+    }
+  ],
+  "registered_component_files": [
+    {
+      "filename": "fluid_and_preferences.json",
+      "dataset_sha256": "6d8806fbfe56f47118ad1ab28c3d9e4cc24387b2713779ba684140ddfe8fb13f",
+      "is_mandatory": false
+    },
+    {
+      "filename": "physics_and_lexicon.json",
+      "dataset_sha256": "74526ddd821e3ce552d91df2f66ce761c31ab5eef4090b6536cdb3f98ad4cbcd",
+      "is_mandatory": true
+    },
+    {
+      "filename": "precedent_miner_lexicon.json",
+      "dataset_sha256": "69f6ba7d89903fe492278dbde60a5597fb42bd5681601e57b5176d9949afe53d",
+      "is_mandatory": false
+    },
+    {
+      "filename": "safety_standards.json",
+      "dataset_sha256": "437c09780d8fb1eb34b0dd8392100171ecef1d45f5b147542286354d9e62cc8f",
+      "is_mandatory": true
+    },
+    {
+      "filename": "tax_and_kyc_standards.json",
+      "dataset_sha256": "44c22610f5db45d396ea60fb2a3c2101a53d799d514fd7aec6f2b822bbbc749f",
+      "is_mandatory": true
+    }
+  ],
+  "pack_jcs_sha256": "25d5f48707eb269b9c97bd6790cae25d2cbeb70e75a8f62c78efcca23b3ed2e2",
+  "signer_key_id": "platform-stratum-beta-k1",
+  "ed25519_sig_hex": "b3b7a6c370a35c582a11fb0b531840b3f1bbfbc7c704be89f3a17f2446a597695c2d4560f73248323788f07a8bd3b21b001a3954b4d9306738dd5c9e32622f09"
+}

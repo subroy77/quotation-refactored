@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "policy_version": 1,
+  "tenant_slug": "techtrol",
+  "description": "Declarative Track-2 Stage W5 Corpus Triage Lexicon Policy (zero hardcoded tenant words in Track-1 src/core or adapters).",
+  "known_family_codes": [
+    "ADS", "AWLR", "BTFG", "CCS", "CDS", "CFPS", "CFS", "CFT", "CNS", "CPLS", "CPS", "CPT",
+    "DRFA", "DS", "DTL", "DTT", "ECR", "ECS", "ECT", "FBG", "FDG", "FGSI", "FGSO", "FGT",
+    "FPS", "FPSB", "FPSO", "FTG", "FTS", "G-TROL", "HLT", "HLT-AQUA", "INTROL", "LLT", "LPCATOR", "MDG",
+    "MFDG", "MFGS", "MFPS", "MLG", "MLGB", "MLG_SUPP", "MLT", "MTTG", "MVFSL", "OLG", "PT", "PT-AQUA",
+    "PTL", "RFA", "RFC", "RFG", "RFGB", "RFS", "RPLS", "RTD", "TAC", "TAPS", "TBCD", "TBDS",
+    "TBLG", "TBS", "TCCT", "TCGS", "TCP", "TDAS", "TFG", "TFGB", "TLC", "TLC-F", "TLIC",
+    "TLICP", "TOCF", "TSC", "TSG", "TSI", "TTG", "TTGB", "TTWB", "TUIC", "TW", "TC",
+    "ULTRATROL", "ULTRAXR", "ULTRAXI", "ULTRANXT", "UNITROL", "VFSL", "VFSS", "VLC", "VRS", "WFG"
+  ],
+  "extension_supplement_codes": [
+    "DTL", "DTT", "LPCATOR", "MLG_SUPP", "TCCT", "TCP", "TCS", "TLC", "TLC-F", "TLIC", "TLICP", "TUIC", "TW"
+  ],
+  "multi_family_filename_splits": {
+    "MLG SUPPLIMENTRY DEVICES": ["MGS", "MGT"]
+  },
+  "supplement_host_parents": {
+    "MGS": "MLG",
+    "MGT": "MLG",
+    "MLG_SUPP": "MLG"
+  },
+  "coupled_companion_targets": {
+    "TW": ["RTD", "TC"],
+    "CFS": ["TLC"],
+    "TLC-F": ["FGSO", "FGSI"]
+  },
+  "partner_oem_prefixes": [
+    "ALLPRONIX", "ATMI"
+  ],
+  "compendium_title_patterns": [
+    "SHORT FORM",
+    "CONSOLIDATED CATALOG",
+    "BOOKLET IIOT"
+  ],
+  "filename_typo_aliases": {
+    "THERWOWELL": "TW",
+    "MLG DETAIL BROUCHER": "MLG",
+    "MLG SUPPLIMENTRY DEVICES": "MLG_SUPP",
+    "THERMOCOUPLE SENSORS": "TC"
+  },
+  "variant_partition_patterns": [
+    { "regex": "^INTROL[\\s_-]+(81|91|140|AQUA)$", "root_family": "INTROL", "partition_group": 1 },
+    { "regex": "^FTS[\\s_-]+(MINITUBA|OBCONICAL(?:,\\s*BICONICAL)?|R)$", "root_family": "FTS", "partition_group": 1 },
+    { "regex": "^ULTRATROL[\\s_-]+(Y|YO)$", "root_family": "ULTRATROL", "partition_group": 1 }
+  ],
+  "cousin_family_parents": {
+    "MLGB": "MLG",
+    "TTGB": "TTG",
+    "MTTG": "TTG",
+    "RFGB": "RFG",
+    "TFGB": "TFG",
+    "FPSB": "FPS",
+    "FPSO": "FPS",
+    "HLT-AQUA": "HLT",
+    "PT-AQUA": "PT"
+  },
+  "back_cover_marker_phrases": [
+    "PUNE TECHTROL PVT. LTD.",
+    "SALES & SERVICE NETWORK",
+    "REGD. OFFICE & WORKS",
+    "WWW.PUNETECHTROL.COM"
+  ],
+  "embedded_supplement_markers": [
+    { "marker": "SUPPLEMENTARY DEVICES", "family_code": "MLG_SUPP" },
+    { "marker": "MAGNETIC LEVEL SWITCH", "family_code": "MLG_SUPP" },
+    { "marker": "MAGNETOSTRICTIVE TRANSMITTER", "family_code": "MLG_SUPP" },
+    { "marker": "MODEL TLC-F", "family_code": "TLC-F" },
+    { "marker": "LEVEL CONTROLLER FOR FGS", "family_code": "TLC-F" },
+    { "marker": "MODEL MLGB", "family_code": "MLGB" }
+  ],
+  "market_scope_filename_markers": [
+    { "marker": "OVERSEAS", "tag": "OVERSEAS_EXPORT" },
+    { "marker": "GMI", "tag": "PARTNER_CHANNEL" },
+    { "marker": "INDIA", "tag": "DOMESTIC_HOME" }
+  ],
+  "explicit_stem_typo_flags": [
+    "THERWOWELL"
+  ],
+  "co_printed_stem_separators": [
+    "FGSO_FGSI",
+    "RFG-TFG"
+  ],
+  "ordering_heading_phrases": [
+    "MODEL IDENTIFICATION",
+    "ORDERING CODE",
+    "HOW TO ORDER",
+    "ORDERING INFORMATION"
+  ],
+  "technical_keep_phrases": [
+    "MODEL IDENTIFICATION",
+    "SPECIFICATION",
+    "ORDERING",
+    "DIMENSIONS"
+  ],
+  "cad_dimensional_phrases": [
+    "DIMENSIONS IN MM",
+    "DIM IN MM",
+    "GA DRAWING",
+    "MOUNTING PAD",
+    "CENTER DISTANCE"
+  ],
+  "model_prefix_word": "MODEL"
+}

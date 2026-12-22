@@ -1,0 +1,3729 @@
+{
+  "schema_version": "stratum_beta.physics_and_lexicon.v2",
+  "vertical_slug": "process_instrumentation",
+  "dataset_sha256": "95380545d89d455233a9e58f3dbf52d35fcb70fbf8e1d0f16ceb8306b30e9999",
+  "global_policy_attributes": [
+    "fluid",
+    "temperature_c",
+    "pressure_bar",
+    "specific_gravity",
+    "enclosure_rating",
+    "hazardous_area_cert",
+    "statutory_ibr",
+    "wetted_material",
+    "process_connection",
+    "center_to_center_mm"
+  ],
+  "material_preference_order": [
+    "CS",
+    "SS304",
+    "SS316",
+    "SS316L",
+    "PP",
+    "PVDF",
+    "PTFE",
+    "ALUMINIUM",
+    "BRASS",
+    "BRONZE",
+    "ECTFE",
+    "FEP",
+    "PFA",
+    "DUPLEX",
+    "ALLOY_20",
+    "MONEL_400",
+    "TITANIUM",
+    "INCONEL_625",
+    "HASTELLOY_C276"
+  ],
+  "physics_constants": {
+    "standard_atm_pressure_bar": "1.01325",
+    "kelvin_offset": "273.15",
+    "mpa_per_bar": "0.1",
+    "iapws_if97_region4_n": [
+      "1167.0521452767",
+      "-724213.16703206",
+      "-17.073846940092",
+      "12020.824702470",
+      "-3232555.0322333",
+      "14.915108613530",
+      "-4823.2657361591",
+      "405113.40542057",
+      "-0.23855557567849",
+      "650.17534844798"
+    ],
+    "saturation_beta_exponent_num": 1,
+    "saturation_beta_exponent_den": 4,
+    "abstention_sentinels": [
+      "SPECIFY",
+      "UNKNOWN",
+      "TBD",
+      "TBC",
+      "TO BE CONFIRMED",
+      "TO BE SPECIFIED",
+      "TO BE DECIDED",
+      "-"
+    ],
+    "open_world_sentinels": [
+      "NON-STANDARD",
+      "CUSTOM MOC",
+      "CUSTOM CONNECTION",
+      "CUSTOM ENCLOSURE",
+      "SPECIAL CONSTRUCTION",
+      "EXOTIC ALLOY"
+    ]
+  },
+  "unit_conversions": [
+    {
+      "unit_alias": "bar",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "barg",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bara",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kg/cm2",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kg/cm2g",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kg/cm2a",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kgcm2",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kgf/cm2",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "ksc",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "psi",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0689476",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "psig",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0689476",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "psia",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0689476",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mpa",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "10.0",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mpag",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "10.0",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kpa",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.01",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kpag",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.01",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mmwc",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0000980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mmh2o",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0000980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mwc",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mh2o",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.0980665",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "atm",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1.01325",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mbar",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.001",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "c",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "degc",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "celsius",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "centigrade",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "f",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-32",
+      "scale_factor": "0.5555555556",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "degf",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-32",
+      "scale_factor": "0.5555555556",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "fahrenheit",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-32",
+      "scale_factor": "0.5555555556",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "k",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-273.15",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "kelvin",
+      "dimension_kind": "TEMPERATURE",
+      "canonical_unit": "C",
+      "pre_offset": "-273.15",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -1
+    },
+    {
+      "unit_alias": "mm",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "cm",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "10",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "m",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "1000",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "mtr",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "1000",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "meter",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "1000",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "in",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "25.4",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "inch",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "25.4",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "ft",
+      "dimension_kind": "LENGTH",
+      "canonical_unit": "mm",
+      "pre_offset": "0",
+      "scale_factor": "304.8",
+      "post_offset": "0",
+      "quantize_exponent": 0
+    },
+    {
+      "unit_alias": "mmhg",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.001333223684",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "torr",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.001333223684",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "inhg",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.03386389",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bar_g",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bar_a",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bar(g)",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "bar(a)",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "1",
+      "post_offset": "-1.01325",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "kpa_g",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "0.01",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    },
+    {
+      "unit_alias": "mpa_g",
+      "dimension_kind": "PRESSURE",
+      "canonical_unit": "bar",
+      "pre_offset": "0",
+      "scale_factor": "10.0",
+      "post_offset": "0",
+      "quantize_exponent": -6
+    }
+  ],
+  "material_nodes": [
+    {
+      "material_id": "CS",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "350",
+      "min_operating_temp_c": "-20",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "SS304",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "350",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "150",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "SS316",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "400",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "SS316L",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "400",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "DUPLEX",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "350",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "HASTELLOY",
+      "structural_class": "EXOTIC_ALLOY",
+      "max_operating_temp_c": "400",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "TITANIUM",
+      "structural_class": "EXOTIC_ALLOY",
+      "max_operating_temp_c": "350",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "PP",
+      "structural_class": "THERMOPLASTIC_POLYMER",
+      "max_operating_temp_c": "70",
+      "min_operating_temp_c": "0",
+      "max_pressure_bar": "6",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "PVDF",
+      "structural_class": "THERMOPLASTIC_POLYMER",
+      "max_operating_temp_c": "120",
+      "min_operating_temp_c": "-20",
+      "max_pressure_bar": "10",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "PTFE",
+      "structural_class": "FLUOROPOLYMER_LINED",
+      "max_operating_temp_c": "200",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "25",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "PVC",
+      "structural_class": "THERMOPLASTIC_POLYMER",
+      "max_operating_temp_c": "60",
+      "min_operating_temp_c": "0",
+      "max_pressure_bar": "6",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "BOROSILICATE_GLASS",
+      "structural_class": "GLASS",
+      "max_operating_temp_c": "250",
+      "min_operating_temp_c": "-20",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "MONEL_400",
+      "structural_class": "EXOTIC_ALLOY",
+      "max_operating_temp_c": "425",
+      "min_operating_temp_c": "-196",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "ALLOY_20",
+      "structural_class": "EXOTIC_ALLOY",
+      "max_operating_temp_c": "400",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "INCONEL_625",
+      "structural_class": "EXOTIC_ALLOY",
+      "max_operating_temp_c": "450",
+      "min_operating_temp_c": "-196",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "HASTELLOY_C276",
+      "structural_class": "EXOTIC_ALLOY",
+      "max_operating_temp_c": "425",
+      "min_operating_temp_c": "-196",
+      "max_pressure_bar": "250",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "BRASS",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "150",
+      "min_operating_temp_c": "-20",
+      "max_pressure_bar": "40",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "BRONZE",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "200",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "60",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "ALUMINIUM",
+      "structural_class": "METALLIC",
+      "max_operating_temp_c": "120",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "25",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "PFA",
+      "structural_class": "FLUOROPOLYMER_LINED",
+      "max_operating_temp_c": "200",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "25",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "FEP",
+      "structural_class": "FLUOROPOLYMER_LINED",
+      "max_operating_temp_c": "150",
+      "min_operating_temp_c": "-60",
+      "max_pressure_bar": "25",
+      "capabilities_granted": []
+    },
+    {
+      "material_id": "ECTFE",
+      "structural_class": "FLUOROPOLYMER_LINED",
+      "max_operating_temp_c": "130",
+      "min_operating_temp_c": "-40",
+      "max_pressure_bar": "16",
+      "capabilities_granted": []
+    }
+  ],
+  "fluid_nodes": [
+    {
+      "fluid_id": "WATER",
+      "phase_regime": "LIQUID",
+      "reference_sg": "1.00",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "STEAM",
+      "phase_regime": "SATURATED_VAPOR_COUPLED",
+      "reference_sg": "0.85",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": true
+    },
+    {
+      "fluid_id": "HCL",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.15",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "H2SO4",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.84",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "HNO3",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.41",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "NAOH",
+      "phase_regime": "ALKALINE_LIQUID",
+      "reference_sg": "1.35",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "NAOCL",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.20",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "FECL3",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.42",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "DIESEL",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.84",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "OIL",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.86",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "SOLVENT",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.82",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "LPG",
+      "phase_regime": "LIQUEFIED_GAS",
+      "reference_sg": "0.51",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "EFFLUENT",
+      "phase_regime": "AQUEOUS_MIXTURE",
+      "reference_sg": "1.02",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "SLURRY",
+      "phase_regime": "TWO_PHASE_SLURRY",
+      "reference_sg": "1.25",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "CHEMICAL",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "PROPANE",
+      "phase_regime": "LIQUEFIED_GAS",
+      "reference_sg": "0.50",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "NAPHTHA",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.68",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "HEXANE",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.66",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "CRUDE_OIL",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.82",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "FURNACE_OIL",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.94",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "THERMIC_FLUID",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.78",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "AMMONIA",
+      "phase_regime": "LIQUEFIED_GAS",
+      "reference_sg": "0.61",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "METHANOL",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.79",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "ETHANOL",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.79",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "IPA",
+      "phase_regime": "HYDROCARBON_LIQUID",
+      "reference_sg": "0.78",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "ACETIC_ACID",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.05",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "H3PO4",
+      "phase_regime": "CORROSIVE_LIQUID",
+      "reference_sg": "1.68",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "KOH",
+      "phase_regime": "ALKALINE_LIQUID",
+      "reference_sg": "1.45",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "SEAWATER",
+      "phase_regime": "AQUEOUS_MIXTURE",
+      "reference_sg": "1.025",
+      "requires_explicit_conc_temp": false,
+      "is_vapor_saturation_coupled": false
+    },
+    {
+      "fluid_id": "BRINE",
+      "phase_regime": "AQUEOUS_MIXTURE",
+      "reference_sg": "1.18",
+      "requires_explicit_conc_temp": true,
+      "is_vapor_saturation_coupled": false
+    }
+  ],
+  "fluid_compatibility_rules": [
+    {
+      "fluid_canonical_id": "WATER",
+      "aliases": [
+        "WATER",
+        "DM WATER",
+        "RAW WATER",
+        "POTABLE WATER",
+        "COOLING WATER",
+        "FIRE WATER",
+        "RO WATER"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.00",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "WATER",
+      "aliases": [
+        "WATER",
+        "DM WATER",
+        "RAW WATER",
+        "POTABLE WATER",
+        "COOLING WATER",
+        "FIRE WATER",
+        "RO WATER"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "300",
+      "reference_sg": "1.00",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "WATER",
+      "aliases": [
+        "WATER",
+        "DM WATER",
+        "RAW WATER",
+        "POTABLE WATER",
+        "COOLING WATER",
+        "FIRE WATER",
+        "RO WATER"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "400",
+      "reference_sg": "1.00",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "WATER",
+      "aliases": [
+        "WATER",
+        "DM WATER",
+        "RAW WATER",
+        "POTABLE WATER",
+        "COOLING WATER",
+        "FIRE WATER",
+        "RO WATER"
+      ],
+      "material_code": "SS316L",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "400",
+      "reference_sg": "1.00",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "WATER",
+      "aliases": [
+        "WATER",
+        "DM WATER",
+        "RAW WATER",
+        "POTABLE WATER",
+        "COOLING WATER",
+        "FIRE WATER",
+        "RO WATER"
+      ],
+      "material_code": "PP",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "70",
+      "reference_sg": "1.00",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "WATER",
+      "aliases": [
+        "WATER",
+        "DM WATER",
+        "RAW WATER",
+        "POTABLE WATER",
+        "COOLING WATER",
+        "FIRE WATER",
+        "RO WATER"
+      ],
+      "material_code": "PVDF",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "120",
+      "reference_sg": "1.00",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "WATER",
+      "aliases": [
+        "WATER",
+        "DM WATER",
+        "RAW WATER",
+        "POTABLE WATER",
+        "COOLING WATER",
+        "FIRE WATER",
+        "RO WATER"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.00",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "STEAM",
+      "aliases": [
+        "STEAM",
+        "SATURATED STEAM",
+        "BOILER STEAM",
+        "CONDENSATE"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "350",
+      "reference_sg": "0.85",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "STEAM",
+      "aliases": [
+        "STEAM",
+        "SATURATED STEAM",
+        "BOILER STEAM",
+        "CONDENSATE"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "350",
+      "reference_sg": "0.85",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "STEAM",
+      "aliases": [
+        "STEAM",
+        "SATURATED STEAM",
+        "BOILER STEAM",
+        "CONDENSATE"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "400",
+      "reference_sg": "0.85",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "STEAM",
+      "aliases": [
+        "STEAM",
+        "SATURATED STEAM",
+        "BOILER STEAM",
+        "CONDENSATE"
+      ],
+      "material_code": "SS316L",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "400",
+      "reference_sg": "0.85",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "STEAM",
+      "aliases": [
+        "STEAM",
+        "SATURATED STEAM",
+        "BOILER STEAM",
+        "CONDENSATE"
+      ],
+      "material_code": "PP",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "70",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "HCL",
+      "aliases": [
+        "HCL",
+        "HYDROCHLORIC ACID",
+        "DILUTE HCL",
+        "CONC HCL",
+        "30% HCL",
+        "33% HCL"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HCL",
+      "aliases": [
+        "HCL",
+        "HYDROCHLORIC ACID",
+        "DILUTE HCL",
+        "CONC HCL",
+        "30% HCL",
+        "33% HCL"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HCL",
+      "aliases": [
+        "HCL",
+        "HYDROCHLORIC ACID",
+        "DILUTE HCL",
+        "CONC HCL",
+        "30% HCL",
+        "33% HCL"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HCL",
+      "aliases": [
+        "HCL",
+        "HYDROCHLORIC ACID",
+        "DILUTE HCL",
+        "CONC HCL",
+        "30% HCL",
+        "33% HCL"
+      ],
+      "material_code": "SS316L",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HCL",
+      "aliases": [
+        "HCL",
+        "HYDROCHLORIC ACID",
+        "DILUTE HCL",
+        "CONC HCL",
+        "30% HCL",
+        "33% HCL"
+      ],
+      "material_code": "PP",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "70",
+      "reference_sg": "1.15",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HCL",
+      "aliases": [
+        "HCL",
+        "HYDROCHLORIC ACID",
+        "DILUTE HCL",
+        "CONC HCL",
+        "30% HCL",
+        "33% HCL"
+      ],
+      "material_code": "PVDF",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "120",
+      "reference_sg": "1.15",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HCL",
+      "aliases": [
+        "HCL",
+        "HYDROCHLORIC ACID",
+        "DILUTE HCL",
+        "CONC HCL",
+        "30% HCL",
+        "33% HCL"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.15",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "NAOCL",
+      "aliases": [
+        "NAOCL",
+        "SODIUM HYPOCHLORITE",
+        "HYPO"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "NAOCL",
+      "aliases": [
+        "NAOCL",
+        "SODIUM HYPOCHLORITE",
+        "HYPO"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "NAOCL",
+      "aliases": [
+        "NAOCL",
+        "SODIUM HYPOCHLORITE",
+        "HYPO"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "NAOCL",
+      "aliases": [
+        "NAOCL",
+        "SODIUM HYPOCHLORITE",
+        "HYPO"
+      ],
+      "material_code": "PP",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "70",
+      "reference_sg": "1.20",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "NAOCL",
+      "aliases": [
+        "NAOCL",
+        "SODIUM HYPOCHLORITE",
+        "HYPO"
+      ],
+      "material_code": "PVDF",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "120",
+      "reference_sg": "1.20",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "NAOCL",
+      "aliases": [
+        "NAOCL",
+        "SODIUM HYPOCHLORITE",
+        "HYPO"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.20",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "FECL3",
+      "aliases": [
+        "FECL3",
+        "FERRIC CHLORIDE"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "FECL3",
+      "aliases": [
+        "FECL3",
+        "FERRIC CHLORIDE"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "FECL3",
+      "aliases": [
+        "FECL3",
+        "FERRIC CHLORIDE"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "FECL3",
+      "aliases": [
+        "FECL3",
+        "FERRIC CHLORIDE"
+      ],
+      "material_code": "PP",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "70",
+      "reference_sg": "1.42",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "FECL3",
+      "aliases": [
+        "FECL3",
+        "FERRIC CHLORIDE"
+      ],
+      "material_code": "PVDF",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "120",
+      "reference_sg": "1.42",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "FECL3",
+      "aliases": [
+        "FECL3",
+        "FERRIC CHLORIDE"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.42",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "H2SO4",
+      "aliases": [
+        "H2SO4",
+        "SULPHURIC ACID",
+        "SULFURIC ACID",
+        "98% H2SO4"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "H2SO4",
+      "aliases": [
+        "H2SO4",
+        "SULPHURIC ACID",
+        "SULFURIC ACID",
+        "98% H2SO4"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "H2SO4",
+      "aliases": [
+        "H2SO4",
+        "SULPHURIC ACID",
+        "SULFURIC ACID",
+        "98% H2SO4"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "60",
+      "reference_sg": "1.84",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "H2SO4",
+      "aliases": [
+        "H2SO4",
+        "SULPHURIC ACID",
+        "SULFURIC ACID",
+        "98% H2SO4"
+      ],
+      "material_code": "PP",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "70",
+      "reference_sg": "1.84",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "H2SO4",
+      "aliases": [
+        "H2SO4",
+        "SULPHURIC ACID",
+        "SULFURIC ACID",
+        "98% H2SO4"
+      ],
+      "material_code": "PVDF",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "120",
+      "reference_sg": "1.84",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "H2SO4",
+      "aliases": [
+        "H2SO4",
+        "SULPHURIC ACID",
+        "SULFURIC ACID",
+        "98% H2SO4"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.84",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HNO3",
+      "aliases": [
+        "HNO3",
+        "NITRIC ACID"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "INCOMPATIBLE_VETO",
+      "max_safe_temp_c": "0",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HNO3",
+      "aliases": [
+        "HNO3",
+        "NITRIC ACID"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "80",
+      "reference_sg": "1.41",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HNO3",
+      "aliases": [
+        "HNO3",
+        "NITRIC ACID"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "80",
+      "reference_sg": "1.41",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HNO3",
+      "aliases": [
+        "HNO3",
+        "NITRIC ACID"
+      ],
+      "material_code": "PVDF",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "80",
+      "reference_sg": "1.41",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "HNO3",
+      "aliases": [
+        "HNO3",
+        "NITRIC ACID"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.41",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "NAOH",
+      "aliases": [
+        "NAOH",
+        "CAUSTIC",
+        "CAUSTIC SODA",
+        "SODIUM HYDROXIDE",
+        "ALKALI"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "120",
+      "reference_sg": "1.35",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "NAOH",
+      "aliases": [
+        "NAOH",
+        "CAUSTIC",
+        "CAUSTIC SODA",
+        "SODIUM HYDROXIDE",
+        "ALKALI"
+      ],
+      "material_code": "PP",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "70",
+      "reference_sg": "1.35",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "NAOH",
+      "aliases": [
+        "NAOH",
+        "CAUSTIC",
+        "CAUSTIC SODA",
+        "SODIUM HYDROXIDE",
+        "ALKALI"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.35",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "DIESEL",
+      "aliases": [
+        "DIESEL",
+        "HSD",
+        "FUEL OIL",
+        "KEROSENE"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "250",
+      "reference_sg": "0.84",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "DIESEL",
+      "aliases": [
+        "DIESEL",
+        "HSD",
+        "FUEL OIL",
+        "KEROSENE"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "250",
+      "reference_sg": "0.84",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "DIESEL",
+      "aliases": [
+        "DIESEL",
+        "HSD",
+        "FUEL OIL",
+        "KEROSENE"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "300",
+      "reference_sg": "0.84",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "OIL",
+      "aliases": [
+        "OIL",
+        "HYDRAULIC OIL",
+        "THERMIC FLUID",
+        "LUBE OIL",
+        "TRANSFORMER OIL"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "300",
+      "reference_sg": "0.86",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "OIL",
+      "aliases": [
+        "OIL",
+        "HYDRAULIC OIL",
+        "THERMIC FLUID",
+        "LUBE OIL",
+        "TRANSFORMER OIL"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "300",
+      "reference_sg": "0.86",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "OIL",
+      "aliases": [
+        "OIL",
+        "HYDRAULIC OIL",
+        "THERMIC FLUID",
+        "LUBE OIL",
+        "TRANSFORMER OIL"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "350",
+      "reference_sg": "0.86",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "OIL",
+      "aliases": [
+        "OIL",
+        "HYDRAULIC OIL",
+        "THERMIC FLUID",
+        "LUBE OIL",
+        "TRANSFORMER OIL"
+      ],
+      "material_code": "SS316L",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "350",
+      "reference_sg": "0.86",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "OIL",
+      "aliases": [
+        "OIL",
+        "HYDRAULIC OIL",
+        "THERMIC FLUID",
+        "LUBE OIL",
+        "TRANSFORMER OIL"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "200",
+      "reference_sg": "0.86",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "OIL",
+      "aliases": [
+        "OIL",
+        "HYDRAULIC OIL",
+        "THERMIC FLUID",
+        "LUBE OIL",
+        "TRANSFORMER OIL"
+      ],
+      "material_code": "BOROSILICATE_GLASS",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "250",
+      "reference_sg": "0.86",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "LPG",
+      "aliases": [
+        "LPG",
+        "LIQUEFIED PETROLEUM GAS",
+        "PROPANE",
+        "BUTANE"
+      ],
+      "material_code": "CS",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "150",
+      "reference_sg": "0.51",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "LPG",
+      "aliases": [
+        "LPG",
+        "LIQUEFIED PETROLEUM GAS",
+        "PROPANE",
+        "BUTANE"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "COMPATIBLE",
+      "max_safe_temp_c": "150",
+      "reference_sg": "0.51",
+      "requires_explicit_conc_temp": false
+    },
+    {
+      "fluid_canonical_id": "EFFLUENT",
+      "aliases": [
+        "EFFLUENT",
+        "SEWAGE",
+        "WASTE WATER",
+        "DRAIN WATER",
+        "STP",
+        "ETP"
+      ],
+      "material_code": "PP",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "70",
+      "reference_sg": "1.02",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "EFFLUENT",
+      "aliases": [
+        "EFFLUENT",
+        "SEWAGE",
+        "WASTE WATER",
+        "DRAIN WATER",
+        "STP",
+        "ETP"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.02",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "EFFLUENT",
+      "aliases": [
+        "EFFLUENT",
+        "SEWAGE",
+        "WASTE WATER",
+        "DRAIN WATER",
+        "STP",
+        "ETP"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.02",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "SLURRY",
+      "aliases": [
+        "SLURRY",
+        "LIME SLURRY",
+        "ASH SLURRY",
+        "FOAMING SLURRY"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.25",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "SLURRY",
+      "aliases": [
+        "SLURRY",
+        "LIME SLURRY",
+        "ASH SLURRY",
+        "FOAMING SLURRY"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "200",
+      "reference_sg": "1.25",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "CHEMICAL",
+      "aliases": [
+        "CHEMICAL",
+        "CORROSIVE CHEMICAL",
+        "DOSING CHEMICAL"
+      ],
+      "material_code": "PP",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "70",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "CHEMICAL",
+      "aliases": [
+        "CHEMICAL",
+        "CORROSIVE CHEMICAL",
+        "DOSING CHEMICAL"
+      ],
+      "material_code": "PVDF",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "120",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "CHEMICAL",
+      "aliases": [
+        "CHEMICAL",
+        "CORROSIVE CHEMICAL",
+        "DOSING CHEMICAL"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "200",
+      "reference_sg": null,
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "SOLVENT",
+      "aliases": [
+        "SOLVENT",
+        "ORGANIC SOLVENT",
+        "TOLUENE",
+        "METHANOL",
+        "ETHANOL",
+        "IPA",
+        "ACETONE"
+      ],
+      "material_code": "SS304",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "250",
+      "reference_sg": "0.82",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "SOLVENT",
+      "aliases": [
+        "SOLVENT",
+        "ORGANIC SOLVENT",
+        "TOLUENE",
+        "METHANOL",
+        "ETHANOL",
+        "IPA",
+        "ACETONE"
+      ],
+      "material_code": "SS316",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "300",
+      "reference_sg": "0.82",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "SOLVENT",
+      "aliases": [
+        "SOLVENT",
+        "ORGANIC SOLVENT",
+        "TOLUENE",
+        "METHANOL",
+        "ETHANOL",
+        "IPA",
+        "ACETONE"
+      ],
+      "material_code": "SS316L",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "300",
+      "reference_sg": "0.82",
+      "requires_explicit_conc_temp": true
+    },
+    {
+      "fluid_canonical_id": "SOLVENT",
+      "aliases": [
+        "SOLVENT",
+        "ORGANIC SOLVENT",
+        "TOLUENE",
+        "METHANOL",
+        "ETHANOL",
+        "IPA",
+        "ACETONE"
+      ],
+      "material_code": "PTFE",
+      "compatibility_state": "CONDITIONAL_TEMP_CONC",
+      "max_safe_temp_c": "200",
+      "reference_sg": "0.82",
+      "requires_explicit_conc_temp": true
+    }
+  ],
+  "auto_synonym_policy": {
+    "min_code_length": 3,
+    "min_keyword_words": 2,
+    "excluded_generic_family_phrases": [
+      "FLOAT SWITCH",
+      "LEVEL GAUGE",
+      "LEVEL SWITCH",
+      "LEVEL TRANSMITTER",
+      "EXTERNAL CHAMBER",
+      "SINGLE CHAMBER",
+      "TEMPERATURE SENSOR"
+    ]
+  },
+  "generic_brochure_headers": {
+    "ordering_heading_phrases": [
+      "MODEL IDENTIFICATION",
+      "MODEL NUMBER",
+      "ORDERING CODE",
+      "HOW TO ORDER",
+      "ORDERING INFORMATION",
+      "PART NUMBERING",
+      "SELECTION GUIDE"
+    ],
+    "technical_keep_phrases": [
+      "MODEL IDENTIFICATION",
+      "SPECIFICATION",
+      "TECHNICAL DATA",
+      "ORDERING",
+      "PART NUMBER",
+      "DIMENSIONS"
+    ],
+    "cad_dimensional_phrases": [
+      "DIMENSIONS IN MM",
+      "DIM IN MM",
+      "GA DRAWING",
+      "MOUNTING PAD",
+      "CENTER DISTANCE",
+      "FACE TO FACE"
+    ],
+    "table_slot_headers": [
+      "SLOT",
+      "OPTION",
+      "CODE"
+    ],
+    "model_key_headers": [
+      "MODEL",
+      "MODEL NO",
+      "PART NO",
+      "CAT NO",
+      "SERIES"
+    ],
+    "model_prefix_word": "MODEL"
+  },
+  "surface_rules": [
+    {
+      "rule_id": "SURF_UNICODE_DASH",
+      "pattern": "[\\u2010-\\u2015\\u2212]",
+      "replacement": "-",
+      "ignore_case": false
+    },
+    {
+      "rule_id": "SURF_UNICODE_QUOTES",
+      "pattern": "[\\u201c\\u201d\\u2033]",
+      "replacement": "\"",
+      "ignore_case": false
+    },
+    {
+      "rule_id": "SURF_DOUBLE_SINGLE_QUOTE_INCH",
+      "pattern": "(\\d)\\s*''",
+      "replacement": "\\1\\\"",
+      "ignore_case": false
+    },
+    {
+      "rule_id": "SURF_DEGREE_SPACE",
+      "pattern": "[\u00b0\u00ba\u2070]\\s*([CFcf])",
+      "replacement": " deg\\1",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_DEG_CEL",
+      "pattern": "\\bdeg\\.?\\s*cel(?:sius)?\\b",
+      "replacement": "degC",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_KG_CM2_SUPERSCRIPT",
+      "pattern": "kgf?/cm\u00b2",
+      "replacement": "kg/cm2",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_FRAC_ONE_HALF_INCH",
+      "pattern": "\\b1[\\s\\-]+1/2\\s*\\\"",
+      "replacement": "1-1/2\"",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_ONE_POINT_FIVE_INCH",
+      "pattern": "\\b1\\.5\\s*(?:\\\"|inch|nb)\\b",
+      "replacement": "1-1/2\" NB",
+      "ignore_case": true
+    },
+    {
+      "rule_id": "SURF_MTRS",
+      "pattern": "\\bmtrs?\\b",
+      "replacement": "m",
+      "ignore_case": true
+    }
+  ],
+  "cross_standard_translations": [
+    {
+      "source_phrase": "20NB",
+      "canonical_target": "3/4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "20 NB",
+      "canonical_target": "3/4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 20",
+      "canonical_target": "3/4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN20",
+      "canonical_target": "3/4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "25 NB",
+      "canonical_target": "1\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "25NB",
+      "canonical_target": "1\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 25",
+      "canonical_target": "1\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN25",
+      "canonical_target": "1\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "40 NB",
+      "canonical_target": "1-1/2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "40NB",
+      "canonical_target": "1-1/2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 40",
+      "canonical_target": "1-1/2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN40",
+      "canonical_target": "1-1/2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "50 NB",
+      "canonical_target": "2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "50NB",
+      "canonical_target": "2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 50",
+      "canonical_target": "2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN50",
+      "canonical_target": "2\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "80 NB",
+      "canonical_target": "3\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "80NB",
+      "canonical_target": "3\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 80",
+      "canonical_target": "3\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN80",
+      "canonical_target": "3\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "100 NB",
+      "canonical_target": "4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "100NB",
+      "canonical_target": "4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "IS_METRIC_BORE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "DN 100",
+      "canonical_target": "4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "DN100",
+      "canonical_target": "4\" NB",
+      "namespace": "CONNECTION",
+      "register_origin": "DIN_EN_METRIC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ASA 150#",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "LEGACY_ASA_STANDARD",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ASA 150",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "LEGACY_ASA_STANDARD",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ANSI 150#",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "ANSI_B16_5",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "ANSI 150",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "ANSI_B16_5",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "150 LBS",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "EPC_SHORTHAND",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "CLASS 150",
+      "canonical_target": "ASME 150#",
+      "namespace": "CONNECTION",
+      "register_origin": "ASME_B16_5",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "ASA 300#",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "LEGACY_ASA_STANDARD",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ASA 300",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "LEGACY_ASA_STANDARD",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "ANSI 300#",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "ANSI_B16_5",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "ANSI 300",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "ANSI_B16_5",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "300 LBS",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "EPC_SHORTHAND",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "CLASS 300",
+      "canonical_target": "ASME 300#",
+      "namespace": "CONNECTION",
+      "register_origin": "ASME_B16_5",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "MURIATIC ACID",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "SPIRIT OF SALT",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SALZSAEURE",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SALZS\u00c4URE",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "ACIDE CHLORHYDRIQUE",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_FR",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "NAMAK KA TEZAB",
+      "canonical_target": "HCL",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_HI_TRANSLIT",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "source_phrase": "OIL OF VITRIOL",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "VITRIOL",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "source_phrase": "SCHWEFELSAEURE",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SCHWEFELS\u00c4URE",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "ACIDE SULFURIQUE",
+      "canonical_target": "H2SO4",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_FR",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "CAUSTIC LYE",
+      "canonical_target": "NAOH",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "SODA LYE",
+      "canonical_target": "NAOH",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "NATRONLAUGE",
+      "canonical_target": "NAOH",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SOUDE CAUSTIQUE",
+      "canonical_target": "NAOH",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_FR",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "BLEACH LIQUOR",
+      "canonical_target": "NAOCL",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "source_phrase": "SODIUM HYPOCHLORITE",
+      "canonical_target": "NAOCL",
+      "namespace": "FLUID",
+      "register_origin": "IUPAC_CHEMICAL",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "FERRIC CHLORIDE",
+      "canonical_target": "FECL3",
+      "namespace": "FLUID",
+      "register_origin": "IUPAC_CHEMICAL",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "NITRIC ACID",
+      "canonical_target": "HNO3",
+      "namespace": "FLUID",
+      "register_origin": "IUPAC_CHEMICAL",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "AQUA FORTIS",
+      "canonical_target": "HNO3",
+      "namespace": "FLUID",
+      "register_origin": "INDUSTRIAL_COLLOQUIAL",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "source_phrase": "SATTDAMPF",
+      "canonical_target": "STEAM",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_DE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "VAPEUR SATUREE",
+      "canonical_target": "STEAM",
+      "namespace": "FLUID",
+      "register_origin": "MULTILINGUAL_FR",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "GAGE",
+      "canonical_target": "GAUGE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "LVL",
+      "canonical_target": "LEVEL",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "MGNTC",
+      "canonical_target": "MAGNETIC",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "MAGNTC",
+      "canonical_target": "MAGNETIC",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "BICOLR",
+      "canonical_target": "BICOLOUR",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "BICOLOR",
+      "canonical_target": "BICOLOUR",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "US_SPELLING",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "FLPPR",
+      "canonical_target": "FLAPPER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "XMTR",
+      "canonical_target": "TRANSMITTER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "ISA_ABBREV",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "TXMTR",
+      "canonical_target": "TRANSMITTER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "TX",
+      "canonical_target": "TRANSMITTER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "ISA_ABBREV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "source_phrase": "DISPLCR",
+      "canonical_target": "DISPLACER",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "ULTRASNC",
+      "canonical_target": "ULTRASONIC",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "CAPACITNC",
+      "canonical_target": "CAPACITANCE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "HYDROST",
+      "canonical_target": "HYDROSTATIC",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "TUBLR",
+      "canonical_target": "TUBULAR",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "RFLX",
+      "canonical_target": "REFLEX",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "TRNSPRNT",
+      "canonical_target": "TRANSPARENT",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "SWTCH",
+      "canonical_target": "SWITCH",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "INDCTR",
+      "canonical_target": "INDICATOR",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "FLG",
+      "canonical_target": "FLANGE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "SAP_SHORT_TEXT",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "source_phrase": "GUAGE",
+      "canonical_target": "GAUGE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "FLOT",
+      "canonical_target": "FLOAT",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "BOROSILLICATEDGLASS",
+      "canonical_target": "BOROSILICATE GLASS",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "source_phrase": "BOROSILLICATE",
+      "canonical_target": "BOROSILICATE",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "VIBRATION FORK",
+      "canonical_target": "VIBRATING FORK",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_NOUN_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "TUNNING FORK",
+      "canonical_target": "TUNING FORK",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "FLAMPROOF",
+      "canonical_target": "FLAMEPROOF",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "MECHINCAL",
+      "canonical_target": "MECHANICAL",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "source_phrase": "SLURY",
+      "canonical_target": "SLURRY",
+      "namespace": "ERP_MATERIAL_MASTER",
+      "register_origin": "BUYER_TYPO_VARIANT",
+      "fidelity_alpha": "0.99"
+    }
+  ],
+  "universal_synonyms": [
+    {
+      "alias_token": "CF8M",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ASTM A351 CF8M",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "SUS316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "JIS_EQUIV",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "AISI 316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "AISI_EQUIV",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "1.4401",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "DIN_EN_WERKSTOFF",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "SS 316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "SURFACE_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SS-316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "SURFACE_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SS316",
+      "canonical_concept_id": "SS316",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CF3M",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SUS316L",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "JIS_EQUIV",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "AISI 316L",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "AISI_EQUIV",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "1.4404",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "DIN_EN_WERKSTOFF",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "SS 316L",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "SURFACE_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SS316L",
+      "canonical_concept_id": "SS316L",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CF8",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SUS304",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "JIS_EQUIV",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "AISI 304",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "AISI_EQUIV",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "1.4301",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "DIN_EN_WERKSTOFF",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "SS 304",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "SURFACE_VARIANT",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SS304",
+      "canonical_concept_id": "SS304",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "WCB",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "ASTM A216 WCB",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_CAST_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ASTM A105",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_FORGED_EQUIV",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "A105",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "GLOBAL_ASTM_FORGED_EQUIV",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "IS 2062",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "IS_STANDARD",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "IS2062",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "IS_STANDARD",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "MILD STEEL",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "EPC_SHORTHAND",
+      "fidelity_alpha": "0.93"
+    },
+    {
+      "alias_token": "CARBON STEEL",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "CS",
+      "canonical_concept_id": "CS",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "POLYPROPYLENE",
+      "canonical_concept_id": "PP",
+      "namespace": "MATERIAL",
+      "scope": "IUPAC_POLYMER",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "PP+FRP",
+      "canonical_concept_id": "PP",
+      "namespace": "MATERIAL",
+      "scope": "COMPOSITE_VARIANT",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "alias_token": "PPH",
+      "canonical_concept_id": "PP",
+      "namespace": "MATERIAL",
+      "scope": "HOMOPOLYMER_VARIANT",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "PP",
+      "canonical_concept_id": "PP",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "KYNAR",
+      "canonical_concept_id": "PVDF",
+      "namespace": "MATERIAL",
+      "scope": "TRADE_NAME",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "SOLEF",
+      "canonical_concept_id": "PVDF",
+      "namespace": "MATERIAL",
+      "scope": "TRADE_NAME",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "PVDF",
+      "canonical_concept_id": "PVDF",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "TEFLON",
+      "canonical_concept_id": "PTFE",
+      "namespace": "MATERIAL",
+      "scope": "TRADE_NAME",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "PTFE LINED",
+      "canonical_concept_id": "PTFE",
+      "namespace": "MATERIAL",
+      "scope": "LINING_SPEC",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "PTFE COATED",
+      "canonical_concept_id": "PTFE",
+      "namespace": "MATERIAL",
+      "scope": "LINING_SPEC",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "PTFE",
+      "canonical_concept_id": "PTFE",
+      "namespace": "MATERIAL",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "HASTELLOY C276",
+      "canonical_concept_id": "HASTELLOY",
+      "namespace": "MATERIAL",
+      "scope": "ALLOY_GRADE",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "HASTELLOY C-276",
+      "canonical_concept_id": "HASTELLOY",
+      "namespace": "MATERIAL",
+      "scope": "ALLOY_GRADE",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "HYDROCHLORIC ACID",
+      "canonical_concept_id": "HCL",
+      "namespace": "FLUID",
+      "scope": "IUPAC_NAME",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "HCL",
+      "canonical_concept_id": "HCL",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "SULPHURIC ACID",
+      "canonical_concept_id": "H2SO4",
+      "namespace": "FLUID",
+      "scope": "IUPAC_NAME",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "SULFURIC ACID",
+      "canonical_concept_id": "H2SO4",
+      "namespace": "FLUID",
+      "scope": "IUPAC_NAME",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "H2SO4",
+      "canonical_concept_id": "H2SO4",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CAUSTIC SODA",
+      "canonical_concept_id": "NAOH",
+      "namespace": "FLUID",
+      "scope": "INDUSTRIAL_NAME",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "SODIUM HYDROXIDE",
+      "canonical_concept_id": "NAOH",
+      "namespace": "FLUID",
+      "scope": "IUPAC_NAME",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "NAOH",
+      "canonical_concept_id": "NAOH",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "DM WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "RAW WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "POTABLE WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "COOLING WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "PROCESS WATER",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "CONDENSATE",
+      "canonical_concept_id": "WATER",
+      "namespace": "FLUID",
+      "scope": "UTILITY_GRADE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SATURATED STEAM",
+      "canonical_concept_id": "STEAM",
+      "namespace": "FLUID",
+      "scope": "THERMODYNAMIC_PHASE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "BOILER STEAM",
+      "canonical_concept_id": "STEAM",
+      "namespace": "FLUID",
+      "scope": "THERMODYNAMIC_PHASE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "STEAM",
+      "canonical_concept_id": "STEAM",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "EFFLUENT",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "SEWAGE",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "WASTEWATER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "WASTE WATER",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "WASTEWATER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ETP WATER",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "WASTEWATER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "STP WATER",
+      "canonical_concept_id": "EFFLUENT",
+      "namespace": "FLUID",
+      "scope": "WASTEWATER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "DIESEL",
+      "canonical_concept_id": "DIESEL",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "HSD",
+      "canonical_concept_id": "DIESEL",
+      "namespace": "FLUID",
+      "scope": "PETROLEUM_GRADE",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "FUEL OIL",
+      "canonical_concept_id": "DIESEL",
+      "namespace": "FLUID",
+      "scope": "PETROLEUM_GRADE",
+      "fidelity_alpha": "0.94"
+    },
+    {
+      "alias_token": "OIL",
+      "canonical_concept_id": "OIL",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "LUBE OIL",
+      "canonical_concept_id": "OIL",
+      "namespace": "FLUID",
+      "scope": "PETROLEUM_GRADE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "HYDRAULIC OIL",
+      "canonical_concept_id": "OIL",
+      "namespace": "FLUID",
+      "scope": "PETROLEUM_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "THERMIC FLUID",
+      "canonical_concept_id": "OIL",
+      "namespace": "FLUID",
+      "scope": "HEAT_TRANSFER",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "SLURRY",
+      "canonical_concept_id": "SLURRY",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "LPG",
+      "canonical_concept_id": "LPG",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "SOLVENT",
+      "canonical_concept_id": "SOLVENT",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "HNO3",
+      "canonical_concept_id": "HNO3",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "NAOCL",
+      "canonical_concept_id": "NAOCL",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FECL3",
+      "canonical_concept_id": "FECL3",
+      "namespace": "FLUID",
+      "scope": "IDENTITY",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FLAMEPROOF",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "FLAME PROOF",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "EXPLOSION PROOF",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "EX-D",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "EXD",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "EX D",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "HAZARDOUS AREA",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.97"
+    },
+    {
+      "alias_token": "CCOE",
+      "canonical_concept_id": "STATUTORY_PESO_CCOE",
+      "namespace": "CAPABILITY",
+      "scope": "STATUTORY_BODY_IN",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "PESO",
+      "canonical_concept_id": "STATUTORY_PESO_CCOE",
+      "namespace": "CAPABILITY",
+      "scope": "STATUTORY_BODY_IN",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "ATEX",
+      "canonical_concept_id": "STATUTORY_ATEX",
+      "namespace": "CAPABILITY",
+      "scope": "STATUTORY_BODY_EU",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "IECEX",
+      "canonical_concept_id": "STATUTORY_IECEX",
+      "namespace": "CAPABILITY",
+      "scope": "STATUTORY_BODY_INTL",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "GAS GROUP IIA",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "GAS GROUP IIB",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "GAS GROUP IIC",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "ZONE 1",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "ZONE 2",
+      "canonical_concept_id": "HAZARDOUS_EXD",
+      "namespace": "CAPABILITY",
+      "scope": "HAZARDOUS_AREA",
+      "fidelity_alpha": "0.95"
+    },
+    {
+      "alias_token": "ALLOY 400",
+      "canonical_concept_id": "MONEL_400",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "MONEL",
+      "canonical_concept_id": "MONEL_400",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "UNS N04400",
+      "canonical_concept_id": "MONEL_400",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CARPENTER 20",
+      "canonical_concept_id": "ALLOY_20",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "ALLOY 20",
+      "canonical_concept_id": "ALLOY_20",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "CN7M",
+      "canonical_concept_id": "ALLOY_20",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "UNS N08020",
+      "canonical_concept_id": "ALLOY_20",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "INCONEL 625",
+      "canonical_concept_id": "INCONEL_625",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ALLOY 625",
+      "canonical_concept_id": "INCONEL_625",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "UNS N06625",
+      "canonical_concept_id": "INCONEL_625",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "FORGED BRASS",
+      "canonical_concept_id": "BRASS",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "GUNMETAL",
+      "canonical_concept_id": "BRONZE",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "0.96"
+    },
+    {
+      "alias_token": "PHOSPHOR BRONZE",
+      "canonical_concept_id": "BRONZE",
+      "namespace": "MATERIAL",
+      "scope": "ASTM_UNS_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "PFA LINED",
+      "canonical_concept_id": "PFA",
+      "namespace": "MATERIAL",
+      "scope": "FLUOROPOLYMER_GRADE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "FEP LINED",
+      "canonical_concept_id": "FEP",
+      "namespace": "MATERIAL",
+      "scope": "FLUOROPOLYMER_GRADE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "HALAR",
+      "canonical_concept_id": "ECTFE",
+      "namespace": "MATERIAL",
+      "scope": "FLUOROPOLYMER_GRADE",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "ECTFE COATED",
+      "canonical_concept_id": "ECTFE",
+      "namespace": "MATERIAL",
+      "scope": "FLUOROPOLYMER_GRADE",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "ORTHOPHOSPHORIC ACID",
+      "canonical_concept_id": "H3PO4",
+      "namespace": "FLUID",
+      "scope": "CHEMICAL_SYNONYM",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "PHOSPHORIC ACID",
+      "canonical_concept_id": "H3PO4",
+      "namespace": "FLUID",
+      "scope": "CHEMICAL_SYNONYM",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "GLACIAL ACETIC ACID",
+      "canonical_concept_id": "ACETIC_ACID",
+      "namespace": "FLUID",
+      "scope": "CHEMICAL_SYNONYM",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "CAUSTIC POTASH",
+      "canonical_concept_id": "KOH",
+      "namespace": "FLUID",
+      "scope": "CHEMICAL_SYNONYM",
+      "fidelity_alpha": "0.99"
+    },
+    {
+      "alias_token": "ISOPROPYL ALCOHOL",
+      "canonical_concept_id": "IPA",
+      "namespace": "FLUID",
+      "scope": "CHEMICAL_SYNONYM",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "METHYL ALCOHOL",
+      "canonical_concept_id": "METHANOL",
+      "namespace": "FLUID",
+      "scope": "CHEMICAL_SYNONYM",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "ETHYL ALCOHOL",
+      "canonical_concept_id": "ETHANOL",
+      "namespace": "FLUID",
+      "scope": "CHEMICAL_SYNONYM",
+      "fidelity_alpha": "1.00"
+    },
+    {
+      "alias_token": "HEAT TRANSFER FLUID",
+      "canonical_concept_id": "THERMIC_FLUID",
+      "namespace": "FLUID",
+      "scope": "CHEMICAL_SYNONYM",
+      "fidelity_alpha": "0.98"
+    },
+    {
+      "alias_token": "HEAVY FUEL OIL",
+      "canonical_concept_id": "FURNACE_OIL",
+      "namespace": "FLUID",
+      "scope": "CHEMICAL_SYNONYM",
+      "fidelity_alpha": "0.98"
+    }
+  ],
+  "material_upgrade_edges": [
+    {
+      "edge_id": "EDGE_MOC_CS_TO_SS304",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "CS",
+      "target_node_id": "SS304",
+      "guard_predicate": "corrosion_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.88",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS304_TO_SS316",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS304",
+      "target_node_id": "SS316",
+      "guard_predicate": "corrosion_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.89",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316_TO_SS316L",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316",
+      "target_node_id": "SS316L",
+      "guard_predicate": "intergranular_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.88",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Low-carbon intergranular upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316_TO_PP",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316",
+      "target_node_id": "PP",
+      "guard_predicate": "acid_upgrade_temp_le_70",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.85",
+      "min_admissible_alpha": "0.50",
+      "predicate_ast": {
+        "op": "OR",
+        "args": [
+          {
+            "op": "EQ",
+            "field": "operating_temp_c",
+            "value": null
+          },
+          {
+            "op": "LTE",
+            "field": "operating_temp_c",
+            "value": 70
+          }
+        ]
+      },
+      "weakening_justification_template": "Non-metallic chemical compatibility upgrade {source} -> {target} for acid service <= 70 C (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316L_TO_PP",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316L",
+      "target_node_id": "PP",
+      "guard_predicate": "acid_upgrade_temp_le_70",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.85",
+      "min_admissible_alpha": "0.50",
+      "predicate_ast": {
+        "op": "OR",
+        "args": [
+          {
+            "op": "EQ",
+            "field": "operating_temp_c",
+            "value": null
+          },
+          {
+            "op": "LTE",
+            "field": "operating_temp_c",
+            "value": 70
+          }
+        ]
+      },
+      "weakening_justification_template": "Non-metallic chemical compatibility upgrade {source} -> {target} for acid service <= 70 C (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316_TO_PVDF",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316",
+      "target_node_id": "PVDF",
+      "guard_predicate": "acid_upgrade_temp_le_120",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.82",
+      "min_admissible_alpha": "0.50",
+      "predicate_ast": {
+        "op": "OR",
+        "args": [
+          {
+            "op": "EQ",
+            "field": "operating_temp_c",
+            "value": null
+          },
+          {
+            "op": "LTE",
+            "field": "operating_temp_c",
+            "value": 120
+          }
+        ]
+      },
+      "weakening_justification_template": "Fluoropolymer upgrade {source} -> {target} for corrosive service <= 120 C (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316L_TO_PVDF",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316L",
+      "target_node_id": "PVDF",
+      "guard_predicate": "acid_upgrade_temp_le_120",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.82",
+      "min_admissible_alpha": "0.50",
+      "predicate_ast": {
+        "op": "OR",
+        "args": [
+          {
+            "op": "EQ",
+            "field": "operating_temp_c",
+            "value": null
+          },
+          {
+            "op": "LTE",
+            "field": "operating_temp_c",
+            "value": 120
+          }
+        ]
+      },
+      "weakening_justification_template": "Fluoropolymer upgrade {source} -> {target} for corrosive service <= 120 C (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_PP_TO_PVDF",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "PP",
+      "target_node_id": "PVDF",
+      "guard_predicate": "acid_upgrade_temp_le_120",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.84",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Thermal polymer upgrade {source} -> {target} up to 120 C (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_PVDF_TO_PTFE",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "PVDF",
+      "target_node_id": "PTFE",
+      "guard_predicate": "high_temp_corrosive_le_200",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.82",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "PTFE-lined upgrade {source} -> {target} up to 200 C (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316_TO_PTFE",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316",
+      "target_node_id": "PTFE",
+      "guard_predicate": "high_temp_corrosive_le_200",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.80",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "PTFE-lined upgrade {source} -> {target} for hot corrosive service (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316L_TO_PTFE",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316L",
+      "target_node_id": "PTFE",
+      "guard_predicate": "high_temp_corrosive_le_200",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.80",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "PTFE-lined upgrade {source} -> {target} for hot corrosive service (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_BRASS_TO_SS316",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "BRASS",
+      "target_node_id": "SS316",
+      "guard_predicate": "ammonia_or_caustic_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.90",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy/lining upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_ALUMINIUM_TO_SS316",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "ALUMINIUM",
+      "target_node_id": "SS316",
+      "guard_predicate": "corrosion_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.90",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy/lining upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316L_TO_DUPLEX",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316L",
+      "target_node_id": "DUPLEX",
+      "guard_predicate": "chloride_pitting_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.86",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy/lining upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316L_TO_ALLOY_20",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316L",
+      "target_node_id": "ALLOY_20",
+      "guard_predicate": "sulfuric_phosphoric_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.85",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy/lining upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_SS316L_TO_MONEL_400",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "SS316L",
+      "target_node_id": "MONEL_400",
+      "guard_predicate": "seawater_hf_caustic_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.84",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy/lining upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_DUPLEX_TO_INCONEL_625",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "DUPLEX",
+      "target_node_id": "INCONEL_625",
+      "guard_predicate": "severe_marine_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.83",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy/lining upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_PTFE_TO_PFA",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "PTFE",
+      "target_node_id": "PFA",
+      "guard_predicate": "melt_processable_perfluoro_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.92",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy/lining upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_PVDF_TO_ECTFE",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "PVDF",
+      "target_node_id": "ECTFE",
+      "guard_predicate": "alkali_acid_fluoropolymer_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.88",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy/lining upgrade {source} -> {target} (alpha={alpha})"
+    },
+    {
+      "edge_id": "EDGE_MOC_FEP_TO_PFA",
+      "edge_kind": "MATERIAL_UPGRADE_PREORDER",
+      "source_node_id": "FEP",
+      "target_node_id": "PFA",
+      "guard_predicate": "high_temp_perfluoro_upgrade",
+      "rigidity": "ASYMMETRIC_PREORDER_DOMINANCE",
+      "fidelity_alpha": "0.90",
+      "min_admissible_alpha": "0.50",
+      "weakening_justification_template": "Monotone metallurgy/lining upgrade {source} -> {target} (alpha={alpha})"
+    }
+  ],
+  "pack_semver": "1.1.0"
+}

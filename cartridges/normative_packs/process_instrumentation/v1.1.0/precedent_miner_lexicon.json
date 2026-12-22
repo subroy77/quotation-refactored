@@ -1,0 +1,145 @@
+{
+  "schema_version": "stratum_beta.precedent_miner_lexicon.v2",
+  "vertical_slug": "process_instrumentation",
+  "dataset_sha256": "4e817a040c3e72a46d269fa55569fc196a8b7ef4af8c7f8985d04abd2d9cb187",
+  "min_distinct_cases": 2,
+  "disjoint_connection_pairs": [
+    [
+      "PN",
+      "ASME"
+    ],
+    [
+      "NPT",
+      "BSP"
+    ],
+    [
+      "BSPT",
+      "NPT"
+    ],
+    [
+      "BSPP",
+      "NPT"
+    ],
+    [
+      "EX D",
+      "EX IA"
+    ],
+    [
+      "ZONE 0",
+      "EX D"
+    ],
+    [
+      "WEATHERPROOF",
+      "FLAMEPROOF"
+    ],
+    [
+      "IP65 ONLY",
+      "EX D"
+    ],
+    [
+      "SAFE AREA",
+      "ZONE 1"
+    ],
+    [
+      "IIA",
+      "IIC"
+    ],
+    [
+      "T3",
+      "T6"
+    ],
+    [
+      "CS",
+      "SS316L"
+    ],
+    [
+      "CS",
+      "SS316"
+    ],
+    [
+      "CS",
+      "HASTELLOY"
+    ],
+    [
+      "CS",
+      "TITANIUM"
+    ],
+    [
+      "BRASS",
+      "SS316L"
+    ],
+    [
+      "ALUMINIUM",
+      "SS316L"
+    ],
+    [
+      "PP",
+      "SS316"
+    ],
+    [
+      "PVC",
+      "SS316L"
+    ],
+    [
+      "150#",
+      "300#"
+    ],
+    [
+      "150#",
+      "600#"
+    ],
+    [
+      "300#",
+      "600#"
+    ],
+    [
+      "600#",
+      "900#"
+    ],
+    [
+      "900#",
+      "1500#"
+    ],
+    [
+      "CLASS 150",
+      "CLASS 300"
+    ],
+    [
+      "CLASS 300",
+      "CLASS 600"
+    ],
+    [
+      "CLASS 600",
+      "CLASS 900"
+    ],
+    [
+      "CLASS 900",
+      "CLASS 1500"
+    ],
+    [
+      "PN10",
+      "PN40"
+    ],
+    [
+      "PN16",
+      "PN40"
+    ],
+    [
+      "PN16",
+      "PN63"
+    ],
+    [
+      "PN40",
+      "PN100"
+    ],
+    [
+      "RF",
+      "RTJ"
+    ],
+    [
+      "FF",
+      "RTJ"
+    ]
+  ],
+  "pack_semver": "1.1.0"
+}

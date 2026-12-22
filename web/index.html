@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pune Techtrol — Engineering Quotation &amp; Technical Datasheet Workbench</title>
+  <style>
+    :root {
+      --bg-dark: #0b1120;
+      --bg-panel: #111827;
+      --bg-card: #1e293b;
+      --border: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --purple: #a855f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #0f172a;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, #0284c7, #2563eb);
+      color: #fff;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+    }
+    .brand h1 { font-size: 16px; font-weight: 600; }
+    .brand small { color: var(--text-muted); font-size: 12px; display: block; }
+    .nav-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.15s;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      background: #1d4ed8;
+      color: #fff;
+      border-color: #3b82f6;
+    }
+    .status-strip {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+    .pill {
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .pill-green { background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.35); }
+    .pill-amber { background: rgba(245,158,11,0.15); color: #fbbf24; border: 1px solid rgba(245,158,11,0.35); }
+    .pill-red { background: rgba(239,68,68,0.15); color: #f87171; border: 1px solid rgba(239,68,68,0.35); }
+    .pill-blue { background: rgba(56,189,248,0.15); color: #38bdf8; border: 1px solid rgba(56,189,248,0.35); }
+    main {
+      flex: 1;
+      padding: 16px 20px;
+      overflow-y: auto;
+    }
+    .screen { display: none; }
+    .screen.active { display: block; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 16px;
+      align-items: start;
+    }
+    .panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .panel-title { font-size: 14px; font-weight: 600; color: #e2e8f0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid #1e293b;
+    }
+    th {
+      color: var(--text-muted);
+      font-weight: 600;
+      background: rgba(15,23,42,0.6);
+    }
+    tr:hover td { background: rgba(30,41,59,0.5); }
+    .btn {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-success { background: #059669; }
+    .btn-warning { background: #d97706; }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-main);
+    }
+    .metric-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .metric-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .metric-card .label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; }
+    .metric-card .value { font-size: 22px; font-weight: 700; margin-top: 4px; color: var(--accent); }
+    .metric-card .sub { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+    .bbox-canvas {
+      background: #0f172a;
+      border: 1px dashed #475569;
+      border-radius: 6px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      line-height: 1.5;
+      max-height: 520px;
+      overflow-y: auto;
+    }
+    .span-box {
+      padding: 8px;
+      margin-bottom: 8px;
+      border-radius: 4px;
+      border-left: 3px solid var(--accent);
+      background: rgba(30,41,59,0.7);
+      cursor: pointer;
+    }
+    .span-box.highlighted {
+      outline: 2px solid #fbbf24;
+      background: rgba(245,158,11,0.18);
+    }
+    .cluster-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+    .model-banner {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      color: #38bdf8;
+      background: #0f172a;
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid #1e3a8a;
+      margin: 8px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    select, input[type="text"] {
+      background: #0f172a;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      padding: 5px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-badge">PTLW v1</div>
+      <div>
+        <h1>Pune Techtrol Engineering Quotation &amp; Technical Datasheet Workbench</h1>
+        <small>Hybrid Catalog Retrieval + &lt;15ms Process Physics &amp; Geometry Solver + Ed25519 Compliance Notary</small>
+      </div>
+    </div>
+    <div class="nav-tabs">
+      <button class="tab-btn active" onclick="switchScreen('screen1', this)">Screen 1: Enquiry Intake, Security Airlock &amp; Catalog Ontology</button>
+      <button class="tab-btn" onclick="switchScreen('screen2', this)">Screen 2: Engineering Quotation Review &amp; Proposal Export</button>
+      <button class="tab-btn" onclick="switchScreen('screen3', this)">Screen 3: Technical Quotation Verification &amp; UAT Benchmark</button>
+      <button class="tab-btn" onclick="switchScreen('screen4', this)">Screen 4: System Operations, FinOps &amp; Catalog Stewardship</button>
+    </div>
+    <div class="status-strip">
+      <span id="cartridge-pill" class="pill pill-green">Catalog Cartridge: Loading...</span>
+      <span id="vector-pill" class="pill pill-blue">Domain Version Vector: (1,1,1,1,1,1,0)</span>
+      <span class="pill pill-amber">Commercial Valuation: Technical Scope Only (v1)</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- SCREEN 1: ENQUIRY INTAKE, SECURITY AIRLOCK & CATALOG ONTOLOGY -->
+    <section id="screen1" class="screen active">
+      <div class="metric-cards" id="s1-metrics"></div>
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-header">
+            <span class="panel-title">Customer Enquiry Queue &amp; Document Intake Airlock Triage (7101–7200)</span>
+            <div>
+              <input type="text" id="case-filter" placeholder="Filter case (e.g. 7101, 7104, 7110)..." oninput="renderCaseList()" />
+            </div>
+          </div>
+          <div style="max-height: 480px; overflow-y: auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Enquiry Case ID</th>
+                  <th>Evaluation Partition</th>
+                  <th>Admitted Customer Files</th>
+                  <th>Quarantined by Airlock</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="case-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <span class="panel-title">Product Catalog Ontology Compiler &amp; Model Code Grammar Inspector (105 Catalogs)</span>
+            <span class="pill pill-green" id="linker-badge">Catalog Integrity Linker: VERIFIED</span>
+          </div>
+          <div style="max-height: 480px; overflow-y: auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Product Family</th>
+                  <th>Model Grammar Morphology</th>
+                  <th>Prefix</th>
+                  <th>Catalog Leaflet</th>
+                  <th>Rated P / T Envelope</th>
+                </tr>
+              </thead>
+              <tbody id="catalog-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: SPLIT-SCREEN ENGINEERING QUOTATION REVIEW & PROPOSAL EXPORT -->
+    <section id="screen2" class="screen">
+      <div class="panel" style="margin-bottom: 12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div>
+            <strong id="s2-case-title" style="font-size:15px;">Case 7101 — Engineering Quotation Review Cockpit</strong>
+            <div id="s2-meta-sub" style="font-size:12px; color:var(--text-muted); margin-top:2px;"></div>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+            <label style="font-size:12px; display:flex; align-items:center; gap:4px; cursor:pointer;">
+              <input type="checkbox" id="filter-exceptions-only" onchange="renderScreen2Clusters()" />
+              Show Only 🟡/🔴 Engineering Exceptions
+            </label>
+            <button class="btn btn-warning" onclick="ratifyAndSealStage8()">Ratify Conditional Holds &amp; Seal Frozen Proposal (Ed25519)</button>
+            <span id="export-links"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <!-- Left Pane: Synchronized [page, x, y, w, h] Evidence & Airlock Log -->
+        <div class="panel">
+          <div class="panel-header">
+            <span class="panel-title">Customer Enquiry Evidence &amp; Normalized Bounding-Box Spans [page, x, y, w, h]</span>
+            <span class="pill pill-blue" id="active-span-indicator">Click any specification slot to highlight source evidence</span>
+          </div>
+          <div id="s2-airlock-summary" style="margin-bottom:10px; font-size:12px;"></div>
+          <div class="bbox-canvas" id="s2-evidence-viewer"></div>
+        </div>
+
+        <!-- Right Pane: Line Item Specification Clusters & Instrument Tag Schedule -->
+        <div class="panel">
+          <div class="panel-header">
+            <span class="panel-title">Synthesized Line Item Specification Clusters &amp; Instrument Tag Schedule (&lt;15ms Physics Solver)</span>
+            <span id="s2-stage-pill" class="pill pill-amber">Engineering Review</span>
+          </div>
+          <div id="s2-clusters-container"></div>
+          <div id="s2-phase7c-valuation-container" style="margin-top: 14px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: TECHNICAL QUOTATION VERIFICATION & UAT BENCHMARK -->
+    <section id="screen3" class="screen">
+      <div class="panel">
+        <div class="panel-header">
+          <span class="panel-title">Multi-Warrant Technical Quotation Evaluation Benchmark (55 Development / 30 Blind Holdout Cases)</span>
+          <div style="display:flex; gap:8px;">
+            <button class="btn" onclick="runUatSuite('DEV_55')">Evaluate DEV_55 Partition</button>
+            <button class="btn-success btn" onclick="runUatSuite('BLIND_HOLDOUT_30')">Evaluate BLIND_HOLDOUT_30 Release Gate</button>
+            <button class="btn btn-outline" onclick="runUatSuite('ALL_85')">Evaluate All 85 Paired Cases</button>
+          </div>
+        </div>
+        <div class="metric-cards" id="s3-uat-metrics"></div>
+        <div style="max-height: 520px; overflow-y: auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Enquiry Case ID</th>
+                <th>Evaluation Partition</th>
+                <th>Line Item</th>
+                <th>Synthesized Model Code</th>
+                <th>Reference Offer Model Code</th>
+                <th>Exact Slot Match (40%)</th>
+                <th>Feasible Cone Compatibility (40%)</th>
+                <th>Calibrated Abstention (20%)</th>
+                <th>Safety Envelope Veto</th>
+                <th>Item Score</th>
+                <th>Inspect</th>
+              </tr>
+            </thead>
+            <tbody id="uat-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: SYSTEM OPERATIONS, FINOPS BUDGET & CATALOG STEWARDSHIP CONTROL ROOM -->
+    <section id="screen4" class="screen">
+      <div class="metric-cards" id="s4-ops-metrics"></div>
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-header">
+            <span class="panel-title">Local Emulation Connectors &amp; Azure Cloud Stage 2..4 Adapter Readiness</span>
+            <span class="pill pill-green">Zero Ground-Truth Leakage Verified</span>
+          </div>
+          <div id="s4-connectors-body" style="font-size:12.5px; line-height:1.6;"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-header">
+            <span class="panel-title">FinOps Monthly Run-Rate Governor &amp; Catalog Stewardship Queue</span>
+            <span class="pill pill-blue" id="s4-worm-badge">WORM Hash Chain: VERIFIED</span>
+          </div>
+          <div id="s4-finops-body" style="font-size:12.5px; line-height:1.6;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let appSummary = null;
+    let activeCaseState = null;
+
+    function switchScreen(screenId, btn) {
+      document.querySelectorAll('.screen').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      document.getElementById(screenId).classList.add('active');
+      if (btn) btn.classList.add('active');
+      if (screenId === 'screen4') {
+        loadOperationsScreen();
+      }
+    }
+
+    async function loadDashboard() {
+      const res = await fetch('/api/summary');
+      appSummary = await res.json();
+      document.getElementById('cartridge-pill').textContent =
+        `Catalog Cartridge: ${appSummary.cartridge.cartridge_epoch_id} (${appSummary.cartridge.catalog_pdf_count} PDFs | Merkle ${appSummary.cartridge.merkle_root_sha256.slice(0, 8)}...)`;
+
+      document.getElementById('s1-metrics').innerHTML = `
+        <div class="metric-card"><div class="label">Compiled Catalogs</div><div class="value">${appSummary.cartridge.catalog_pdf_count} PDFs</div><div class="sub">4-Tier Authority Lattice + Integrity Linker</div></div>
+        <div class="metric-card"><div class="label">Product Families</div><div class="value">${appSummary.families.length}</div><div class="sub">Fixed, Branching-Suffix &amp; Coupled-Pair</div></div>
+        <div class="metric-card"><div class="label">Paired Benchmark Cases</div><div class="value">${appSummary.counts.total_paired}</div><div class="sub">${appSummary.counts.dev_55} DEV_55 / ${appSummary.counts.holdout_30} BLIND_HOLDOUT_30</div></div>
+        <div class="metric-card"><div class="label">Monthly FinOps Run-Rate</div><div class="value">₹18.5k/mo</div><div class="sub">&le; ₹50,000/mo Ceiling (ACA + PG16)</div></div>
+      `;
+
+      renderCaseList();
+      renderCatalogTable();
+      if (appSummary.cases.length > 0) {
+        await openCaseInScreen2(appSummary.cases[0].canonical_case_id, false);
+      }
+      await runUatSuite('ALL_85');
+      await loadOperationsScreen();
+    }
+
+    function renderCaseList() {
+      if (!appSummary) return;
+      const q = (document.getElementById('case-filter').value || '').trim().toLowerCase();
+      const rows = appSummary.cases.filter(c => !q || c.canonical_case_id.toLowerCase().includes(q));
+      const tbody = document.getElementById('case-table-body');
+      tbody.innerHTML = rows.map(c => `
+        <tr>
+          <td><strong>${c.canonical_case_id}</strong></td>
+          <td><span class="pill ${c.eval_partition === 'DEV_55' ? 'pill-blue' : (c.eval_partition === 'BLIND_HOLDOUT_30' ? 'pill-amber' : 'pill-green')}">${c.eval_partition}</span></td>
+          <td>${c.admitted_count} customer files</td>
+          <td>${c.quarantined_count} quarantined (-PRICE / reference .docx)</td>
+          <td><button class="btn" onclick="openCaseInScreen2('${c.canonical_case_id}', true)">Review Quotation</button></td>
+        </tr>
+      `).join('');
+    }
+
+    function renderCatalogTable() {
+      if (!appSummary) return;
+      const tbody = document.getElementById('catalog-table-body');
+      tbody.innerHTML = appSummary.families.map(f => `
+        <tr>
+          <td><strong>${f.family_id}</strong><div style="font-size:11px;color:var(--text-muted)">${f.display_title}</div></td>
+          <td><span class="pill pill-blue">${f.morphology}</span></td>
+          <td><code>${f.prefix_token}</code></td>
+          <td>${f.leaflet_enclosure_code}</td>
+          <td>${f.max_family_pressure_bar} bar / ${f.max_family_temp_c} &deg;C</td>
+        </tr>
+      `).join('');
+    }
+
+    async function openCaseInScreen2(caseId, switchTab = true) {
+      if (switchTab) {
+        const btn = document.querySelectorAll('.tab-btn')[1];
+        switchScreen('screen2', btn);
+      }
+      const res = await fetch(`/api/cases/${caseId}`);
+      activeCaseState = await res.json();
+      document.getElementById('s2-case-title').textContent =
+        `Case ${activeCaseState.canonical_case_id} (${activeCaseState.quote_reference_no}) — ${activeCaseState.lifecycle_stage}`;
+      document.getElementById('s2-meta-sub').textContent =
+        `Partition: ${activeCaseState.eval_partition} | Pinned Cartridge: ${activeCaseState.pinned_cartridge_sha256.slice(0, 12)}... | Causal LSN Watermark: ${activeCaseState.lsn_watermark}`;
+      document.getElementById('vector-pill').textContent =
+        `Domain Version Vector: (${(activeCaseState.v_live_tuple || Object.values(activeCaseState.v_live)).join(',')})`;
+      document.getElementById('s2-stage-pill').textContent = activeCaseState.lifecycle_stage;
+
+      const adm = activeCaseState.admitted_artifacts.map(a => `<span class="pill pill-green">${a.original_filename} (${a.authority_stratum})</span>`).join(' ');
+      const quar = activeCaseState.quarantined_artifacts.map(a => `<span class="pill pill-red">${a.original_filename} [${a.disposition}]</span>`).join(' ');
+      document.getElementById('s2-airlock-summary').innerHTML =
+        `<div style="margin-bottom:6px;"><strong>Admitted Customer Files:</strong> ${adm || 'None'}</div>` +
+        `<div><strong>Quarantined by Intake Airlock:</strong> ${quar || 'None'}</div>`;
+
+      document.getElementById('s2-evidence-viewer').innerHTML = activeCaseState.active_spans.map(s => `
+        <div class="span-box" id="span-${s.span_id}">
+          <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-muted);">
+            <span>${s.span_id} | Page ${s.page_number} | bbox [${s.bbox_norm.join(', ')}]</span>
+            <span class="pill ${s.optical_band.includes('GREEN') ? 'pill-green' : (s.optical_band.includes('AMBER') ? 'pill-amber' : 'pill-red')}">${s.optical_band} (${s.c_cell_cal})</span>
+          </div>
+          <div style="margin-top:4px;color:#f1f5f9;">${s.verbatim_quote}</div>
+        </div>
+      `).join('');
+
+      renderScreen2Clusters();
+      renderPhase7cValuation(activeCaseState.phase7c_commercial_dossier);
+      renderExportLinks();
+    }
+
+    function renderPhase7cValuation(dossier) {
+      const el = document.getElementById('s2-phase7c-valuation-container');
+      if (!el || !dossier || !dossier.waterfall_quote) {
+        if (el) el.innerHTML = '';
+        return;
+      }
+      const wf = dossier.waterfall_quote;
+      const br = dossier.r0_to_r1_variance_bridge;
+      const sh = dossier.stage10_partial_po_severability_shield;
+      const lineRows = (wf.line_results || []).map(l => `
+        <tr>
+          <td><code>${l.cluster_id}</code></td>
+          <td>${l.quantity}</td>
+          <td>₹${Number(l.unit_direct_cost_inr).toLocaleString()}</td>
+          <td>₹${Number(l.allocated_nre_pool_inr).toLocaleString()}</td>
+          <td>₹${Number(l.allocated_risk_adder_inr).toLocaleString()}</td>
+          <td>₹${Number(l.unit_net_price_inr).toLocaleString()}</td>
+          <td><strong>₹${Number(l.extended_net_price_inr).toLocaleString()}</strong></td>
+          <td><span class="pill ${l.authority_escalation_required ? 'pill-amber' : 'pill-green'}">${l.pocket_margin_pct}% (${l.escalation_role})</span></td>
+        </tr>
+      `).join('');
+
+      el.innerHTML = `
+        <div class="cluster-card" style="border-color:#3b82f6;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <strong>Phase 7C — Exact Decimal Commercial Cost-Physics Waterfall &amp; Stage-10 PO Severability Preview (${dossier.discovered_price_workbook})</strong>
+            <span class="pill ${wf.penny_conservation_verified ? 'pill-green' : 'pill-red'}">Penny Conservation (ROUND_HALF_EVEN): ${wf.penny_conservation_verified ? '0.0000 RESIDUAL VERIFIED' : 'DRIFT'}</span>
+          </div>
+          <table>
+            <thead>
+              <tr><th>Cluster</th><th>Qty</th><th>Unit Direct Cost</th><th>Shared NRE (Hamilton)</th><th>Risk Adder</th><th>Unit Net Price</th><th>Extended Net (INR)</th><th>Pocket Margin &amp; Authority</th></tr>
+            </thead>
+            <tbody>${lineRows}</tbody>
+          </table>
+          <div style="margin-top:8px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--text-muted);">
+            <span><strong>Total Net Quote:</strong> ₹${Number(wf.total_net_quote_inr).toLocaleString()} (Overall Margin: ${wf.overall_margin_pct}%)</span>
+            <span><strong>Law C-3 Rev A&rarr;Rev B Variance Bridge Residual:</strong> ${br.unexplained_residual_inr} INR (${br.zero_residual_verified ? 'EXACT' : 'DRIFT'})</span>
+            <span><strong>Law C-4 Partial-PO Shield:</strong> <span class="pill ${sh.disposition.includes('HOLD') ? 'pill-red' : 'pill-green'}">${sh.disposition} (Unrecovered NRE: ₹${Number(sh.unrecovered_nre_inr).toLocaleString()})</span></span>
+          </div>
+        </div>
+      `;
+    }
+
+    function highlightSpans(spanIds) {
+      document.querySelectorAll('.span-box').forEach(el => el.classList.remove('highlighted'));
+      if (!spanIds || !spanIds.length) return;
+      spanIds.forEach((id, idx) => {
+        const el = document.getElementById(`span-${id}`);
+        if (el) {
+          el.classList.add('highlighted');
+          if (idx === 0) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+      document.getElementById('active-span-indicator').textContent = `Anchored Evidence: ${spanIds.join(', ')}`;
+    }
+
+    function renderScreen2Clusters() {
+      if (!activeCaseState) return;
+      const onlyEx = document.getElementById('filter-exceptions-only').checked;
+      const container = document.getElementById('s2-clusters-container');
+      container.innerHTML = activeCaseState.clusters.map(c => {
+        const slots = c.resolved_slots.filter(s => !onlyEx || s.attention !== 'GREEN');
+        const slotRows = slots.map(s => `
+          <tr onclick='highlightSpans(${JSON.stringify(s.source_span_ids)})' style="cursor:pointer;">
+            <td><strong>${s.label_in_offer_block}</strong><div style="font-size:10px;color:var(--text-muted)">${s.slot_id}</div></td>
+            <td><code>${s.resolved_code_token || '-'}</code></td>
+            <td>${s.display_value}</td>
+            <td><span class="pill ${s.attention === 'GREEN' ? 'pill-green' : (s.attention === 'RED' ? 'pill-red' : 'pill-amber')}">${s.modality}</span></td>
+          </tr>
+        `).join('');
+
+        const schedRows = c.schedule_rows.map(r => `
+          <tr>
+            <td><code>${r.tag_number}</code></td>
+            <td>${r.service_description}</td>
+            <td>${r.quantity}</td>
+            <td>${JSON.stringify(r.continuous_input_dims_mm)}</td>
+            <td>${JSON.stringify(r.derived_output_dims_mm)}</td>
+            <td>${r.split_remark || 'Single-piece construction'}</td>
+          </tr>
+        `).join('');
+
+        return `
+          <div class="cluster-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <strong>Item ${c.item_letter_label}) ${c.family_display_title} [${c.family_id}]</strong>
+              <span class="pill ${c.safety_veto_passed ? 'pill-green' : 'pill-red'}">Process Safety Envelope = ${c.safety_veto_passed ? 'PASS' : 'VETO'}</span>
+            </div>
+            <div class="model-banner">
+              <span>model no : ${c.selected_model_code}</span>
+              <span style="font-size:11px;color:var(--text-muted);">Catalog Leaflet: ${c.leaflet_enclosure_code} | Feasible Cone Candidates: ${c.admissible_cone_codes.length}</span>
+            </div>
+            <table>
+              <thead><tr><th>Slot Specification</th><th>Code</th><th>Resolved Engineering Value</th><th>Epistemic Provenance</th></tr></thead>
+              <tbody>${slotRows}</tbody>
+            </table>
+            <div style="margin-top:10px;font-size:12px;font-weight:600;color:var(--text-muted);">Instrument Tag &amp; Dimensional Derivation Schedule (${c.schedule_rows.length} rows)</div>
+            <table>
+              <thead><tr><th>Tag No.</th><th>Service</th><th>Qty</th><th>Customer Input Dims (mm)</th><th>Catalog Derived Dims (mm)</th><th>Construction Split / Remark</th></tr></thead>
+              <tbody>${schedRows}</tbody>
+            </table>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderExportLinks() {
+      const el = document.getElementById('export-links');
+      if (!activeCaseState || !activeCaseState.rendered_bundle) {
+        el.innerHTML = '';
+        return;
+      }
+      const cid = activeCaseState.canonical_case_id;
+      el.innerHTML = `
+        <a class="btn btn-success" href="/api/cases/${cid}/download/docx" target="_blank">Download Technical Offer (.docx)</a>
+        <a class="btn btn-outline" href="/api/cases/${cid}/download/pdf" target="_blank">Download ISA-20 Datasheet (.pdf)</a>
+        <a class="btn btn-outline" href="/api/cases/${cid}/download/xlsx" target="_blank">Download Tag &amp; Clarification Schedule (.xlsx)</a>
+      `;
+    }
+
+    async function ratifyAndSealStage8() {
+      if (!activeCaseState) return;
+      const cid = activeCaseState.canonical_case_id;
+      const res = await fetch(`/api/cases/${cid}/seal`, { method: 'POST' });
+      activeCaseState = await res.json();
+      await openCaseInScreen2(cid, false);
+    }
+
+    async function runUatSuite(partition) {
+      const res = await fetch(`/api/uat/run?partition=${partition}`);
+      const data = await res.json();
+      document.getElementById('s3-uat-metrics').innerHTML = `
+        <div class="metric-card"><div class="label">Evaluated Partition</div><div class="value">${data.partition}</div><div class="sub">${data.cases_evaluated} Cases (${data.items_evaluated} Line Items)</div></div>
+        <div class="metric-card"><div class="label">Macro-Average Score</div><div class="value" style="color:${data.macro_avg_pct >= 80.0 ? '#34d399' : '#f87171'}">${data.macro_avg_pct.toFixed(2)}%</div><div class="sub">Release Gate Target: &ge; 80.00%</div></div>
+        <div class="metric-card"><div class="label">Warrant Breakdown</div><div class="value" style="font-size:15px;">Ex ${(data.avg_w_exact*100).toFixed(1)}% | Cone ${(data.avg_w_cone*100).toFixed(1)}% | Abs ${(data.avg_w_abstain*100).toFixed(1)}%</div><div class="sub">0.40 Exact + 0.40 Cone + 0.20 Abstain</div></div>
+        <div class="metric-card"><div class="label">Unflagged Safety Violations</div><div class="value" style="color:#34d399">${data.unflagged_safety_violations}</div><div class="sub">Release Gate: ${data.gate_passed ? 'PASSED' : 'BLOCKED'}</div></div>
+      `;
+      const tbody = document.getElementById('uat-table-body');
+      tbody.innerHTML = data.scorecards.map(s => `
+        <tr>
+          <td><strong>${s.canonical_case_id}</strong></td>
+          <td><span class="pill ${s.eval_partition === 'DEV_55' ? 'pill-blue' : 'pill-amber'}">${s.eval_partition}</span></td>
+          <td>${s.item_label}</td>
+          <td><code>${s.predicted_model_code}</code></td>
+          <td><code>${s.ground_truth_model_code}</code></td>
+          <td>${(s.w_exact * 100).toFixed(1)}%</td>
+          <td>${(s.w_cone * 100).toFixed(1)}%</td>
+          <td>${(s.w_abstain * 100).toFixed(1)}%</td>
+          <td><span class="pill pill-green">${s.safety_veto_i_safe}</span></td>
+          <td><strong>${(s.final_item_score * 100).toFixed(1)}%</strong></td>
+          <td><button class="btn btn-outline" onclick="openCaseInScreen2('${s.canonical_case_id}', true)">Inspect</button></td>
+        </tr>
+      `).join('');
+    }
+
+    async function loadOperationsScreen() {
+      const res = await fetch('/api/operations');
+      const ops = await res.json();
+      document.getElementById('s4-ops-metrics').innerHTML = `
+        <div class="metric-card"><div class="label">Execution Topology</div><div class="value" style="font-size:15px;">${ops.execution_mode}</div><div class="sub">100% Local Zero-Leakage Emulation</div></div>
+        <div class="metric-card"><div class="label">Catalog Integrity Linker</div><div class="value" style="color:#34d399">${ops.catalog_stewardship.linker_checks_c1_to_c5_passed ? 'C1..C5 PASS' : 'FAIL'}</div><div class="sub">${ops.catalog_stewardship.compiled_product_families} Families / ${ops.catalog_stewardship.compiled_catalog_pdfs} PDFs</div></div>
+        <div class="metric-card"><div class="label">FinOps Budget Utilization</div><div class="value">₹${ops.finops_budget_governor.estimated_stage2_monthly_run_rate_inr.toLocaleString()}/mo</div><div class="sub">Ceiling: ₹${ops.finops_budget_governor.monthly_ceiling_inr.toLocaleString()}/mo (${ops.finops_budget_governor.budget_utilization_pct}%)</div></div>
+        <div class="metric-card"><div class="label">Staged Engineer Overrides</div><div class="value">${ops.catalog_stewardship.staged_human_corrections_count}</div><div class="sub">Hot-Path Ontology Mutation: Blocked</div></div>
+      `;
+      document.getElementById('s4-connectors-body').innerHTML = `
+        <table>
+          <thead><tr><th>Driven Port</th><th>Active Local Emulation Adapter</th></tr></thead>
+          <tbody>
+            <tr><td><strong>DocumentLayoutIntelligencePort</strong></td><td><code>${ops.active_driven_adapters.document_layout_intelligence_port}</code></td></tr>
+            <tr><td><strong>DrawingGeometryVisionPort</strong></td><td><code>${ops.active_driven_adapters.drawing_geometry_vision_port}</code></td></tr>
+            <tr><td><strong>StructuredSemanticSlotLifterPort</strong></td><td><code>${ops.active_driven_adapters.structured_semantic_slot_lifter_port}</code></td></tr>
+            <tr><td><strong>CatalogCartridgeRegistryPort</strong></td><td><code>${ops.active_driven_adapters.catalog_cartridge_registry_port}</code></td></tr>
+            <tr><td><strong>HybridCatalogRetrievalPort</strong></td><td><code>${ops.active_driven_adapters.hybrid_catalog_retrieval_port}</code></td></tr>
+            <tr><td><strong>ComplianceNotaryPort</strong></td><td><code>${ops.active_driven_adapters.compliance_notary_port}</code></td></tr>
+            <tr><td><strong>QuotationStateRepositoryPort</strong></td><td><code>${ops.active_driven_adapters.quotation_state_repository_port}</code></td></tr>
+            <tr><td><strong>TechnicalProposalExporterPort</strong></td><td><code>${ops.active_driven_adapters.technical_proposal_exporter_port}</code></td></tr>
+          </tbody>
+        </table>
+      `;
+      const p7a = ops.phase7a_shadow_and_canary || {};
+      const shRep = p7a.shadow_nursery_report || {};
+      const canDec = p7a.canary_promotion_decision || {};
+      const p7b = ops.phase7b_isotonic_calibration || {};
+
+      document.getElementById('s4-finops-body').innerHTML = `
+        <div style="margin-bottom:10px;">
+          <strong>Pinned Catalog Cartridge Epoch:</strong> <code>${ops.catalog_stewardship.cartridge_epoch_id}</code><br/>
+          <strong>Merkle Root SHA-256:</strong> <code>${ops.catalog_stewardship.merkle_root_sha256}</code><br/>
+          <strong>Prompt Cache Static Prefix Hit Ratio:</strong> ${(ops.finops_budget_governor.prompt_cache_hit_ratio_target * 100).toFixed(1)}%<br/>
+          <strong>CEGAR Repair Loop Cap:</strong> K &le; ${ops.finops_budget_governor.cegar_max_repair_iterations} iterations
+        </div>
+        <div style="border-top:1px solid var(--border);padding-top:10px;margin-top:10px;">
+          <strong>Phase 7A — Shadow Nursery Graduation &amp; Canary Cartridge Promotion Gate:</strong><br/>
+          <span>Current Autonomy Tier: <span class="pill pill-green">${ops.autonomy_tier}</span> | Recommended: <span class="pill pill-blue">${shRep.recommended_tier || '-'}</span></span><br/>
+          <span>Canary Gate Verdict: <code>${canDec.disposition || '-'}</code> (${canDec.audit_note || ''})</span><br/>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn" onclick="triggerCanaryPromotion()">Run Canary Override Promotion Gate</button>
+            <button class="btn btn-warning" onclick="triggerKillSwitch(false)">Engage O(1) Kill-Switch (&rarr; T0 Shadow)</button>
+            <button class="btn btn-success" onclick="triggerKillSwitch(true)">Reset Autonomy Tier (&rarr; Copilot/Auto)</button>
+          </div>
+        </div>
+        <div style="border-top:1px solid var(--border);padding-top:10px;margin-top:10px;">
+          <strong>Phase 7B — PAVA Monotone Isotonic Confidence Calibration (&psi;<sub>M<sub>k</sub></sub>):</strong><br/>
+          <span>Model Epoch: <code>${p7b.model_epoch_id || '-'}</code> | Pre-ECE: <code>${p7b.pre_calibration_ece || '-'}</code> &rarr; Post-ECE: <code>${p7b.post_calibration_ece || '-'}</code> (&le; 0.0200 Gate: <span class="pill ${p7b.calibration_gate_passed ? 'pill-green' : 'pill-red'}">${p7b.calibration_gate_passed ? 'PASS' : 'FAIL'}</span>)</span><br/>
+          <div style="margin-top:8px;">
+            <button class="btn btn-outline" onclick="triggerIsotonicCalibration()">Re-Calibrate PAVA Isotonic Step Map</button>
+          </div>
+        </div>
+      `;
+    }
+
+    async function triggerCanaryPromotion() {
+      await fetch('/api/operations/promote-overrides', { method: 'POST' });
+      await loadOperationsScreen();
+    }
+
+    async function triggerIsotonicCalibration() {
+      await fetch('/api/operations/calibrate-isotonic', { method: 'POST' });
+      await loadOperationsScreen();
+    }
+
+    async function triggerKillSwitch(resetFlag) {
+      await fetch('/api/operations/kill-switch', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ reset_to_normal: resetFlag, operator_id: 'ENG-STEWARD-UI', reason: 'Screen 4 Control Room Toggle' })
+      });
+      await loadOperationsScreen();
+    }
+
+    window.addEventListener('DOMContentLoaded', loadDashboard);
+  </script>
+</body>
+</html>

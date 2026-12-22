@@ -1,0 +1,3868 @@
+{
+  "schema_version": "2.1.0",
+  "paired_base_case_ids": [
+    "7101",
+    "7103",
+    "7104",
+    "7105",
+    "7106",
+    "7108",
+    "7110",
+    "7111",
+    "7115",
+    "7117",
+    "7121",
+    "7122",
+    "7123",
+    "7124",
+    "7125",
+    "7126",
+    "7128",
+    "7129",
+    "7132",
+    "7134",
+    "7135",
+    "7136",
+    "7137",
+    "7138",
+    "7140",
+    "7141",
+    "7142",
+    "7143",
+    "7144",
+    "7145",
+    "7147",
+    "7149",
+    "7150",
+    "7153",
+    "7156",
+    "7158",
+    "7164",
+    "7165",
+    "7167",
+    "7174",
+    "7175",
+    "7176",
+    "7177",
+    "7179",
+    "7181",
+    "7182",
+    "7183",
+    "7184",
+    "7185",
+    "7186",
+    "7188",
+    "7189",
+    "7191",
+    "7197",
+    "7199"
+  ],
+  "total_paired_base_cases": 55,
+  "total_ast_records_with_revisions_and_named": 81,
+  "offers": {
+    "7101": {
+      "canonical_case_id": "7101",
+      "revision_label": "R0",
+      "source_docx_filename": "7101.docx",
+      "quote_reference_no": "PTLW/07101/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "TTG",
+          "raw_model_code": "ttg \u2013 1na1s31161w",
+          "normalized_model_code": "TTG1NA1S31161W",
+          "explicit_slot_tokens": {
+            "gauge_glass_size": "16mm OD",
+            "wetted_material": "SS304",
+            "construction_series": "Integral Offset Needle Valve with Auto Ball Check",
+            "guards": "CS 'C' Channels",
+            "process_connection": "1\"",
+            "vent_x_drain_size": "1/2\" BSP x 1/2\" BSP",
+            "calibrated_scale": "Polycarbonate in mm (LC = 2 mm)",
+            "special_features": "Without",
+            "packing": "PTFE",
+            "max_temperature": "200\u00ba C  (Metallic)",
+            "test_pressure": "10kg/cm2 at Amb Temp. (Metallic)",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7103": {
+      "canonical_case_id": "7103",
+      "revision_label": "R0",
+      "source_docx_filename": "7103.docx",
+      "quote_reference_no": "PTLW/07103/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FTS",
+          "raw_model_code": "FTS \u2013 CWW1S",
+          "normalized_model_code": "FTSCWW1S",
+          "explicit_slot_tokens": {
+            "construction_series": "Obconical x Neoprene",
+            "process_connection": "Without (Open ended cable)",
+            "wetted_material": "Not Provided",
+            "no_of_floats": "One",
+            "system_configuration": "Adjustable Stopper (Top mounted)",
+            "contact_rating": "5A, 250VAC",
+            "enclosure_rating": "WP IP-68 (Flood Proof)",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "1 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--",
+            "3": "--",
+            "4": "--",
+            "5": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 5,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "CNS",
+          "raw_model_code": "cns \u2013 TOO1SA3W X TLC \u2013 NP12Y",
+          "normalized_model_code": "CNSTOO1SA3W X TLCNP12Y",
+          "explicit_slot_tokens": {
+            "construction_series": "Two Part (Probe + Remote Controller)",
+            "enclosure_rating": "Cast Al IP66 x \u00bd\u201d NPT DC Cable Gland SS304 with PVC Shroud",
+            "wetted_material": "PP",
+            "process_connection": "1-1/2\"NB ASME 150# Flange (1&2 levels)",
+            "no_of_electrodes": "Three (2 levels)",
+            "accessories": "WIthout",
+            "level_controller_tlc": "Provided",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Two x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "Yes",
+            "installation": "Top",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00ba C",
+            "test_pressure": "2 kg / cm2 at amb temp",
+            "sr_no": "Tag No.",
+            "l1": "L2",
+            "1": "LS-110101/ LS-110201",
+            "2": "LS-110102/ LS-110202"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7104": {
+      "canonical_case_id": "7104",
+      "revision_label": "R0",
+      "source_docx_filename": "7104.docx",
+      "quote_reference_no": "PTLW/07104/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "TTG",
+          "raw_model_code": "ttg \u2013 1sa1s41122w",
+          "normalized_model_code": "TTG1SA1S41122W",
+          "explicit_slot_tokens": {
+            "gauge_glass_size": "16mm OD",
+            "wetted_material": "SS316",
+            "construction_series": "Integral Offset Needle Valve with Auto Ball Check",
+            "guards": "CS 'C' Channels",
+            "process_connection": "1-1/2\"",
+            "vent_x_drain_size": "1/2\" BSP x 1/2\" BSP",
+            "calibrated_scale": "SS304 in mm (LC = 5 mm)",
+            "special_features": "Without",
+            "packing": "PTFE",
+            "max_temperature": "200\u00ba C",
+            "test_pressure": "10kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7104R1": {
+      "canonical_case_id": "7104R1",
+      "revision_label": "R1",
+      "source_docx_filename": "7104R1.docx",
+      "quote_reference_no": "PTLW/07104R1/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "TTG",
+          "raw_model_code": "ttg \u2013 1Pa2P41121w",
+          "normalized_model_code": "TTG1PA2P41121W",
+          "explicit_slot_tokens": {
+            "gauge_glass_size": "16mm OD",
+            "wetted_material": "PP",
+            "construction_series": "Integral Offset Needle Valve with Auto Ball Check",
+            "guards": "FRP 'C' Channels",
+            "process_connection": "1-1/2\"",
+            "vent_x_drain_size": "1/2\" BSP x 1/2\" BSP",
+            "calibrated_scale": "Polycarbonate in mm (LC = 2 mm)",
+            "special_features": "Without",
+            "packing": "PTFE",
+            "max_temperature": "70\u00ba C",
+            "test_pressure": "3kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7105": {
+      "canonical_case_id": "7105",
+      "revision_label": "R0",
+      "source_docx_filename": "7105.docx",
+      "quote_reference_no": "PTLW/07105/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FGSI",
+          "raw_model_code": "fgsI \u2013 c12cmc1ww",
+          "normalized_model_code": "FGSIC12CMC1WW",
+          "explicit_slot_tokens": {
+            "process_connection": "Plug-in Connector (Indoor Installation, max 2 levels)",
+            "reed_switch_rating_x_form": "40VA x N/O (SPST)",
+            "no_of_levels": "Two (Factory Set & Not Site Adjustable)",
+            "switch_function_at_preset_levels_h_l": "NO to NC",
+            "wetted_material": "SS316 x \u00d828",
+            "no_of_floats": "One",
+            "accessories": "Without",
+            "level_controller": "Without",
+            "installation": "Top",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00ba C",
+            "max_amb_temperature": "80\u00ba C",
+            "test_pressure": "10 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "l1": "L2",
+            "float_rising": "Float Falling",
+            "1": "--",
+            "2": "--",
+            "3": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 3,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7106": {
+      "canonical_case_id": "7106",
+      "revision_label": "R0",
+      "source_docx_filename": "7106.docx",
+      "quote_reference_no": "PTLW/07106/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "DS",
+          "raw_model_code": "DS \u2013 EJNM1MSWW",
+          "normalized_model_code": "DSEJNM1MSWW",
+          "explicit_slot_tokens": {
+            "configuration_switch_carriage_x_displacer": "Three x Three (standard)",
+            "enclosure_rating": "Cast Al IP66 x \u00be\" ET Gland",
+            "wetted_material": "SS304",
+            "process_connection": "80 NB, ANSI 150# flange Thickness : 18mm",
+            "magnetic_switch_carriage": "Micro Switch (2 x SPDT)",
+            "temperature": "Standard - 200\u00b0C (SS)",
+            "special_features": "Without",
+            "accessories": "Without",
+            "min_sp_gr": "0.8",
+            "contact_rating": "2 SPDT (DPDT), 5A, 250V AC / 24 VDC",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "200\u00ba C",
+            "max_test_pressure": "10kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "\u2013"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7108": {
+      "canonical_case_id": "7108",
+      "revision_label": "R0",
+      "source_docx_filename": "7108-DPS-082026-PO-0164 Pune Techtrol Pvt Ltd (Magnetic Tubular Level Gauge S....pdf",
+      "quote_reference_no": "PTLW/07108/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 SSAS2ABW2A2OOQWOWWWW",
+          "normalized_model_code": "MLGSSAS2ABW2A2OOQWOWWWW",
+          "explicit_slot_tokens": {
+            "wetted_material": "SS316",
+            "process_connection": "2\" ASME Flange 150# RF"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {
+            "center_to_center_mm": 1000,
+            "visibility_mm": 850
+          }
+        }
+      ]
+    },
+    "7110": {
+      "canonical_case_id": "7110",
+      "revision_label": "R0",
+      "source_docx_filename": "7110.docx",
+      "quote_reference_no": "PTLW/07110/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 SPAP2AAW1A1BOQWOWWWS11O1WW",
+          "normalized_model_code": "MLGSPAP2AAW1A1BOQWOWWWS11O1WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "PP (corrosive applications; S, T series)",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "EPDM/Grafoil (Flexible graphite)",
+            "indicator_model": "SS316 housing, SS316 flapper, hermetically sealed (IP-68) indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS 304 (LC-10mm); Ethched Stainless steel",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Magnetic Switch",
+            "switch_contacts": "1 SPDT",
+            "no_of_switches": "One",
+            "intrinsic_safety_approval": "Not Provided",
+            "level_controller_tlc": "Not Provided",
+            "switch_accuracy": "\u00b1 10mm.",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "2 Kg/cm2 at amb temp. \u00a0, Hydro test of floats :1.5 times of operating pressure",
+            "sr_no": "Tag No.",
+            "1": "0-67160-LS-7001",
+            "2": "0-67160-LS-7002",
+            "3": "0-67160-LS-7003",
+            "4": "0-67160-LS-7004",
+            "5": "0-67160-LS-7005",
+            "6": "0-67160-LS-7006",
+            "7": "0-67160-LS-7007",
+            "8": "0-67160-LS-7008",
+            "9": "0-67160-LS-7009",
+            "10": "0-67160-LS-7010",
+            "11": "0-67160-LS-7011",
+            "12": "0-67160-LS-7012",
+            "13": "0-67160-LS-7013",
+            "14": "0-67160-LS-7014",
+            "15": "0-67160-LS-7015",
+            "16": "0-67160-LS-7016",
+            "17": "0-67160-LS-7017",
+            "18": "0-67160-LS-7018",
+            "19": "0-67160-LS-7019",
+            "20": "0-67160-LS-7020",
+            "21": "0-67160-LS-7021",
+            "22": "0-67160-LS-7022",
+            "23": "0-67160-LS-7023",
+            "24": "0-67150-LS-7001",
+            "25": "0-67150-LS-7002",
+            "26": "0-67150-LS-7003",
+            "27": "0-67150-LS-7004",
+            "28": "0-67150-LS-7005",
+            "29": "0-67150-LS-7006"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 29,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssas4abw2a2ooqwowwww",
+          "normalized_model_code": "MLGSSAS4ABW2A2OOQWOWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "EPDM / Grafoil (Flexible graphite)",
+            "indicator_model": "SS316 Housing, SS316 Flapper, Hermetically Sealed (IP\u0081]68) Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS 304 (Minimum Resolution \u2013 10 mm)Ethched Stainless steel (RANGE: 200 mm - 4560 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "150\u00b0C",
+            "max_test_pressure": "10Kg/cm2 at amb temp., Hydro test of floats :1.5 times of operating pressure",
+            "ndt_for_float": "Will be provided",
+            "min_liquid_specific_gravity": "0.8",
+            "sr_no": "Tag No.",
+            "1": "0-67150-LG-7001",
+            "2": "0-67150-LG-7002"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "C",
+          "family_id": "MLG",
+          "raw_model_code": "mlg - SPAP2AAW1A1BOQWOWWWtros1ww",
+          "normalized_model_code": "MLGSPAP2AAW1A1BOQWOWWWTROS1WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "PP (corrosive applications; S, T series)",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "EPDM / Grafoil (Flexible graphite)",
+            "indicator_model": "SS316 Housing, SS316 Flapper, Hermetically Sealed (IP\u0081]68) Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS 304 (LC-10mm) Ethched Stainless steel",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Transmitter",
+            "enclosure_rating": "SS 316, WP IP-65 As per IS-13947X \u00bd\u201d NPT (F) \u2013 2 Nos. One entry plugged",
+            "resolution": "\u00b112 mm (Std)",
+            "output": "4-20mA (2 wire)",
+            "intrinsic_safety_approval": "Without",
+            "supply": "24 VDC \u00b1 10%",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "2 Kg/cm2 at amb temp. , Hydro test of floats: 1.5 times of operating pressure",
+            "min_liquid_specific_gravity": "0.8",
+            "sr_no": "Tag No.",
+            "1": "0-67160-LT-7016",
+            "2": "0-67160-LT-7017",
+            "3": "0-67160-LT-7013",
+            "4": "0-67160-LT-7014",
+            "5": "0-67160-LT-7015"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 5,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "C4",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 spap3aaw1a1btewawwww",
+          "normalized_model_code": "MLGSPAP3AAW1A1BTEWAWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "PP (corrosive applications; S, T series)",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "PTFE",
+            "indicator_model": "Al. Housing, Plastic Flapper, Standard Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "Al. Scale (LC-10mm) - To suit 5400mm CC distance for Sr. No. 1",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "2 Kg/cm2 at amb temp.",
+            "min_liquid_specific_gravity": "0.8",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "D",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssas4abw2a2ooqwowwww",
+          "normalized_model_code": "MLGSSAS4ABW2A2OOQWOWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "EPDM / Grafoil (Flexible graphite)",
+            "indicator_model": "SS316 Housing, SS316 Flapper, Hermetically Sealed (IP\u0081]68) Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS 304 (Minimum Resolution \u2013 10 mm)Ethched Stainless steel",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "150\u00b0C",
+            "max_test_pressure": "10Kg/cm2 at amb temp., Hydro test of floats :1.5 times of operating pressure",
+            "ndt_for_float": "Will be provided",
+            "min_liquid_specific_gravity": "0.8",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--",
+            "3": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 3,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "E",
+          "family_id": "ULTRANXT",
+          "raw_model_code": "TUS-ultranxt-2W 2\u201d NPT/BSP x 3\u201d NB ASA 150 # PP FLANGE",
+          "normalized_model_code": "TUSULTRANXT2W2\u201dNPT/BSP X 3\u201dNBASA150#PPFLANGE",
+          "explicit_slot_tokens": {
+            "center_to_center_mm": "0.25 to 12 mtrs.",
+            "power_supply": "7 - 28 VDC",
+            "output_2_wire": "4-20mA DC + HART",
+            "display": "Integral 4 line graphic display",
+            "wetted_material": "PVDF",
+            "accuracy_resolution": "\u00b1 0.25% of FS / 1mm",
+            "max_temperature": "-40 to 60\u00b0C",
+            "max_pressure": "-0.5 to 3 bar",
+            "sr_no": "Tag Nos.",
+            "1": "0-67150-LG-7001",
+            "2": "0-67150-LG-7002",
+            "3": "0-67160-LIS-7001",
+            "4": "0-67160-LIS-7002",
+            "5": "0-67160-LIS-7003"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 5,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7111": {
+      "canonical_case_id": "7111",
+      "revision_label": "R0",
+      "source_docx_filename": "7111.docx",
+      "quote_reference_no": "PTLW/07111/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "TSI",
+          "raw_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "normalized_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "explicit_slot_tokens": {},
+          "abstained_specify_slots": [
+            "model_code"
+          ],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7115": {
+      "canonical_case_id": "7115",
+      "revision_label": "R0",
+      "source_docx_filename": "7115.docx",
+      "quote_reference_no": "PTLW/07115/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "ULTRANXT",
+          "raw_model_code": "TUS-ultranxt-2W",
+          "normalized_model_code": "TUSULTRANXT2W",
+          "explicit_slot_tokens": {
+            "process_connection": "2\u201d NPT/BSP x 3\u201d NB ASA 150 # PP FLANGE",
+            "center_to_center_mm": "0.25 to 12 mtrs.",
+            "power_supply": "7 - 28 VDC",
+            "output_2_wire": "4-20mA DC + HART",
+            "display": "Integral 4 line graphic display",
+            "wetted_material": "PVDF",
+            "accuracy_resolution": "\u00b1 0.25% of FS / 1mm",
+            "max_temperature": "-40 to 60\u00b0C",
+            "max_pressure": "-0.5 to 3 bar",
+            "sr_no": "Tag Nos.",
+            "1": "Water/ Ash slurry",
+            "2": "Water/ Ash slurry"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "TLICP",
+          "raw_model_code": "TLICP-P22S",
+          "normalized_model_code": "TLICPP22S",
+          "explicit_slot_tokens": {
+            "process_connection": "ABS, Panel Mounted",
+            "no_of_set_points": "Two",
+            "supply": "230 VAC",
+            "special_features": "RS-485 Communication",
+            "display": "0.5\u201d 4 digits, 7 segment Red LED",
+            "o_p_relay_contacts": "SPDT, 5A, 250VAC",
+            "qty": "15 Nos.",
+            "unit_price": "7650"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7117": {
+      "canonical_case_id": "7117",
+      "revision_label": "R0",
+      "source_docx_filename": "7117-0269 TECHNICAL OFFER submitted in ariba.pdf",
+      "quote_reference_no": "PTLW/07117/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "MLG \u2013 SNAS2AB12A2ACGWAWWWW",
+          "normalized_model_code": "MLGSNAS2AB12A2ACGWAWWWW",
+          "explicit_slot_tokens": {
+            "wetted_material": "SS304",
+            "process_connection": "2\" NB 150# RF"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {
+            "center_to_center_mm": 1100,
+            "visibility_mm": 950
+          }
+        },
+        {
+          "item_label": "B",
+          "family_id": "TTG",
+          "raw_model_code": "TTG \u2013 1PA2P11121W",
+          "normalized_model_code": "TTG1PA2P11121W",
+          "explicit_slot_tokens": {
+            "wetted_material": "PP",
+            "process_connection": "1\" NB 150# Flange"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {
+            "center_to_center_mm": 1000,
+            "visibility_mm": 850
+          }
+        }
+      ]
+    },
+    "7121": {
+      "canonical_case_id": "7121",
+      "revision_label": "R0",
+      "source_docx_filename": "7121.docx",
+      "quote_reference_no": "PTLW/07121/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FTS",
+          "raw_model_code": "FTS \u2013CWW1S",
+          "normalized_model_code": "FTSCWW1S",
+          "explicit_slot_tokens": {
+            "construction_series": "Obconical x Neoprene",
+            "process_connection": "Without (Open ended cable)",
+            "wetted_material": "Not Provided",
+            "no_of_floats": "One",
+            "system_configuration": "Adjustable Stopper (Top mounted)",
+            "contact_rating": "5A, 250VAC",
+            "enclosure_rating": "WP IP-68 (Flood Proof)",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "3.5 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7122": {
+      "canonical_case_id": "7122",
+      "revision_label": "R0",
+      "source_docx_filename": "7122.docx",
+      "quote_reference_no": "PTLW/07122/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FBG",
+          "raw_model_code": "FBG \u2013 Fp1WWG1p11256gW",
+          "normalized_model_code": "FBGFP1WWG1P11256GW",
+          "explicit_slot_tokens": {
+            "construction_series": "Guided x Full Travel",
+            "wetted_material": "PP",
+            "float_size": "\u00d8200 mm",
+            "seal_pot": "Without",
+            "no_of_alarm_switches": "Without",
+            "installation": "Ground Level Tank",
+            "process_connection": "3/4\" NB ASME 150# Flange",
+            "enclosure_rating": "Cadmium plated Steel Spring x PP Enclosure",
+            "anchor": "PP x Weighted",
+            "accessories": "Without",
+            "conduit_support_gauge_bracket_support": "MS",
+            "gauge_bracket": "Powder coated steel x 1 meter interval",
+            "nozzle_to_nozzle_distance": "150mm",
+            "max_temperature": "80\u2070C",
+            "test_pressure": "Atm",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "FBG",
+          "raw_model_code": "FBG \u2013 FN2WWG1M11111AW",
+          "normalized_model_code": "FBGFN2WWG1M11111AW",
+          "explicit_slot_tokens": {
+            "construction_series": "Guided x Full Travel",
+            "wetted_material": "SS304",
+            "float_size": "\u00d8350 mm",
+            "seal_pot": "Without",
+            "no_of_alarm_switches": "Without",
+            "installation": "Ground Level Tank",
+            "process_connection": "3/4\" NB ASME 150# Flange",
+            "enclosure_rating": "Cadmium plated Steel Spring x CS powder coated Enclosure",
+            "anchor": "SS304 x Welded",
+            "accessories": "Without",
+            "conduit_support_gauge_bracket_support": "MS",
+            "gauge_bracket": "Powder coated steel x 1 meter interval",
+            "nozzle_to_nozzle_distance": "225mm",
+            "max_temperature": "150\u2070C",
+            "test_pressure": "Atm",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7123": {
+      "canonical_case_id": "7123",
+      "revision_label": "R0",
+      "source_docx_filename": "7123.docx",
+      "quote_reference_no": "PTLW/07123/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "RFG",
+          "raw_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "normalized_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "explicit_slot_tokens": {},
+          "abstained_specify_slots": [
+            "model_code"
+          ],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7124": {
+      "canonical_case_id": "7124",
+      "revision_label": "R0",
+      "source_docx_filename": "7124.docx",
+      "quote_reference_no": "PTLW/07124/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "DS",
+          "raw_model_code": "DS \u2013 cjpp1msww",
+          "normalized_model_code": "DSCJPP1MSWW",
+          "explicit_slot_tokens": {
+            "configuration_switch_carriage_x_displacer": "Two x Two (standard)",
+            "enclosure_rating": "Cast Al IP66 x \u00be\" ET Gland",
+            "wetted_material": "PP",
+            "process_connection": "80 NB, ANSI 150# flange",
+            "magnetic_switch_carriage": "Micro Switch (2 x SPDT)",
+            "temperature": "Standard - 70\u00b0C (PP)",
+            "special_features": "Without",
+            "accessories": "Without",
+            "min_sp_gr": "0.8",
+            "contact_rating": "2 SPDT (DPDT), 5A, 250V AC / 24 VDC",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70 \u00b0C",
+            "max_test_pressure": "2 kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "DS",
+          "raw_model_code": "DS \u2013 cjsm1msww",
+          "normalized_model_code": "DSCJSM1MSWW",
+          "explicit_slot_tokens": {
+            "configuration_switch_carriage_x_displacer": "Two x Two (standard)",
+            "enclosure_rating": "Cast Al IP66 x \u00be\" ET Gland",
+            "wetted_material": "SS316",
+            "process_connection": "80 NB, ANSI 150# flange Thickness : 18mm",
+            "magnetic_switch_carriage": "Micro Switch (2 x SPDT)",
+            "temperature": "Standard - 200\u00b0C (SS)",
+            "special_features": "Without",
+            "accessories": "Without",
+            "min_sp_gr": "0.8",
+            "contact_rating": "2 SPDT (DPDT), 5A, 250V AC / 24 VDC",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "200 \u00b0C",
+            "max_test_pressure": "10 kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7125": {
+      "canonical_case_id": "7125",
+      "revision_label": "R0",
+      "source_docx_filename": "7125.docx",
+      "quote_reference_no": "PTLW/07125/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "VFSL",
+          "raw_model_code": "VFSL - IFSNFHWR",
+          "normalized_model_code": "VFSLIFSNFHWR",
+          "explicit_slot_tokens": {
+            "system": "Integral (Probe with Inbuilt Controller)",
+            "enclosure_rating": "Cast Al. Exd. Gr. IIC x \u00bd\" NPT DC Cable Gland, Brass",
+            "wetted_material": "SS316",
+            "process_connection": "1-1/2\" NB ASME 150 # Flange",
+            "maximum_temperature": "150\u00b0C with temperature stand off",
+            "output": "Relay x 2 SPDT potential free contacts, 5A 250 VAC",
+            "supply": "20 to 260 VAC/DC",
+            "max_pressure": "10 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7126": {
+      "canonical_case_id": "7126",
+      "revision_label": "R0",
+      "source_docx_filename": "7126.docx",
+      "quote_reference_no": "PTLW/07126/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "INTROL",
+          "raw_model_code": "TRD-iNTROL 91",
+          "normalized_model_code": "TRDINTROL91",
+          "explicit_slot_tokens": {
+            "center_to_center_mm": "0.5 to 30 mtrs.",
+            "wetted_material": "PTFE Encapsulated horn antenna (\u00d8 44 x 137 MM Length)",
+            "process_connection": "PP x 50 NB ASA 150 # FF Flange",
+            "output": "4 \u2013 20 mA + HART",
+            "enclosure_rating": "Cast Al. IP67 x M20 x 1.5 (Nylon)",
+            "accuracy": "\u00b10.25 % FS",
+            "max_temperature": "-20 to 150 \u00b0C",
+            "max_pressure": "-1 to 3 bar",
+            "sr_no": "Tag No.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7128": {
+      "canonical_case_id": "7128",
+      "revision_label": "R0",
+      "source_docx_filename": "7128.docx",
+      "quote_reference_no": "PTLW/07128/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "UNCLASSIFIED_OFFER_ITEM",
+          "raw_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "normalized_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "explicit_slot_tokens": {},
+          "abstained_specify_slots": [
+            "model_code"
+          ],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7129": {
+      "canonical_case_id": "7129",
+      "revision_label": "R0",
+      "source_docx_filename": "7129.docx",
+      "quote_reference_no": "PTLW/07129/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg - SSAS2ABW2A2ATPWIWWWS21F2WW",
+          "normalized_model_code": "MLGSSAS2ABW2A2ATPWIWWWS21F2WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "PTFE (PP, PVDF & PTFE lined SS MOC)",
+            "indicator_model": "SS316 Housing, SS316 Flapper, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Magnetic Switch",
+            "switch_contacts": "1 SPDT",
+            "no_of_switches": "Two",
+            "intrinsic_safety_approval": "Not Provided",
+            "level_controller_tlc": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "150\u00b0C",
+            "max_test_pressure": "10 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "SPA-MLG Magnetic Switch",
+          "normalized_model_code": "SPAMLGMAGNETICSWITCH",
+          "explicit_slot_tokens": {
+            "construction_series": "Bi-stable x Micro Switch",
+            "switch_contact_x_rating": "1 SPDT",
+            "process_connection": "Cast Al. Ex d IIC T6, IP66 x \u00bd\u201d NPT DC Cable Gland",
+            "max_temperature": "150\u00b0C",
+            "reference_no": "For Item A",
+            "qty_nos": "2 Nos.",
+            "unit_price": "US $ 35.00"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7129R1": {
+      "canonical_case_id": "7129R1",
+      "revision_label": "R1",
+      "source_docx_filename": "7129R1.docx",
+      "quote_reference_no": "PTLW/07129R1/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg - SSAS2ABW2A2ATPWIWWWS11E2WW",
+          "normalized_model_code": "MLGSSAS2ABW2A2ATPWIWWWS11E2WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "PTFE (PP, PVDF & PTFE lined SS MOC)",
+            "indicator_model": "SS316 Housing, SS316 Flapper, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Magnetic Switch",
+            "switch_contacts": "1 SPDT",
+            "no_of_switches": "Two",
+            "intrinsic_safety_approval": "Not Provided",
+            "level_controller_tlc": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "150\u00b0C",
+            "max_test_pressure": "10 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "SPA-MLG Magnetic Switch",
+          "normalized_model_code": "SPAMLGMAGNETICSWITCH",
+          "explicit_slot_tokens": {
+            "construction_series": "Bi-stable x Reed Switch, Hermetically Sealed",
+            "switch_contact_x_rating": "1 SPDT",
+            "process_connection": "Cast Al. Ex d IIB T6, IP66 x \u00bd\u201d NPT DC Cable Gland",
+            "max_temperature": "150\u00b0C",
+            "reference_no": "For Item A",
+            "qty_nos": "2 Nos.",
+            "unit_price": "US $ 35.00"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7129R2": {
+      "canonical_case_id": "7129R2",
+      "revision_label": "R2",
+      "source_docx_filename": "7129R2.docx",
+      "quote_reference_no": "PTLW/07129R2/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg - SSAS2ABW2A2ATPWIWWWC11E2WWRES1WW",
+          "normalized_model_code": "MLGSSAS2ABW2A2ATPWIWWWC11E2WWRES1WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "PTFE (PP, PVDF & PTFE lined SS MOC)",
+            "indicator_model": "SS316 Housing, SS316 Flapper, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Magnetic Switch and Transmitter",
+            "switch_contacts": "1 SPDT",
+            "no_of_switches": "Two",
+            "intrinsic_safety_approval": "Not Provided",
+            "level_controller": "Not Provided",
+            "enclosure_rating": "Cast Al. Ex d Gr IIB, T6, IP66 x \u00bd\u201d NPT Double Compn Cable Gland",
+            "resolution": "\u00b112 mm (Std)",
+            "output": "4-20mA (2 wire)",
+            "supply": "24 VDC \u00b1 10%",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "150\u00b0C",
+            "max_test_pressure": "10 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7132": {
+      "canonical_case_id": "7132",
+      "revision_label": "R0",
+      "source_docx_filename": "7132.docx",
+      "quote_reference_no": "PTLW/07132/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "DS",
+          "raw_model_code": "DS \u2013 AKPP1MSWw",
+          "normalized_model_code": "DSAKPP1MSWW",
+          "explicit_slot_tokens": {
+            "configuration_switch_carriage_x_displacer": "One x One (standard)",
+            "enclosure_rating": "Cast Al IP66 x \u00bd\" NPT DC Cable Gland",
+            "wetted_material": "PP",
+            "process_connection": "80 NB, ANSI 150# flange",
+            "magnetic_switch_carriage": "Micro Switch (2 x SPDT)",
+            "temperature": "Standard - 70\u00b0C (PP)",
+            "special_features": "Without",
+            "accessories": "Without",
+            "min_sp_gr": "0.8",
+            "contact_rating": "2 SPDT (DPDT), 5A, 250V AC / 24 VDC",
+            "tag_plate": "SS304",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "2 Kg/cm2 at Amb temp.",
+            "sr_no": "Tag No.",
+            "1": "LS"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7132R1": {
+      "canonical_case_id": "7132R1",
+      "revision_label": "R1",
+      "source_docx_filename": "7132R1.docx",
+      "quote_reference_no": "PTLW/07132R1/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "DS",
+          "raw_model_code": "DS \u2013 CKPP1MSWw",
+          "normalized_model_code": "DSCKPP1MSWW",
+          "explicit_slot_tokens": {
+            "configuration_switch_carriage_x_displacer": "Two x Two (standard)",
+            "enclosure_rating": "Cast Al IP66 x \u00bd\" NPT DC Cable Gland",
+            "wetted_material": "PP",
+            "process_connection": "80 NB, ANSI 150# flange",
+            "magnetic_switch_carriage": "Micro Switch (2 x SPDT)",
+            "temperature": "Standard - 70\u00b0C (PP)",
+            "special_features": "Without",
+            "accessories": "Without",
+            "min_sp_gr": "0.8",
+            "contact_rating": "2 SPDT (DPDT), 5A, 250V AC / 24 VDC",
+            "tag_plate": "SS304",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "2 Kg/cm2 at Amb temp.",
+            "sr_no": "Tag No.",
+            "1": "LS"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7134": {
+      "canonical_case_id": "7134",
+      "revision_label": "R0",
+      "source_docx_filename": "7134.docx",
+      "quote_reference_no": "PTLW/07134/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FPS",
+          "raw_model_code": "FPS \u2013 KS2A2HRWW",
+          "normalized_model_code": "FPSKS2A2HRWW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "Cast Al. IP66 x \u00bd\" NPT Double Compn Gland",
+            "wetted_material": "SS316",
+            "float_diameter": "\u00d850mm",
+            "process_connection": "120 OD, 92 PCD flange",
+            "magnetic_switch_assembly": "Micro Switch x DPDT",
+            "max_temperature": "High Temperature - 250\u00b0C (SS)",
+            "finish": "Regular",
+            "special_features": "Without",
+            "accessories": "Without",
+            "contact_rating": "5A, 250V AC / 24 VDC",
+            "test_pressure": "10 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7135": {
+      "canonical_case_id": "7135",
+      "revision_label": "R0",
+      "source_docx_filename": "7135.docx",
+      "quote_reference_no": "PTLW/07135/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FGSO",
+          "raw_model_code": "fgso \u2013 J22DMK1WW",
+          "normalized_model_code": "FGSOJ22DMK1WW",
+          "explicit_slot_tokens": {
+            "process_connection": "Cast Al IP66 x PG11 Cable Gland",
+            "reed_switch_rating_x_form": "60VA x 1 C/O (SPDT)",
+            "no_of_levels": "Two (Factory Set & Not Site Adjustable)",
+            "switch_function_at_preset_levels_h_l": "NO-P-NC to NC-P-NO",
+            "wetted_material": "SS316 x \u00d840",
+            "no_of_floats": "One",
+            "accessories": "Without",
+            "level_controller": "Without",
+            "installation": "Top",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00ba C",
+            "max_amb_temperature": "80\u00ba C",
+            "test_pressure": "10 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "l1": "L2",
+            "float_rising": "Float Falling",
+            "1": "SAC"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "FGSO",
+          "raw_model_code": "fgso \u2013 J21DMK1WW",
+          "normalized_model_code": "FGSOJ21DMK1WW",
+          "explicit_slot_tokens": {
+            "process_connection": "Cast Al IP66 x PG11 Cable Gland",
+            "reed_switch_rating_x_form": "60VA x 1 C/O (SPDT)",
+            "no_of_levels": "One (Factory Set & Not Site Adjustable)",
+            "switch_function_at_preset_levels_h_l": "NO-P-NC to NC-P-NO",
+            "wetted_material": "SS316 x \u00d840",
+            "no_of_floats": "One",
+            "accessories": "Without",
+            "level_controller": "Without",
+            "installation": "Top",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00ba C",
+            "max_amb_temperature": "80\u00ba C",
+            "test_pressure": "10 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "1": "SHIFTING"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7136": {
+      "canonical_case_id": "7136",
+      "revision_label": "R0",
+      "source_docx_filename": "7136.docx",
+      "quote_reference_no": "PTLW/07136/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "CNS",
+          "raw_model_code": "cns \u2013 tkm2sd4w x tlc-np14n",
+          "normalized_model_code": "CNSTKM2SD4W X TLCNP14N",
+          "explicit_slot_tokens": {
+            "construction_series": "Two Part (Probe + Remote Controller)",
+            "enclosure_rating": "Cast Al IP66 x \u00bd\u201d NPT DC Cable Gland",
+            "wetted_material": "CS",
+            "process_connection": "2\"NB ASME 150# Flange (3 levels)",
+            "no_of_electrodes": "Four (3 levels)",
+            "accessories": "WIthout",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Four x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "100\u00b0C",
+            "test_pressure": "5 kg / cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7136R1": {
+      "canonical_case_id": "7136R1",
+      "revision_label": "R1",
+      "source_docx_filename": "7136R1.docx",
+      "quote_reference_no": "PTLW/07136R1/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "CNS",
+          "raw_model_code": "cns \u2013 tkm2sd4w x tlc-np14n",
+          "normalized_model_code": "CNSTKM2SD4W X TLCNP14N",
+          "explicit_slot_tokens": {
+            "construction_series": "Two Part (Probe + Remote Controller)",
+            "enclosure_rating": "Cast Al IP66 x \u00bd\u201d NPT DC Cable Gland",
+            "wetted_material": "CS",
+            "process_connection": "2\"NB ASME 150# Flange (3 levels)",
+            "no_of_electrodes": "Four (3 levels)",
+            "accessories": "WIthout",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Four x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "100\u00b0C",
+            "test_pressure": "5 kg / cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7136R2": {
+      "canonical_case_id": "7136R2",
+      "revision_label": "R2",
+      "source_docx_filename": "7136R2.docx",
+      "quote_reference_no": "PTLW/07136R2/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "CNS",
+          "raw_model_code": "cns \u2013 tkm2sd4w x tlc-np14n",
+          "normalized_model_code": "CNSTKM2SD4W X TLCNP14N",
+          "explicit_slot_tokens": {
+            "construction_series": "Two Part (Probe + Remote Controller)",
+            "enclosure_rating": "Cast Al IP66 x \u00bd\u201d NPT DC Cable Gland",
+            "wetted_material": "CS",
+            "process_connection": "2\"NB ASME 150# Flange (3 levels)",
+            "no_of_electrodes": "Four (3 levels)",
+            "accessories": "WIthout",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Four x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "100\u00b0C",
+            "test_pressure": "5 kg / cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "FGSO",
+          "raw_model_code": "fgso \u2013 j13dmc1wp x tlc-fp14n",
+          "normalized_model_code": "FGSOJ13DMC1WP X TLCFP14N",
+          "explicit_slot_tokens": {
+            "process_connection": "Cast Al IP66 x PG11 Cable Gland",
+            "reed_switch_rating_x_form": "40VA x N/O (SPST)",
+            "no_of_levels": "Three (Factory Set & Not Site Adjustable)",
+            "switch_function_at_preset_levels_h_l": "NO to NC",
+            "wetted_material": "SS316 x \u00d840",
+            "no_of_floats": "One",
+            "accessories": "Without",
+            "level_controller": "Provided with remote controller",
+            "construction_series": "FGS/MFGS/MFPS",
+            "enclosure_rating": "ABS Panel Mtd. IP41",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Four x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "max_temperature": "100\u00baC",
+            "max_amb_temperature": "80\u00ba C",
+            "max_test_pressure": "10 kg/cm2 at Amb. Temp.",
+            "sr_no": "Tag No.",
+            "l1": "L2",
+            "float_rising": "Float Falling",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7136R3": {
+      "canonical_case_id": "7136R3",
+      "revision_label": "R3",
+      "source_docx_filename": "7136R3.docx",
+      "quote_reference_no": "PTLW/07136R3/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "CNS",
+          "raw_model_code": "cns \u2013 tkm2sd4w x tlc-np14n",
+          "normalized_model_code": "CNSTKM2SD4W X TLCNP14N",
+          "explicit_slot_tokens": {
+            "construction_series": "Two Part (Probe + Remote Controller)",
+            "enclosure_rating": "Cast Al IP66 x \u00bd\u201d NPT DC Cable Gland",
+            "wetted_material": "CS",
+            "process_connection": "2\"NB ASME 150# Flange (3 levels)",
+            "no_of_electrodes": "Four (3 levels)",
+            "accessories": "WIthout",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Four x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "100\u00b0C",
+            "test_pressure": "5 kg / cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "FGSO",
+          "raw_model_code": "fgso \u2013 j13dmd1wp x tlc-fp14n",
+          "normalized_model_code": "FGSOJ13DMD1WP X TLCFP14N",
+          "explicit_slot_tokens": {
+            "process_connection": "Cast Al IP66 x PG11 Cable Gland",
+            "reed_switch_rating_x_form": "40VA x N/O (SPST)",
+            "no_of_levels": "Three (Factory Set & Not Site Adjustable)",
+            "switch_function_at_preset_levels_h_l": "NO to NC",
+            "wetted_material": "SS316 x \u00d840",
+            "no_of_floats": "One",
+            "accessories": "Without",
+            "level_controller": "Provided with remote controller",
+            "construction_series": "FGS/MFGS/MFPS",
+            "enclosure_rating": "ABS Panel Mtd. IP41",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Four x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "max_temperature": "100\u00baC",
+            "max_amb_temperature": "80\u00ba C",
+            "max_test_pressure": "10 kg/cm2 at Amb. Temp.",
+            "sr_no": "Tag No.",
+            "l1": "L2",
+            "float_rising": "Float Falling",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7137": {
+      "canonical_case_id": "7137",
+      "revision_label": "R0",
+      "source_docx_filename": "7137.docx",
+      "quote_reference_no": "PTLW/07137/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MFGS",
+          "raw_model_code": "mfGs \u2013 N31N",
+          "normalized_model_code": "MFGSN31N",
+          "explicit_slot_tokens": {
+            "liquid_sp_gr_min": "0.8",
+            "temperature_max": "130\u2070C",
+            "test_pressure_max": "5 Kg/cm2",
+            "wetted_material": "SS304 x SS304 \u00d828",
+            "process_connection": "Top",
+            "construction_series": "10VA Reed Switch, SPST (NO), Max Switching Current & Voltage - 0.5A, 140VAC/200VDC",
+            "switch_action": "NC or NO (reversible action through float inversion)",
+            "termination_x_extn_leads": "300mm fiber glass extension leads",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7138": {
+      "canonical_case_id": "7138",
+      "revision_label": "R0",
+      "source_docx_filename": "7138.docx",
+      "quote_reference_no": "PTLW/07138/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "DS",
+          "raw_model_code": "DS \u2013 CJPP1MSWW",
+          "normalized_model_code": "DSCJPP1MSWW",
+          "explicit_slot_tokens": {
+            "configuration_switch_carriage_x_displacer": "Two x Two (standard)",
+            "enclosure_rating": "Cast Al IP66 x \u00be\" ET Gland",
+            "wetted_material": "PP",
+            "process_connection": "80 NB, ANSI 150# FF flange",
+            "magnetic_switch_carriage": "Micro Switch (2 x SPDT)",
+            "temperature": "Standard - 70\u00b0C (PP)",
+            "special_features": "Without",
+            "accessories": "Without",
+            "min_sp_gr": "0.8",
+            "contact_rating": "2 SPDT (DPDT), 5A, 250V AC / 24 VDC",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "2 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--",
+            "3": "--",
+            "4": "--",
+            "5": "--",
+            "6": "--",
+            "7": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 7,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7140": {
+      "canonical_case_id": "7140",
+      "revision_label": "R0",
+      "source_docx_filename": "7140.docx",
+      "quote_reference_no": "PTLW/07140/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssas4abw2a2btewdwwws11f1ww",
+          "normalized_model_code": "MLGSSAS4ABW2A2BTEWDWWWS11F1WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "PTFE (PP, PVDF & PTFE lined SS MOC)",
+            "indicator_model": "Al. Housing, Plastic Flapper, Standard Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "Aluminum Scale in % (LC=1 %)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Magnetic Switch",
+            "switch_contacts": "1 SPDT",
+            "no_of_switches": "One",
+            "intrinsic_safety_approval": "Not Provided",
+            "level_controller_tlc": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "150 \u00b0C",
+            "max_test_pressure": "10 kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "LG-802"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MVFSL",
+          "raw_model_code": "mVFSL \u2013 B",
+          "normalized_model_code": "MVFSLB",
+          "explicit_slot_tokens": {
+            "process_connection": "\u00bd\u201d BSP (M)",
+            "center_to_center_mm": "Standard \u2013 68 mm",
+            "wetted_material": "SS 316",
+            "enclosure_rating": "SS304",
+            "supply": "24 VDC \u00b110%",
+            "output": "PNP (20 mA max, NO Type)",
+            "switching_indication": "Red LED; OFF \u2013 Normal, ON\u2010 Alarm",
+            "max_temperature": "70\u00b0C C",
+            "max_test_pressure": "10 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "LSH 802",
+            "2": "LSH 804",
+            "3": "LSL 805"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 3,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7141": {
+      "canonical_case_id": "7141",
+      "revision_label": "R0",
+      "source_docx_filename": "7141.docx",
+      "quote_reference_no": "PTLW/07141/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FGSO",
+          "raw_model_code": "fgso \u2013 J12CMC1WP X TLC \u2013 FP12N",
+          "normalized_model_code": "FGSOJ12CMC1WP X TLCFP12N",
+          "explicit_slot_tokens": {
+            "process_connection": "Cast Al IP66 x PG11 Cable Gland",
+            "reed_switch_rating_x_form": "40VA x N/O (SPST)",
+            "no_of_levels": "Two (Factory Set & Not Site Adjustable)",
+            "switch_function_at_preset_levels_h_l": "NO to NC",
+            "wetted_material": "SS316 x \u00d828",
+            "no_of_floats": "One",
+            "accessories": "Without",
+            "level_controller": "Provided with remote controller",
+            "construction_series": "FGS",
+            "enclosure_rating": "ABS Panel Mtd. IP41",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Two x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "min_sp_gr": "0.8",
+            "max_temperature": "120\u00ba C",
+            "max_amb_temperature": "80\u00ba C",
+            "max_test_pressure": "15 kg/cm2 at Amb Temp",
+            "sr_no": "Tag No.",
+            "l1": "L2",
+            "float_rising": "Float Falling",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7142": {
+      "canonical_case_id": "7142",
+      "revision_label": "R0",
+      "source_docx_filename": "7142.docx",
+      "quote_reference_no": "PTLW/07142/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg - SPAP2AAW1A1ATERAWWWW",
+          "normalized_model_code": "MLGSPAP2AAW1A1ATERAWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "PP (corrosive applications; S, T series)",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "PTFE",
+            "indicator_model": "Al. Housing, Plastic Flapper, Standard Indicator",
+            "float_failure_indication": "Provided (flapper/roller indication in red as failure indication)",
+            "calibrated_scale": "Aluminum Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00ba C",
+            "max_test_pressure": "2KG/CM2 AT AMB TEMP",
+            "min_liquid_specific_gravity": "0.8",
+            "sr_no": "Tag No.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7143": {
+      "canonical_case_id": "7143",
+      "revision_label": "R0",
+      "source_docx_filename": "7143.docx",
+      "quote_reference_no": "PTLW/07143/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FTS",
+          "raw_model_code": "FTS \u2013 CWW1S",
+          "normalized_model_code": "FTSCWW1S",
+          "explicit_slot_tokens": {
+            "construction_series": "Obconical x Neoprene",
+            "process_connection": "Without (Open ended cable)",
+            "wetted_material": "Not Provided",
+            "no_of_floats": "One",
+            "system_configuration": "Adjustable Stopper (Top mounted)",
+            "contact_rating": "5A, 250VAC",
+            "enclosure_rating": "WP IP-68 (Flood Proof)",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "1 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7144": {
+      "canonical_case_id": "7144",
+      "revision_label": "R0",
+      "source_docx_filename": "7144.docx",
+      "quote_reference_no": "PTLW/07144/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 SNAS4ABW2A2BCEWAWWWW",
+          "normalized_model_code": "MLGSNAS4ABW2A2BCEWAWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS304",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "CNAF",
+            "indicator_model": "Al. Housing, Plastic Flapper, Standard Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "Aluminum Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "150\u00ba C",
+            "max_test_pressure": "10 kg/cm2 at amb Temp",
+            "min_liquid_specific_gravity": "0.8",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7144R1": {
+      "canonical_case_id": "7144R1",
+      "revision_label": "R1",
+      "source_docx_filename": "7144R1.docx",
+      "quote_reference_no": "PTLW/07144R1/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 SNAS4ABW2A2BCEWAWWWW",
+          "normalized_model_code": "MLGSNAS4ABW2A2BCEWAWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS304",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "CNAF",
+            "indicator_model": "Al. Housing, Plastic Flapper, Standard Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "Aluminum Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "150\u00ba C",
+            "max_test_pressure": "10 kg/cm2 at amb Temp",
+            "min_liquid_specific_gravity": "0.8",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7145": {
+      "canonical_case_id": "7145",
+      "revision_label": "R0",
+      "source_docx_filename": "7145.docx",
+      "quote_reference_no": "PTLW/07145/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "SPA-MLG Transmitter Assembly",
+          "normalized_model_code": "SPAMLGTRANSMITTERASSEMBLY",
+          "explicit_slot_tokens": {
+            "construction_series": "Reed Chain Type",
+            "process_connection": "Cast Al. WP IP66 x PG11 Cable Gland",
+            "resolution": "\u00b1 12 mm (Standard)",
+            "supply": "24 VDC",
+            "output": "4\u201020 mA (2 wire)",
+            "intrinsic_safety_approval": "Without",
+            "cc_distance": "900mm",
+            "max_temperature": "150\u00b0C",
+            "reference_no": "Sr. No. 161730885, WO. NO. 14806.000/16-17",
+            "qty_nos": "1 No.",
+            "unit_price": "US $ 200.00"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "SPA-MLG Transmitter Assembly",
+          "normalized_model_code": "SPAMLGTRANSMITTERASSEMBLY",
+          "explicit_slot_tokens": {
+            "construction_series": "Reed Chain Type",
+            "process_connection": "Cast Al, Weather proof IP - 66 x PG 11",
+            "resolution": "\u00b112 mm (Std)",
+            "supply": "24 VDC",
+            "output": "4-20mA",
+            "intrinsic_safety_approval": "Without",
+            "cc_distance": "2500mm",
+            "max_temperature": "150\u00b0C",
+            "reference_no": "As per Sr. No. 161733628 & WO. NO. 15228.00/2016-17",
+            "qty_nos": "1 Nos.",
+            "unit_price": "US $ 400.00"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7147": {
+      "canonical_case_id": "7147",
+      "revision_label": "R0",
+      "source_docx_filename": "7147.docx",
+      "quote_reference_no": "PTLW/07147/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "INTROL",
+          "raw_model_code": "TRD-introl 81-Dp2",
+          "normalized_model_code": "TRDINTROL81DP2",
+          "explicit_slot_tokens": {
+            "center_to_center_mm": "0.8 to 40 mtrs",
+            "process_connection": "G3 PTFE  x 4\u201d NB ASME Flange 150 # Flange (PP)",
+            "wetted_material": "PTFE x LENS",
+            "output": "4 \u2013 20 Ma + HART",
+            "enclosure_rating": "Cast Aluminum IP67 x M20 x 1.5",
+            "beam_angle": "3 \u00b0",
+            "accuracy": "0.25% FS",
+            "air_purging": "Without",
+            "max_temperature": "-40 to 120\u00b0 C",
+            "max_pressure": "Atm",
+            "sr_no": "Tag No.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "ULTRANXT",
+          "raw_model_code": "TUS-ULTRATROL-H-21",
+          "normalized_model_code": "TUSULTRATROLH21",
+          "explicit_slot_tokens": {
+            "center_to_center_mm": "0.5 to 10 mtrs",
+            "process_connection": "2\u201d BSP (M) x Flange 3\"NB ASME 150# PP",
+            "power_supply": "24 VDC \u00b1 10%",
+            "output": "4 to 20 mA + HART , 2 wire",
+            "integral_lcd_display": "Organic LED",
+            "accuracy": "\u00b1 0.5% of FSD",
+            "max_temperature": "-10 to 60\u00b0 C",
+            "max_pressure": "1 bar",
+            "sr_no": "Tag Nos.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7149": {
+      "canonical_case_id": "7149",
+      "revision_label": "R0",
+      "source_docx_filename": "7149.docx",
+      "quote_reference_no": "PTLW/07149/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FTS",
+          "raw_model_code": "FTS \u2013 CWW1S",
+          "normalized_model_code": "FTSCWW1S",
+          "explicit_slot_tokens": {
+            "construction_series": "Obconical x Neoprene",
+            "process_connection": "Without (Open ended cable)",
+            "wetted_material": "Not Provided",
+            "no_of_floats": "One",
+            "system_configuration": "Adjustable Stopper (Top mounted)",
+            "contact_rating": "5A, 250VAC",
+            "enclosure_rating": "WP IP-68 (Flood Proof)",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "1 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7150": {
+      "canonical_case_id": "7150",
+      "revision_label": "R0",
+      "source_docx_filename": "7150.docx",
+      "quote_reference_no": "PTLW/07150/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FGT",
+          "raw_model_code": "fgt \u2013 J4PCS1WWW",
+          "normalized_model_code": "FGTJ4PCS1WWW",
+          "explicit_slot_tokens": {
+            "process_connection": "Cast Al. IP66 x PG 11 Cable Gland",
+            "wetted_material": "PP x \u00d875",
+            "resolution": "Standard \u00b1 12 mm",
+            "output": "4-20mA (2 Wire)",
+            "intrinsic_safety_approval": "Without",
+            "construction_series": "Not Provided",
+            "accessories": "Not Provided",
+            "supply_voltage": "24 VDC (\u00b1 10 %)",
+            "max_load": "400 Ohms",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00ba C (PP)",
+            "test_pressure": "2 kg/cm2 (PP) at amb. Temp.",
+            "sr_no": "Tag No.",
+            "1": "-",
+            "2": "-",
+            "3": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 3,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7153": {
+      "canonical_case_id": "7153",
+      "revision_label": "R0",
+      "source_docx_filename": "7153.docx",
+      "quote_reference_no": "PTLW/07153/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "VFSS",
+          "raw_model_code": "VFSS \u2013 IJSNSSW",
+          "normalized_model_code": "VFSSIJSNSSW",
+          "explicit_slot_tokens": {
+            "system": "Integral (Probe with Inbuilt Controller)",
+            "enclosure_rating": "Cast Al. IP66 x M20 x 1.5 Cable Gland, PVC",
+            "wetted_material": "SS316",
+            "process_connection": "1-1/2\" BSP (M) Screwed",
+            "maximum_temperature": "80\u00b0C",
+            "supply": "20 to 260 VAC/ DC (Reverse protection for DC supply)",
+            "output": "Relay x 2 SPDT, potential free contacts, 5A, 250 VAC (resistive load)",
+            "max_pressure": "Vacuum to 10 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7156": {
+      "canonical_case_id": "7156",
+      "revision_label": "R0",
+      "source_docx_filename": "7156.docx",
+      "quote_reference_no": "PTLW/07156/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FPS",
+          "raw_model_code": "FPS \u2013 KS2A2HRWW",
+          "normalized_model_code": "FPSKS2A2HRWW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "Cast Al. IP66 x \u00bd\" NPT Double Compn Gland",
+            "wetted_material": "SS316",
+            "float_diameter": "\u00d850mm",
+            "process_connection": "120 OD, 92 PCD flange",
+            "magnetic_switch_assembly": "Micro Switch x DPDT",
+            "max_temperature": "High Temperature - 250\u00b0C (SS)",
+            "finish": "Regular",
+            "special_features": "Without",
+            "accessories": "Without",
+            "contact_rating": "5A, 250V AC / 24 VDC",
+            "test_pressure": "10 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7158": {
+      "canonical_case_id": "7158",
+      "revision_label": "R0",
+      "source_docx_filename": "7158.docx",
+      "quote_reference_no": "PTLW/07158/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "TLC",
+          "raw_model_code": "TLC \u2013 NP12N",
+          "normalized_model_code": "TLCNP12N",
+          "explicit_slot_tokens": {
+            "construction_series": "CNS",
+            "enclosure_rating": "ABS Panel Mtd. IP41",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Two x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "qty": "1 Nos",
+            "unit_price": "Rs. 2,565/-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7164": {
+      "canonical_case_id": "7164",
+      "revision_label": "R0",
+      "source_docx_filename": "7164.docx",
+      "quote_reference_no": "PTLW/07164/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "RFGB",
+          "raw_model_code": "RfgB \u2013 BAO2A11B1BB1W2W",
+          "normalized_model_code": "RFGBBAO2A11B1BB1W2W",
+          "explicit_slot_tokens": {
+            "wetted_material": "CS SA516 Gr.70",
+            "gauge_glass": "Tempered Borosilicate (34W)",
+            "sealing_gasket_cushion": "CNAF",
+            "vent_x_drain": "\u00bd\" NPT Plug x \u00bd\" NPT Globe Valve",
+            "process_connection": "Straight Through (top-bottom) x Screwed Nipple",
+            "bolts_x_nuts": "A 193 Gr. B7 x A 194 Gr. 2H",
+            "center_to_center_mm": "400 mm",
+            "accessories": "Not Provided",
+            "isolation_valve": "CS A-105 x Offset Needle Valve x Bolted Bonnet (OS) with Auto Ball Check (wheel CS fabricated)",
+            "max_temperature": "243\u00b0C",
+            "max_test_pressure": "70 Kg/cm2 at amb temp.",
+            "sr_no": "Part No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {
+            "center_to_center_mm": 400,
+            "visibility_mm": 250
+          }
+        }
+      ]
+    },
+    "7165": {
+      "canonical_case_id": "7165",
+      "revision_label": "R0",
+      "source_docx_filename": "7165.docx",
+      "quote_reference_no": "PTLW/07165/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssat2bbw2a2anpwowwws21f2ww",
+          "normalized_model_code": "MLGSSAT2BBW2A2ANPWOWWWS21F2WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316, Chamber: 2 \u00bd\u201d Sch 80",
+            "process_connection": "Flat top, flanged bottom (300#) x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "SS304 spiral wound graphite",
+            "indicator_model": "SS316 Housing, SS316 Flapper, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=5 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Magnetic Switch",
+            "switch_contacts": "1 SPDT",
+            "enclosure_rating": "Cast Al. Ex d IIC T6, IP66 x \u00bd\u201d NPT DC Cable Gland",
+            "no_of_switches": "Two",
+            "intrinsic_safety_approval": "Not Provided",
+            "level_controller_tlc": "Not Provided",
+            "certification": "Calibration, Hydro test & MTC 3.1 for wetted parts only",
+            "bolt_nut": "A 193 Gr. B7 / A 194 Gr. B7",
+            "max_temperature": "100\u00b0C",
+            "max_test_pressure": "Design pressure x 1.5",
+            "min_liquid_specific_gravity": "0.8",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssat2abw2a2anpwowwws21j2ww",
+          "normalized_model_code": "MLGSSAT2ABW2A2ANPWOWWWS21J2WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316, 2\u201d Sch 10 seamless",
+            "process_connection": "Flat top, flanged bottom (150#) x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "SS304 spiral wound graphite",
+            "indicator_model": "SS316 Housing, SS316 Flapper, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=5 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Magnetic Switch",
+            "switch_contacts": "1 SPDT",
+            "enclosure_rating": "Cast Al. WP IP66 x PG11 Cable Gland",
+            "no_of_switches": "Two",
+            "intrinsic_safety_approval": "Not Provided",
+            "level_controller_tlc": "Not Provided",
+            "certification": "Calibration, Hydro test & MTC 3.1 for wetted parts only",
+            "bolt_nut": "A 193 Gr. B7 / A 194 Gr. B7",
+            "max_temperature": "100\u00b0C",
+            "max_test_pressure": "Design pressure x 1.5",
+            "min_liquid_specific_gravity": "0.8",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7167": {
+      "canonical_case_id": "7167",
+      "revision_label": "R0",
+      "source_docx_filename": "7167.docx",
+      "quote_reference_no": "PTLW/07167/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "DS",
+          "raw_model_code": "DS \u2013 efnm1msww",
+          "normalized_model_code": "DSEFNM1MSWW",
+          "explicit_slot_tokens": {
+            "configuration_switch_carriage_x_displacer": "Three x Three (standard)",
+            "enclosure_rating": "Cast Al Ex d Gr IIC (PESO certified) x \u00bd\" NPT DC Cable Gland",
+            "wetted_material": "SS304",
+            "process_connection": "80 NB, ANSI 150# flange Thickness : 18mm",
+            "magnetic_switch_carriage": "Micro Switch (2 x SPDT)",
+            "temperature": "Standard - 200\u00b0C (SS)",
+            "special_features": "Without",
+            "accessories": "Without",
+            "min_sp_gr": "0.8",
+            "contact_rating": "2 SPDT (DPDT), 5A, 250V AC / 24 VDC",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "200\u00ba C",
+            "max_test_pressure": "10Kg/cm2 at amb temp",
+            "sr_no": "Tag No.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7174": {
+      "canonical_case_id": "7174",
+      "revision_label": "R0",
+      "source_docx_filename": "7174.docx",
+      "quote_reference_no": "PTLW/07174/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FGSO",
+          "raw_model_code": "fgso \u2013 J12DMC1WP X TLC \u2013 FP12N",
+          "normalized_model_code": "FGSOJ12DMC1WP X TLCFP12N",
+          "explicit_slot_tokens": {
+            "process_connection": "Cast Al IP66 x PG11 Cable Gland",
+            "reed_switch_rating_x_form": "40VA x N/O (SPST)",
+            "no_of_levels": "Two (Factory Set & Not Site Adjustable)",
+            "switch_function_at_preset_levels_h_l": "NO to NC",
+            "wetted_material": "SS316 x \u00d840",
+            "no_of_floats": "One",
+            "accessories": "Without",
+            "level_controller": "Provided with remote controller",
+            "construction_series": "FGS",
+            "enclosure_rating": "ABS Panel Mtd. IP41",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Two x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00ba C",
+            "max_amb_temperature": "80\u00ba C",
+            "max_test_pressure": "10 kg/cm2 at Amb Temp",
+            "sr_no": "Tag No.",
+            "l1": "L2",
+            "float_rising": "Float Falling",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "FBG",
+          "raw_model_code": "FBG \u2013 FN1WWG1M11111BW",
+          "normalized_model_code": "FBGFN1WWG1M11111BW",
+          "explicit_slot_tokens": {
+            "construction_series": "Guided x Full Travel",
+            "wetted_material": "SS304",
+            "float_size": "\u00d8200 mm",
+            "seal_pot": "Without",
+            "no_of_alarm_switches": "Without",
+            "installation": "Ground Level Tank",
+            "process_connection": "3/4\" NB ASME 150# Flange",
+            "enclosure_rating": "Cadmium plated Steel Spring x CS powder coated Enclosure",
+            "anchor": "SS304 x Weighted",
+            "accessories": "Without",
+            "conduit_support_gauge_bracket_support": "MS",
+            "gauge_bracket": "Powder coated steel x 1 meter interval",
+            "nozzle_to_nozzle_distance": "150mm",
+            "max_temperature": "150\u2070C",
+            "test_pressure": "Atm",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7175": {
+      "canonical_case_id": "7175",
+      "revision_label": "R0",
+      "source_docx_filename": "7175.docx",
+      "quote_reference_no": "PTLW/07175/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "RFG",
+          "raw_model_code": "Rfg \u2013 MAA2542145CB2W1",
+          "normalized_model_code": "RFGMAA2542145CB2W1",
+          "explicit_slot_tokens": {
+            "gauge_classification": "Medium Pressure (85 kg/cm2)",
+            "body_liquid_chamber": "ASTM A-105",
+            "cover_plate": "ASTM A-105",
+            "gauge_glass": "Tempered Borosilicate (30W)",
+            "sealing_gasket_cushion": "Graphoil SS304 reinforced",
+            "isolation_valve": "Two x ASTM A-105 Integral Offset NV x Bolted Bonnet (OS&Y) x Ball Check",
+            "vent_drain_size": "\u00bd\" NPT x \u00bd\" NPT",
+            "construction_series": "ASTM A-105 Plug x Plug",
+            "process_connection": "Straight Through (Top - Bottom) x Union",
+            "bolts_x_nuts": "A 193 Gr. B7 x A 194 Gr. 2H",
+            "special_feature": "Without",
+            "wetted_material": "SS304 scale in mm (LC=5 mm)",
+            "tag_plate": "SS304",
+            "max_temperature": "360 \u00b0 C",
+            "max_test_pressure": "10 Kg/cm2 at Amb Temp.",
+            "sr_no": "Tag No.",
+            "1": "2330 CG 20426"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7176": {
+      "canonical_case_id": "7176",
+      "revision_label": "R0",
+      "source_docx_filename": "7176.docx",
+      "quote_reference_no": "PTLW/07176/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "TBLG",
+          "raw_model_code": "tblg \u2013 05H1a1r221b",
+          "normalized_model_code": "TBLG05H1A1R221B",
+          "explicit_slot_tokens": {
+            "no_of_ports": "05",
+            "max_operating_pressure": "High Pressure (upto 80 Kg/cm2)",
+            "liquid_chamber_x_port_cover": "CS SA516 Gr.70 x CS ASTM A 105",
+            "wetted_material": "CS A105",
+            "process_connection": "1\" Socket Weld 3000#",
+            "vent_drain": "\u00bd\" NPT plug x \u00bd\" NPT globe valve 1500# (2 nos), (high pressure)",
+            "enclosure_rating": "SS, (Light Source) LEDs : Red and green, Optical Lens : Glass",
+            "power_supply": "90-265 VAC",
+            "approval": "IBR",
+            "no_of_expansion_loop": "Dual",
+            "viewing_hood": "SS for clear visibility (8 W x 20 H mm)",
+            "isolation_valves": "Integral Offset Needle Valve, bolted bonnet with auto ball check",
+            "illuminator": "SS enclosure housed with LED Bulb x \u00bd\u201d NPT DC Cable Gland",
+            "max_temperature": "350\u00b0C",
+            "max_test_pressure": "118.5 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7177": {
+      "canonical_case_id": "7177",
+      "revision_label": "R0",
+      "source_docx_filename": "7177.docx",
+      "quote_reference_no": "PTLW/07177/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FPS",
+          "raw_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "normalized_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "explicit_slot_tokens": {},
+          "abstained_specify_slots": [
+            "model_code"
+          ],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7179": {
+      "canonical_case_id": "7179",
+      "revision_label": "R0",
+      "source_docx_filename": "7179.docx",
+      "quote_reference_no": "PTLW/07179/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FDG",
+          "raw_model_code": "FDG \u2013 1tl2o5ww",
+          "normalized_model_code": "FDG1TL2O5WW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "WP IP 66 x Analog Indication",
+            "installation": "Top",
+            "wetted_material": "SS316L",
+            "process_connection": "4\" NB, ANSI 150#' Flange",
+            "center_to_center_mm": "0 - 5 mtrs",
+            "still_well": "Without",
+            "level_indicator_controller": "Not Provided",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00baC",
+            "test_pressure": "Atm",
+            "sr_no": "Tag  No.",
+            "1": "10LCM09CL501",
+            "2": "10LCM09CL502",
+            "3": "11LCQ10CL501",
+            "4": "12LCQ10CL501",
+            "5": "01GBL10CL501",
+            "6": "11GBL20CL501",
+            "7": "10PAA10CL501",
+            "8": "11GMB10CL501",
+            "9": "12GMB10CL501",
+            "11": "20LCM09CL501",
+            "13": "20LCM09CL502",
+            "14": "21LCQ10CL501",
+            "15": "22LCQ10CL501",
+            "16": "21GBL20CL501",
+            "17": "20PAA10CL501",
+            "18": "Spare 1",
+            "19": "Spare 2"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 17,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssas4ab42o2ontwiwwww",
+          "normalized_model_code": "MLGSSAS4AB42O2ONTWIWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom (150#) x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Flanged Globe Valve (\u2018H\u2019 series)",
+            "gasket": "SS304 spiral wound graphite",
+            "indicator_model": "Al. Housing, Ceramic Roller, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "400\u00b0C",
+            "max_test_pressure": "10 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "10LCM01CL501",
+            "2": "20LCM01CL501",
+            "3": "10LCM01CL502",
+            "4": "20LCM01CL502",
+            "5": "Spare 3",
+            "6": "Spare 4"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 6,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7179R1": {
+      "canonical_case_id": "7179R1",
+      "revision_label": "R1",
+      "source_docx_filename": "7179R1.docx",
+      "quote_reference_no": "PTLW/07179R1/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FDG",
+          "raw_model_code": "FDG \u2013 1tl2o5ww",
+          "normalized_model_code": "FDG1TL2O5WW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "WP IP 66 x Analog Indication",
+            "installation": "Top",
+            "wetted_material": "SS316L",
+            "process_connection": "4\" NB, ANSI 150#' Flange",
+            "center_to_center_mm": "0 - 5 mtrs",
+            "still_well": "Without",
+            "level_indicator_controller": "Not Provided",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00baC",
+            "test_pressure": "Atm",
+            "sr_no": "Tag  No.",
+            "1": "10LCM09CL501",
+            "2": "10LCM09CL502",
+            "3": "11LCQ10CL501",
+            "4": "12LCQ10CL501",
+            "5": "01GBL10CL501",
+            "6": "11GBL20CL501",
+            "7": "10PAA10CL501",
+            "8": "11GMB10CL501",
+            "9": "12GMB10CL501",
+            "11": "20LCM09CL501",
+            "13": "20LCM09CL502",
+            "14": "21LCQ10CL501",
+            "15": "22LCQ10CL501",
+            "16": "21GBL20CL501",
+            "17": "20PAA10CL501",
+            "18": "Spare 1",
+            "19": "Spare 2"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 17,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssas4abW2o2ontwiwwww",
+          "normalized_model_code": "MLGSSAS4ABW2O2ONTWIWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom (150#) x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without",
+            "gasket": "SS304 spiral wound graphite",
+            "indicator_model": "Al. Housing, Ceramic Roller, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "400\u00b0C",
+            "max_test_pressure": "10 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "10LCM01CL501",
+            "2": "20LCM01CL501",
+            "3": "10LCM01CL502",
+            "4": "20LCM01CL502",
+            "5": "Spare 3",
+            "6": "Spare 4"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 6,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7179R2": {
+      "canonical_case_id": "7179R2",
+      "revision_label": "R2",
+      "source_docx_filename": "7179R2.docx",
+      "quote_reference_no": "PTLW/07179R2/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FDG",
+          "raw_model_code": "FDG \u2013 1tl2o5ww",
+          "normalized_model_code": "FDG1TL2O5WW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "WP IP 66 x Analog Indication",
+            "installation": "Top",
+            "wetted_material": "SS316L",
+            "process_connection": "4\" NB, ANSI 150#' Flange",
+            "center_to_center_mm": "0 - 5 mtrs",
+            "still_well": "Without",
+            "level_indicator_controller": "Not Provided",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00baC",
+            "test_pressure": "Atm",
+            "sr_no": "Tag  No.",
+            "1": "10LCM09CL501",
+            "2": "10LCM09CL502",
+            "3": "11LCQ10CL501",
+            "4": "12LCQ10CL501",
+            "5": "01GBL10CL501",
+            "6": "11GBL20CL501",
+            "7": "10PAA10CL501",
+            "8": "11GMB10CL501",
+            "9": "12GMB10CL501",
+            "11": "20LCM09CL501",
+            "13": "20LCM09CL502",
+            "14": "21LCQ10CL501",
+            "15": "22LCQ10CL501",
+            "16": "21GBL20CL501",
+            "17": "20PAA10CL501",
+            "18": "Spare 1",
+            "19": "Spare 2"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 17,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssas4abW2o2ontwiwwww",
+          "normalized_model_code": "MLGSSAS4ABW2O2ONTWIWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom (150#) x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without",
+            "gasket": "SS304 spiral wound graphite",
+            "indicator_model": "Al. Housing, Ceramic Roller, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "400\u00b0C",
+            "max_test_pressure": "10 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "10LCM01CL501",
+            "2": "20LCM01CL501",
+            "3": "10LCM01CL502",
+            "4": "20LCM01CL502",
+            "5": "Spare 3",
+            "6": "Spare 4"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 6,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7179R3": {
+      "canonical_case_id": "7179R3",
+      "revision_label": "R3",
+      "source_docx_filename": "7179R3.docx",
+      "quote_reference_no": "PTLW/07179R3/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FDG",
+          "raw_model_code": "FDG \u2013 1tl2o5ww",
+          "normalized_model_code": "FDG1TL2O5WW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "WP IP 66 x Analog Indication",
+            "installation": "Top",
+            "wetted_material": "SS316L",
+            "process_connection": "4\" NB, ANSI 150#' Flange",
+            "center_to_center_mm": "0 - 5 mtrs",
+            "still_well": "Without",
+            "level_indicator_controller": "Not Provided",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00baC",
+            "test_pressure": "Atm",
+            "sr_no": "Tag  No.",
+            "1": "10LCM09CL501",
+            "2": "10LCM09CL502",
+            "3": "11LCQ10CL501",
+            "4": "12LCQ10CL501",
+            "5": "01GBL10CL501",
+            "6": "11GBL20CL501",
+            "7": "10PAA10CL501",
+            "8": "11GMB10CL501",
+            "9": "12GMB10CL501",
+            "11": "20LCM09CL501",
+            "13": "20LCM09CL502",
+            "14": "21LCQ10CL501",
+            "15": "22LCQ10CL501",
+            "16": "21GBL20CL501",
+            "17": "20PAA10CL501",
+            "18": "Spare 1",
+            "19": "Spare 2"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 17,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssas4abW2o2ontwiwwww",
+          "normalized_model_code": "MLGSSAS4ABW2O2ONTWIWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom (150#) x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without",
+            "gasket": "SS304 spiral wound graphite",
+            "indicator_model": "Al. Housing, Ceramic Roller, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "400\u00b0C",
+            "max_test_pressure": "10 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "10LCM01CL501",
+            "2": "20LCM01CL501",
+            "3": "10LCM01CL502",
+            "4": "20LCM01CL502",
+            "5": "Spare 3",
+            "6": "Spare 4"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 6,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7179R4": {
+      "canonical_case_id": "7179R4",
+      "revision_label": "R4",
+      "source_docx_filename": "7179R4.docx",
+      "quote_reference_no": "PTLW/07179R3/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FDG",
+          "raw_model_code": "FDG \u2013 1tl2o5ww",
+          "normalized_model_code": "FDG1TL2O5WW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "WP IP 66 x Analog Indication",
+            "installation": "Top",
+            "wetted_material": "SS316L",
+            "process_connection": "4\" NB, ANSI 150#' Flange",
+            "center_to_center_mm": "0 - 5 mtrs",
+            "still_well": "Without",
+            "level_indicator_controller": "Not Provided",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00baC",
+            "test_pressure": "Atm",
+            "sr_no": "Tag  No.",
+            "1": "10LCM09CL501",
+            "2": "10LCM09CL502",
+            "3": "11LCQ10CL501",
+            "4": "12LCQ10CL501",
+            "5": "01GBL10CL501",
+            "6": "11GBL20CL501",
+            "7": "10PAA10CL501",
+            "8": "11GMB10CL501",
+            "9": "12GMB10CL501",
+            "10": "20LCM09CL501",
+            "11": "20LCM09CL502",
+            "12": "21LCQ10CL501",
+            "13": "22LCQ10CL501",
+            "14": "21GBL20CL501",
+            "15": "20PAA10CL501",
+            "16": "21GMB10CL501",
+            "17": "22GMB10CL501",
+            "18": "Spare 1",
+            "19": "Spare 2"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 19,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 ssas4abW2o2ontwiwwww",
+          "normalized_model_code": "MLGSSAS4ABW2O2ONTWIWWWW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "SS316",
+            "process_connection": "Flat top, flanged bottom (150#) x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without",
+            "gasket": "SS304 spiral wound graphite",
+            "indicator_model": "Al. Housing, Ceramic Roller, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "SS316 Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "400\u00b0C",
+            "max_test_pressure": "10 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "10LCM01CL501",
+            "2": "20LCM01CL501",
+            "3": "10LCM01CL502",
+            "4": "20LCM01CL502",
+            "5": "Spare 3",
+            "6": "Spare 4"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 6,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7179R5": {
+      "canonical_case_id": "7179R5",
+      "revision_label": "R5",
+      "source_docx_filename": "7179R5.docx",
+      "quote_reference_no": "PTLW/05985R3/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FDG",
+          "raw_model_code": "FDG \u2013 1tl2o5ww",
+          "normalized_model_code": "FDG1TL2O5WW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "WP IP 66 x Analog Indication",
+            "installation": "Top",
+            "wetted_material": "SS316L",
+            "process_connection": "4\" NB, ANSI 150#' Flange",
+            "center_to_center_mm": "0 - 5 mtrs",
+            "still_well": "Without",
+            "level_indicator_controller": "Not Provided",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00baC",
+            "test_pressure": "Atm",
+            "sr_no": "Tag  No.",
+            "1": "10LCM09CL501",
+            "2": "10LCM09CL502",
+            "3": "11LCQ10CL501",
+            "4": "12LCQ10CL501",
+            "5": "01GBL10CL501",
+            "6": "11GBL20CL501",
+            "7": "10PAA10CL501",
+            "8": "11GMB10CL501",
+            "9": "12GMB10CL501",
+            "10": "20LCM09CL501",
+            "11": "20LCM09CL502",
+            "12": "21LCQ10CL501",
+            "13": "22LCQ10CL501",
+            "14": "21GBL20CL501",
+            "15": "20PAA10CL501",
+            "16": "21GMB10CL501",
+            "17": "22GMB10CL501",
+            "18": "Spare 1",
+            "19": "Spare 2"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 19,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7181": {
+      "canonical_case_id": "7181",
+      "revision_label": "R0",
+      "source_docx_filename": "7181.docx",
+      "quote_reference_no": "PTLW/07181/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "TTG",
+          "raw_model_code": "ttg \u2013 1MWOI1O121W",
+          "normalized_model_code": "TTG1MWOI1O121W",
+          "explicit_slot_tokens": {
+            "gauge_glass_size": "16mm OD",
+            "wetted_material": "CS",
+            "construction_series": "Without Valve",
+            "guards": "CS Tie Rods with Protection (Acrylic tube above the glass tube, acrylic cover all around the level gauge)",
+            "process_connection": "1/2\"",
+            "vent_x_drain_size": "CS 1/2\" BSP x 1/2\" BSP",
+            "calibrated_scale": "Polycarbonate in mm (LC = 2 mm)",
+            "nut_bolts": "SS304",
+            "special_features": "Without",
+            "packing": "PTFE",
+            "max_temperature": "200\u00ba C",
+            "test_pressure": "10 kg/cm2 at Amb Temp",
+            "sr_no": "Tag No.",
+            "1": "LI-P841X-V-1"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7182": {
+      "canonical_case_id": "7182",
+      "revision_label": "R0",
+      "source_docx_filename": "7182.docx",
+      "quote_reference_no": "PTLW/07182/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 SvAV2AAW1A1OTGWAWWWS11K2WW",
+          "normalized_model_code": "MLGSVAV2AAW1A1OTGWAWWWS11K2WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "PVDF",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without",
+            "gasket": "PTFE",
+            "indicator_model": "Al. Housing, Plastic Flapper, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "Aluminum Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Magnetic Switch",
+            "switch_contacts": "1 SPDT",
+            "no_of_switches": "Two",
+            "intrinsic_safety_approval": "Not Provided",
+            "level_controller_tlc": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00ba C",
+            "max_test_pressure": "2 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "LG-1007"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "A2",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 SpAp2AAW1A1OTGWAWWWS11K2WW",
+          "normalized_model_code": "MLGSPAP2AAW1A1OTGWAWWWS11K2WW",
+          "explicit_slot_tokens": {
+            "construction_series": "'S' Series (Standard)",
+            "wetted_material": "PP",
+            "process_connection": "Flat top, flanged bottom x Side-Side Mtg.",
+            "shut_off_isolation_valves": "Without",
+            "gasket": "PTFE",
+            "indicator_model": "Al. Housing, Plastic Flapper, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "Aluminum Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "Without",
+            "supplementary_devices": "Magnetic Switch",
+            "switch_contacts": "1 SPDT",
+            "no_of_switches": "Two",
+            "intrinsic_safety_approval": "Not Provided",
+            "level_controller_tlc": "Not Provided",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70\u00ba C",
+            "max_test_pressure": "2 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "LG-1002A"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7183": {
+      "canonical_case_id": "7183",
+      "revision_label": "R0",
+      "source_docx_filename": "7183.docx",
+      "quote_reference_no": "PTLW/07183/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "CPT",
+          "raw_model_code": "cpT \u2013 JANPNOW",
+          "normalized_model_code": "CPTJANPNOW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "Cast Al. x IP-66",
+            "electrode_configuration": "Rigid sensing electrode",
+            "wetted_material": "SS304",
+            "electrode_insulation": "PTFE",
+            "process_connection": "2\u201d NB, ANSI 150# Flange",
+            "level_indicator_controller": "Not Provided",
+            "supply_voltage": "24 VDC",
+            "output": "4 \u2013 20 mA",
+            "wiring_system": "2 Wire",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "60\u00baC",
+            "max_test_pressure": "2 Kg/cm2 at amb temp",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7184": {
+      "canonical_case_id": "7184",
+      "revision_label": "R0",
+      "source_docx_filename": "7184.docx",
+      "quote_reference_no": "PTLW/07184/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "RTD",
+          "raw_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "normalized_model_code": "UNSPECIFIED_IN_SPARES_OR_PROSE_OFFER",
+          "explicit_slot_tokens": {},
+          "abstained_specify_slots": [
+            "model_code"
+          ],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7185": {
+      "canonical_case_id": "7185",
+      "revision_label": "R0",
+      "source_docx_filename": "7185.docx",
+      "quote_reference_no": "PTLW/07185/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "mlg \u2013 hlbt4cew2a2acgwawwaw",
+          "normalized_model_code": "MLGHLBT4CEW2A2ACGWAWWAW",
+          "explicit_slot_tokens": {
+            "construction_series": "'H' Series (High Temp/ Pressure)",
+            "wetted_material": "SS316L (chamber 2 \u00bd\u201dSCH 80)",
+            "process_connection": "Dish end top, flanged bottom (2 \u00bd\u201dNB 600#) x Side-Side Mtg. (H Series)",
+            "shut_off_isolation_valves": "Without ( Z, D, F & T series)",
+            "gasket": "CNAF",
+            "indicator_model": "Al. Housing, Plastic Flapper, IP 66 Indicator",
+            "float_failure_indication": "Not Provided",
+            "calibrated_scale": "Aluminum Scale in mm (LC=10 mm)",
+            "special_features": "Without",
+            "accessories": "Not Provided",
+            "approval": "ATEX (Non-Electrical)",
+            "supplementary_devices": "Not Provided",
+            "tag_plate": "SS 304",
+            "certification": "MTC 3.1",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "150\u00ba C",
+            "max_test_pressure": "115.5Kg/cm2",
+            "min_liquid_specific_gravity": "0.5",
+            "sr_no": "Tag No.",
+            "1": "410-LG-001",
+            "2": "420-LG-001",
+            "3": "430-LG-001",
+            "4": "600-LG-001"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 4,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7186": {
+      "canonical_case_id": "7186",
+      "revision_label": "R0",
+      "source_docx_filename": "7186.docx",
+      "quote_reference_no": "PTLW/07186/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "DS",
+          "raw_model_code": "DS \u2013 ejnm1msww",
+          "normalized_model_code": "DSEJNM1MSWW",
+          "explicit_slot_tokens": {
+            "configuration_switch_carriage_x_displacer": "Three x Three (standard)",
+            "enclosure_rating": "Cast Al IP66 x \u00be\" ET Gland",
+            "wetted_material": "SS304",
+            "process_connection": "80 NB, ANSI 150# flange",
+            "magnetic_switch_carriage": "Micro Switch (2 x SPDT)",
+            "temperature": "Standard - 200\u00b0C (SS)",
+            "special_features": "Without",
+            "accessories": "Without",
+            "min_sp_gr": "0.8",
+            "contact_rating": "2 SPDT (DPDT), 5A, 250V AC / 24 VDC",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "200\u00b0C",
+            "max_test_pressure": "10 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7188": {
+      "canonical_case_id": "7188",
+      "revision_label": "R0",
+      "source_docx_filename": "7188.docx",
+      "quote_reference_no": "PTLW/07188/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FTS",
+          "raw_model_code": "FTS \u2013cww2s",
+          "normalized_model_code": "FTSCWW2S",
+          "explicit_slot_tokens": {
+            "construction_series": "Obconical x Neoprene",
+            "process_connection": "Without (Open ended cable)",
+            "wetted_material": "Not Provided",
+            "no_of_floats": "Two",
+            "system_configuration": "Adjustable Stopper (Top mounted)",
+            "contact_rating": "5A, 250VAC",
+            "enclosure_rating": "WP IP-68 (Flood Proof)",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "3.5 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7189": {
+      "canonical_case_id": "7189",
+      "revision_label": "R0",
+      "source_docx_filename": "7189.docx",
+      "quote_reference_no": "PTLW/07189/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "DS",
+          "raw_model_code": "DS \u2013 cjppOmsww",
+          "normalized_model_code": "DSCJPPOMSWW",
+          "explicit_slot_tokens": {
+            "configuration_switch_carriage_x_displacer": "Two x Two (standard)",
+            "enclosure_rating": "Cast Al IP66 x \u00be\" ET Gland",
+            "wetted_material": "PP",
+            "process_connection": "80 NB, BS-10 T `D` Flange",
+            "magnetic_switch_carriage": "Micro Switch (2 x SPDT)",
+            "temperature": "Standard - 70\u00b0C (PP)",
+            "special_features": "Without",
+            "accessories": "Without",
+            "min_sp_gr": "0.8",
+            "contact_rating": "2 SPDT (DPDT), 5A, 250V AC / 24 VDC",
+            "max_amb_temperature": "80\u00ba C",
+            "max_temperature": "70 \u00b0C",
+            "max_test_pressure": "2 kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--",
+            "3": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 3,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7191": {
+      "canonical_case_id": "7191",
+      "revision_label": "R0",
+      "source_docx_filename": "7191.docx",
+      "quote_reference_no": "PTLW/07191/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "CNS",
+          "raw_model_code": "cns \u2013 TJMOSo1W X TLC-NJ22N",
+          "normalized_model_code": "CNSTJMOSO1W X TLCNJ22N",
+          "explicit_slot_tokens": {
+            "construction_series": "Two Part (Probe + Remote Controller)",
+            "enclosure_rating": "Cast Al IP66 x PG11 Cable Gland",
+            "wetted_material": "CS",
+            "process_connection": "\u00be\u201d NPT (M)",
+            "no_of_electrodes": "One (1 level)",
+            "accessories": "WIthout",
+            "power_supply": "24 VDC",
+            "no_of_set_point_x_relay_output": "Two x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "max_temperature": "100\u00b0C",
+            "test_pressure": "5 kg / cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7191R1": {
+      "canonical_case_id": "7191R1",
+      "revision_label": "R1",
+      "source_docx_filename": "7191R1.docx",
+      "quote_reference_no": "PTLW/07191R1/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "CNS",
+          "raw_model_code": "cns \u2013 TJMOSo1W X TLC-NJ22N",
+          "normalized_model_code": "CNSTJMOSO1W X TLCNJ22N",
+          "explicit_slot_tokens": {
+            "construction_series": "Two Part (Probe + Remote Controller)",
+            "enclosure_rating": "Cast Al IP66 x PG11 Cable Gland",
+            "wetted_material": "CS",
+            "process_connection": "\u00be\u201d NPT (M)",
+            "no_of_electrodes": "One (1 level)",
+            "accessories": "WIthout",
+            "power_supply": "24 VDC",
+            "no_of_set_point_x_relay_output": "Two x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "max_temperature": "100\u00b0C",
+            "test_pressure": "5 kg / cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--",
+            "2": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7197": {
+      "canonical_case_id": "7197",
+      "revision_label": "R0",
+      "source_docx_filename": "7197.docx",
+      "quote_reference_no": "PTLW/EXP/200260/25-26",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "TFG",
+          "raw_model_code": "Tfg \u2013 mll254oo31db2w1",
+          "normalized_model_code": "TFGMLL254OO31DB2W1",
+          "explicit_slot_tokens": {
+            "gauge_classification": "Medium Pressure",
+            "body_liquid_chamber": "SS316L",
+            "cover_plate": "SS316L",
+            "gauge_glass": "Tempered Borosilicate (30W)",
+            "sealing_gasket_cushion": "Graphoil SS304 reinforced",
+            "isolation_valve": "Two x SS316L Integral Offset NV x Bolted Bonnet (OS&Y) x Ball Check",
+            "vent_drain_size": "\u00bd\" NB x \u00bd\" NPT",
+            "construction_series": "ASME 600 # RF Flange x ASME 600 # RF Flange",
+            "process_connection": "Straight Through (Top - Bottom) x Screwed Nipple",
+            "bolts_x_nuts": "A 193 Gr. B7 x A 194 Gr. 2H",
+            "special_feature": "Without",
+            "wetted_material": "SS304 scale in mm (LC=5 mm)",
+            "certification": "MTC 3.1, PMI",
+            "max_temperature": "200\u00b0C",
+            "max_test_pressure": "67 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "TFG",
+          "raw_model_code": "Tfg \u2013 mll254oo31db2V1",
+          "normalized_model_code": "TFGMLL254OO31DB2V1",
+          "explicit_slot_tokens": {
+            "gauge_classification": "Medium Pressure",
+            "body_liquid_chamber": "SS316L",
+            "cover_plate": "SS316L",
+            "gauge_glass": "Tempered Borosilicate (30W)",
+            "sealing_gasket_cushion": "Graphoil SS304 reinforced",
+            "isolation_valve": "Two x SS316L Integral Offset NV x Bolted Bonnet (OS&Y) x Ball Check",
+            "vent_drain_size": "\u00bd\" NB x \u00bd\" NPT",
+            "construction_series": "ASME 600 # RF Flange x ASME 600 # RF Flange",
+            "process_connection": "Straight Through (Top - Bottom) x Screwed Nipple",
+            "bolts_x_nuts": "A 193 Gr. B7 x A 194 Gr. 2H",
+            "special_feature": "Illuminator ATEX Ex d Gr IIC T6, IP65, Supply: 80 to 250 VAC",
+            "wetted_material": "SS304 scale in mm (LC=5 mm)",
+            "certification": "MTC 3.1, PMI",
+            "max_temperature": "200\u00b0C",
+            "max_test_pressure": "67 Kg/cm2 at amb temp.",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "7199": {
+      "canonical_case_id": "7199",
+      "revision_label": "R0",
+      "source_docx_filename": "7199.docx",
+      "quote_reference_no": "PTLW/07199/26-27",
+      "eval_partition": "DEV_55",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MFGS",
+          "raw_model_code": "mfGs \u2013 P21P (E)",
+          "normalized_model_code": "MFGSP21P(E)",
+          "explicit_slot_tokens": {
+            "liquid_sp_gr_min": "0.7",
+            "temperature_max": "70\u2070C",
+            "test_pressure_max": "1 Kg/cm2",
+            "wetted_material": "PP x PP \u00d825",
+            "process_connection": "Top",
+            "construction_series": "10 VA Reed Switch, SPST (NO), Max Switching Current & Voltage - 0.5A, 140VAC/200VDC",
+            "switch_action": "NC (non-reversible)",
+            "termination_x_extn_leads": "2000 mm PVC Extn. Leads",
+            "sr_no": "Tag No.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "AAKANKSHA": {
+      "canonical_case_id": "AAKANKSHA",
+      "revision_label": "R0",
+      "source_docx_filename": "AAKANKSHA.docx",
+      "quote_reference_no": "PTLW/0AAKANKSHA/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FGSO",
+          "raw_model_code": "fgso \u2013 J12CMC1WP X TLC \u2013 FP12N",
+          "normalized_model_code": "FGSOJ12CMC1WP X TLCFP12N",
+          "explicit_slot_tokens": {
+            "process_connection": "Cast Al IP66 x PG11 Cable Gland",
+            "reed_switch_rating_x_form": "40VA x N/O (SPST)",
+            "no_of_levels": "Two (Factory Set & Not Site Adjustable)",
+            "switch_function_at_preset_levels_h_l": "NO to NC",
+            "wetted_material": "SS316 x \u00d828",
+            "no_of_floats": "One",
+            "accessories": "Without",
+            "level_controller": "Provided with remote controller",
+            "construction_series": "FGS",
+            "enclosure_rating": "ABS Panel Mtd. IP41",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Two x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "min_sp_gr": "0.8",
+            "max_temperature": "120\u00ba C",
+            "max_amb_temperature": "80\u00ba C",
+            "max_test_pressure": "15 kg/cm2 at Amb Temp",
+            "sr_no": "Tag No.",
+            "l1": "L2",
+            "float_rising": "Float Falling",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "HI TECH": {
+      "canonical_case_id": "HI TECH",
+      "revision_label": "R0",
+      "source_docx_filename": "HI TECH.docx",
+      "quote_reference_no": "PTLW/0HI TECH/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FTS",
+          "raw_model_code": "FTS \u2013 CWW1S",
+          "normalized_model_code": "FTSCWW1S",
+          "explicit_slot_tokens": {
+            "construction_series": "Obconical x Neoprene",
+            "process_connection": "Without (Open ended cable)",
+            "wetted_material": "Not Provided",
+            "no_of_floats": "One",
+            "system_configuration": "Adjustable Stopper (Top mounted)",
+            "contact_rating": "5A, 250VAC",
+            "enclosure_rating": "WP IP-68 (Flood Proof)",
+            "max_temperature": "70\u00b0C",
+            "max_test_pressure": "1 Kg/cm2",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "HYDROPURE": {
+      "canonical_case_id": "HYDROPURE",
+      "revision_label": "R0",
+      "source_docx_filename": "hydropure.docx",
+      "quote_reference_no": "PTLW/0HYDROPURE/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MFGS",
+          "raw_model_code": "mfGs \u2013 P21P (E)",
+          "normalized_model_code": "MFGSP21P(E)",
+          "explicit_slot_tokens": {
+            "liquid_sp_gr_min": "0.7",
+            "temperature_max": "70\u2070C",
+            "test_pressure_max": "1 Kg/cm2",
+            "wetted_material": "PP x PP \u00d825",
+            "process_connection": "Top",
+            "construction_series": "10 VA Reed Switch, SPST (NO), Max Switching Current & Voltage - 0.5A, 140VAC/200VDC",
+            "switch_action": "NC (non-reversible)",
+            "termination_x_extn_leads": "2000 mm PVC Extn. Leads",
+            "sr_no": "Tag No.",
+            "1": "-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "MANGALAM": {
+      "canonical_case_id": "MANGALAM",
+      "revision_label": "R0",
+      "source_docx_filename": "MANGALAM.docx",
+      "quote_reference_no": "PTLW/0MANGALAM/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "TTG",
+          "raw_model_code": "ttg \u2013 3SA3S31O22W",
+          "normalized_model_code": "TTG3SA3S31O22W",
+          "explicit_slot_tokens": {
+            "gauge_glass_size": "19mm OD",
+            "wetted_material": "SS316",
+            "construction_series": "Integral Offset Needle Valve with Auto Ball Check",
+            "guards": "SS304 'C' Channels",
+            "process_connection": "1\"",
+            "vent_x_drain_size": "SS316 3/4\" NPT x 1/2\" NPT",
+            "calibrated_scale": "SS304 in mm (LC = 5 mm)",
+            "special_features": "Without",
+            "packing": "PTFE",
+            "max_temperature": "200\u00ba C",
+            "test_pressure": "10 kg/cm2 at Amb Temp",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "MARK": {
+      "canonical_case_id": "MARK",
+      "revision_label": "R0",
+      "source_docx_filename": "MARK.docx",
+      "quote_reference_no": "PTLW/0MARK/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FPS",
+          "raw_model_code": "FPS \u2013 KS2A2HRWW",
+          "normalized_model_code": "FPSKS2A2HRWW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "Cast Al. IP66 x \u00bd\" NPT Double Compn Gland",
+            "wetted_material": "SS316",
+            "float_diameter": "\u00d850mm",
+            "process_connection": "120 OD, 92 PCD flange",
+            "magnetic_switch_assembly": "Micro Switch x DPDT",
+            "max_temperature": "High Temperature - 250\u00b0C (SS)",
+            "finish": "Regular",
+            "special_features": "Without",
+            "accessories": "Without",
+            "contact_rating": "5A, 250V AC / 24 VDC",
+            "test_pressure": "10 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "MEZUR": {
+      "canonical_case_id": "MEZUR",
+      "revision_label": "R0",
+      "source_docx_filename": "MEZUR.docx",
+      "quote_reference_no": "PTLW/0MEZUR/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MLG",
+          "raw_model_code": "SPA-MLG Magnetic Switch",
+          "normalized_model_code": "SPAMLGMAGNETICSWITCH",
+          "explicit_slot_tokens": {
+            "construction_series": "Bi\u2010stable x Reed Switch, Hermetically Sealed",
+            "switch_contact_x_rating": "1 SPDT 60VA",
+            "process_connection": "Cast Al. WP IP66 x PG11 Cable Gland",
+            "qty": "2 Nos.",
+            "unit_price": "Rs. 3,060/-"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "RIDDHI": {
+      "canonical_case_id": "RIDDHI",
+      "revision_label": "R0",
+      "source_docx_filename": "RIDDHI.docx",
+      "quote_reference_no": "PTLW/0RIDDHI/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "MFGS",
+          "raw_model_code": "mfGs \u2013 N31N",
+          "normalized_model_code": "MFGSN31N",
+          "explicit_slot_tokens": {
+            "liquid_sp_gr_min": "0.8",
+            "temperature_max": "130\u2070C",
+            "test_pressure_max": "5 Kg/cm2",
+            "wetted_material": "SS304 x SS304 \u00d828",
+            "process_connection": "Top",
+            "construction_series": "10VA Reed Switch, SPST (NO), Max Switching Current & Voltage - 0.5A, 140VAC/200VDC",
+            "switch_action": "NC or NO (reversible action through float inversion)",
+            "termination_x_extn_leads": "300mm fiber glass extension leads",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "SAMARTH": {
+      "canonical_case_id": "SAMARTH",
+      "revision_label": "R0",
+      "source_docx_filename": "SAMARTH.docx",
+      "quote_reference_no": "PTLW/0SAMARTH/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FGSO",
+          "raw_model_code": "fgso \u2013 J12DMC1WP X TLC \u2013 FP12N",
+          "normalized_model_code": "FGSOJ12DMC1WP X TLCFP12N",
+          "explicit_slot_tokens": {
+            "process_connection": "Cast Al IP66 x PG11 Cable Gland",
+            "reed_switch_rating_x_form": "40VA x N/O (SPST)",
+            "no_of_levels": "Two (Factory Set & Not Site Adjustable)",
+            "switch_function_at_preset_levels_h_l": "NO to NC",
+            "wetted_material": "SS316 x \u00d840",
+            "no_of_floats": "One",
+            "accessories": "Without",
+            "level_controller": "Provided with remote controller",
+            "construction_series": "FGS",
+            "enclosure_rating": "ABS Panel Mtd. IP41",
+            "power_supply": "90 to 270 VAC",
+            "no_of_set_point_x_relay_output": "Two x SPDT potential free o/p 5A, 250VAC / 24VDC",
+            "relay_latching": "No",
+            "installation": "Top",
+            "min_sp_gr": "0.8",
+            "max_temperature": "100\u00ba C",
+            "max_amb_temperature": "80\u00ba C",
+            "max_test_pressure": "10 kg/cm2 at Amb Temp",
+            "sr_no": "Tag No.",
+            "l1": "L2",
+            "float_rising": "Float Falling",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "FBG",
+          "raw_model_code": "FBG \u2013 FN1WWG1M11111BW",
+          "normalized_model_code": "FBGFN1WWG1M11111BW",
+          "explicit_slot_tokens": {
+            "construction_series": "Guided x Full Travel",
+            "wetted_material": "SS304",
+            "float_size": "\u00d8200 mm",
+            "seal_pot": "Without",
+            "no_of_alarm_switches": "Without",
+            "installation": "Ground Level Tank",
+            "process_connection": "3/4\" NB ASME 150# Flange",
+            "enclosure_rating": "Cadmium plated Steel Spring x CS powder coated Enclosure",
+            "anchor": "SS304 x Weighted",
+            "accessories": "Without",
+            "conduit_support_gauge_bracket_support": "MS",
+            "gauge_bracket": "Powder coated steel x 1 meter interval",
+            "nozzle_to_nozzle_distance": "150mm",
+            "max_temperature": "150\u2070C",
+            "test_pressure": "Atm",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "SIDDHI": {
+      "canonical_case_id": "SIDDHI",
+      "revision_label": "R0",
+      "source_docx_filename": "SIDDHI.docx",
+      "quote_reference_no": "PTLW/0SIDDHI/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FPS",
+          "raw_model_code": "FPS \u2013 KS2A2HRWW",
+          "normalized_model_code": "FPSKS2A2HRWW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "Cast Al. IP66 x \u00bd\" NPT Double Compn Gland",
+            "wetted_material": "SS316",
+            "float_diameter": "\u00d850mm",
+            "process_connection": "120 OD, 92 PCD flange",
+            "magnetic_switch_assembly": "Micro Switch x DPDT",
+            "max_temperature": "High Temperature - 250\u00b0C (SS)",
+            "finish": "Regular",
+            "special_features": "Without",
+            "accessories": "Without",
+            "contact_rating": "5A, 250V AC / 24 VDC",
+            "test_pressure": "10 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "SRF": {
+      "canonical_case_id": "SRF",
+      "revision_label": "R0",
+      "source_docx_filename": "SRF.docx",
+      "quote_reference_no": "PTLW/0SRF/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FBG",
+          "raw_model_code": "FBG \u2013 Fp1WWG1p11256gW",
+          "normalized_model_code": "FBGFP1WWG1P11256GW",
+          "explicit_slot_tokens": {
+            "construction_series": "Guided x Full Travel",
+            "wetted_material": "PP",
+            "float_size": "\u00d8200 mm",
+            "seal_pot": "Without",
+            "no_of_alarm_switches": "Without",
+            "installation": "Ground Level Tank",
+            "process_connection": "3/4\" NB ASME 150# Flange",
+            "enclosure_rating": "Cadmium plated Steel Spring x PP Enclosure",
+            "anchor": "PP x Weighted",
+            "accessories": "Without",
+            "conduit_support_gauge_bracket_support": "MS",
+            "gauge_bracket": "Powder coated steel x 1 meter interval",
+            "nozzle_to_nozzle_distance": "150mm",
+            "max_temperature": "80\u2070C",
+            "test_pressure": "Atm",
+            "sr_no": "Tag No.",
+            "1": "-",
+            "2": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 2,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "UNIKVERSAL": {
+      "canonical_case_id": "UNIKVERSAL",
+      "revision_label": "R0",
+      "source_docx_filename": "UNIKVERSAL.docx",
+      "quote_reference_no": "PTLW/0UNIKVERSAL/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FPS",
+          "raw_model_code": "FPS \u2013 JN2C1SRWW",
+          "normalized_model_code": "FPSJN2C1SRWW",
+          "explicit_slot_tokens": {
+            "enclosure_rating": "Cast Al. IP66 x PG11 Gland",
+            "wetted_material": "SS304",
+            "float_diameter": "\u00d850mm",
+            "process_connection": "2\" NB ASME 150# flange",
+            "magnetic_switch_assembly": "Micro Switch x SPDT",
+            "max_temperature": "Standard - 150\u00b0C (SS)",
+            "finish": "Regular",
+            "special_features": "Without",
+            "accessories": "Without",
+            "contact_rating": "5A, 250V AC / 24 VDC",
+            "test_pressure": "10 kg/cm2 at amb Temp",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    },
+    "VIMSON": {
+      "canonical_case_id": "VIMSON",
+      "revision_label": "R0",
+      "source_docx_filename": "VIMSON.docx",
+      "quote_reference_no": "PTLW/0VIMSON/26-27",
+      "eval_partition": "LIVE_PRODUCTION",
+      "items": [
+        {
+          "item_label": "A",
+          "family_id": "FBG",
+          "raw_model_code": "FBG \u2013 FN1WWG3N11111AW",
+          "normalized_model_code": "FBGFN1WWG3N11111AW",
+          "explicit_slot_tokens": {
+            "construction_series": "Guided x Full Travel",
+            "wetted_material": "SS304",
+            "float_size": "\u00d8200 mm",
+            "seal_pot": "Without",
+            "no_of_alarm_switches": "Without",
+            "installation": "Ground Level Tank",
+            "process_connection": "3/4\" NB ASME 150# Flange",
+            "enclosure_rating": "Cadmium plated Steel Spring x CS powder coated Enclosure",
+            "anchor": "SS304 x Welded",
+            "accessories": "Without",
+            "conduit_support_gauge_bracket_support": "MS",
+            "gauge_bracket": "Powder coated steel x 1 meter interval",
+            "nozzle_to_nozzle_distance": "150mm",
+            "max_temperature": "150\u2070C",
+            "test_pressure": "Atm",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        },
+        {
+          "item_label": "B",
+          "family_id": "FBG",
+          "raw_model_code": "FBG \u2013 FN1WWG1m11111AW",
+          "normalized_model_code": "FBGFN1WWG1M11111AW",
+          "explicit_slot_tokens": {
+            "construction_series": "Guided x Full Travel",
+            "wetted_material": "SS304",
+            "float_size": "\u00d8200 mm",
+            "seal_pot": "Without",
+            "no_of_alarm_switches": "Without",
+            "installation": "Ground Level Tank",
+            "process_connection": "3/4\" NB ASME 150# Flange",
+            "enclosure_rating": "Cadmium plated Steel Spring x CS powder coated Enclosure",
+            "anchor": "SS304 x Welded",
+            "accessories": "Without",
+            "conduit_support_gauge_bracket_support": "MS",
+            "gauge_bracket": "Powder coated steel x 1 meter interval",
+            "nozzle_to_nozzle_distance": "150mm",
+            "max_temperature": "150\u2070C",
+            "test_pressure": "Atm",
+            "sr_no": "Tag No.",
+            "1": "--"
+          },
+          "abstained_specify_slots": [],
+          "open_world_o_slots": [],
+          "schedule_tag_count": 1,
+          "derived_dimensions_mm": {}
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0.0",
+  "tenant_slug": "techtrol",
+  "warm_ring_epochs": [
+    "EPOCH-E0-BASE",
+    "EPOCH-E1-MINED",
+    "EPOCH-E2-GUILD"
+  ],
+  "statutory_regimes": [
+    "ASME",
+    "CE_PED",
+    "IBR",
+    "PESO",
+    "ATEX",
+    "IECEX",
+    "ATEX_IECEX"
+  ],
+  "market_lenses": [
+    {
+      "channel_code": "DOMESTIC_INDIA",
+      "display_label": "Domestic India Channel",
+      "allowed_family_codes": ["*"],
+      "excluded_family_codes": [],
+      "default_packing_spec_code": "DOMESTIC_STANDARD_CRATE",
+      "default_inspection_plan_code": "INTERNAL_QAP_STAGE_INSPECTION",
+      "default_warranty_months": 12,
+      "default_statutory_regime_codes": ["IBR", "PESO"],
+      "partner_rebrand_prefix_map": [],
+      "is_default_channel": true
+    },
+    {
+      "channel_code": "EXPORT_OVERSEAS",
+      "display_label": "Export Overseas Channel",
+      "allowed_family_codes": ["*"],
+      "excluded_family_codes": [],
+      "default_packing_spec_code": "ISPM15_SEAWORTHY_CASE",
+      "default_inspection_plan_code": "TPI_WITNESS_INSPECTION",
+      "default_warranty_months": 18,
+      "default_statutory_regime_codes": ["ATEX_IECEX", "CE_PED"],
+      "partner_rebrand_prefix_map": [],
+      "is_default_channel": false
+    },
+    {
+      "channel_code": "PARTNER_GMI",
+      "display_label": "Partner GMI Private-Label Channel",
+      "allowed_family_codes": ["*"],
+      "excluded_family_codes": ["RFG"],
+      "default_packing_spec_code": "NEUTRAL_EXPORT_CARTON",
+      "default_inspection_plan_code": "PARTNER_WITNESS_QAP",
+      "default_warranty_months": 24,
+      "default_statutory_regime_codes": ["ATEX_IECEX"],
+      "partner_rebrand_prefix_map": [["MLG", "GMI-MLG"]],
+      "is_default_channel": false
+    }
+  ],
+  "legacy_transducers": [
+    {
+      "mapping_granularity": "LEGACY_FAMILY_PREFIX",
+      "legacy_family_prefix": "ULTRATROL",
+      "legacy_slot_id": null,
+      "legacy_token_code": null,
+      "lifecycle_state": "DEPRECATED_LEGACY_DECODE_ONLY",
+      "target_modern_family_code": "ULTRANXT",
+      "slot_token_remaps": {},
+      "interchangeability_class": "FUNCTIONAL_UPGRADE_WITH_DELTA_WARNING",
+      "fitment_delta_warning_note": "Legacy ULTRATROL ultrasonic transmitter superseded by ULTRANXT; verify nozzle flange adapter dimensions."
+    },
+    {
+      "mapping_granularity": "RETIRED_SLOT_TOKEN",
+      "legacy_family_prefix": "FPS",
+      "legacy_slot_id": "switch_element",
+      "legacy_token_code": "MERCURY_SW",
+      "lifecycle_state": "SAFETY_BANNED_MANDATORY_UPGRADE",
+      "target_modern_family_code": "FPS",
+      "slot_token_remaps": {
+        "switch_element:MERCURY_SW": ["switch_element", "MICRO_REED_ROHS"]
+      },
+      "interchangeability_class": "DROP_IN_1_TO_1_INTERCHANGEABLE",
+      "fitment_delta_warning_note": "Mercury tilt switch element is safety-banned under RoHS; mandatory upgrade to non-mercury MICRO_REED_ROHS."
+    },
+    {
+      "mapping_granularity": "RETIRED_SLOT_TOKEN",
+      "legacy_family_prefix": "RFG",
+      "legacy_slot_id": "gasket_moc",
+      "legacy_token_code": "CAF",
+      "lifecycle_state": "SAFETY_BANNED_MANDATORY_UPGRADE",
+      "target_modern_family_code": "RFG",
+      "slot_token_remaps": {
+        "gasket_moc:CAF": ["gasket_moc", "NONASB_GRAPHITE"]
+      },
+      "interchangeability_class": "DROP_IN_1_TO_1_INTERCHANGEABLE",
+      "fitment_delta_warning_note": "Compressed Asbestos Fibre (CAF) gasket is safety-banned; mandatory upgrade to non-asbestos graphite gasket pack."
+    }
+  ],
+  "consumable_spare_kits": [
+    {
+      "host_family_code": "RFG",
+      "spare_kit_category": "GLASS_AND_GASKET_PACK",
+      "kit_code_template": "SPARE-RFG-GLASS-PACK-{pad_size}x{pad_qty}-NONASB",
+      "kit_description_template": "RFG Tempered Borosilicate Reflex Glass & Non-Asbestos Gasket Pack ({pad_size} x {pad_qty})",
+      "sizing_parameters_required": ["pad_size", "pad_qty"]
+    },
+    {
+      "host_family_code": "BTFG",
+      "spare_kit_category": "BICOLOR_MICA_GLASS_PACK",
+      "kit_code_template": "SPARE-BTFG-MICA-PACK-{pad_size}x{pad_qty}",
+      "kit_description_template": "BTFG Bicolor Borosilicate Glass & ASTM D351 V-1 Mica Shield Pack ({pad_size} x {pad_qty})",
+      "sizing_parameters_required": ["pad_size", "pad_qty"]
+    }
+  ],
+  "partner_profiles": [
+    {
+      "profile_scope_kind": "CONSULTANT_SPEC_STANDARD",
+      "canonical_partner_code": "EIL",
+      "partner_display_name": "Engineers India Limited",
+      "surface_match_aliases": ["EIL", "ENGINEERS INDIA"],
+      "slot_preference_overrides": {
+        "cable_gland": "2WW",
+        "tag_plate_moc": "SS316"
+      },
+      "mandatory_notes": ["EIL Standard QAP & PMI witness inspection applicable."]
+    },
+    {
+      "profile_scope_kind": "CONSULTANT_SPEC_STANDARD",
+      "canonical_partner_code": "TOYO",
+      "partner_display_name": "Toyo Engineering",
+      "surface_match_aliases": ["TOYO", "TOYO ENGINEERING"],
+      "slot_preference_overrides": {
+        "chamber_moc": "SS316L",
+        "cable_gland": "2WW"
+      },
+      "mandatory_notes": ["Toyo NACE MR0175 / ISO 15156 material traceability required."]
+    },
+    {
+      "profile_scope_kind": "BUYER_OR_END_USER_ACCOUNT",
+      "canonical_partner_code": "IOCL",
+      "partner_display_name": "Indian Oil Corporation Limited",
+      "surface_match_aliases": ["IOCL", "INDIAN OIL"],
+      "slot_preference_overrides": {
+        "chamber_moc": "SS316"
+      },
+      "mandatory_notes": ["IOCL refinery vendor list compliance."]
+    }
+  ],
+  "extra_family_metadata": {
+    "ADS": {
+      "display_title": "Air Operated Diaphragm Level Switch",
+      "keywords": ["ads", "air", "operated", "diaphragm", "sewage", "slurry", "chute"],
+      "applications": ["sewage sump", "slurry hopper"]
+    },
+    "AWLR": {
+      "display_title": "Automatic Water Level Recorder",
+      "keywords": ["awlr", "automatic", "water", "recording", "borewell", "piezometer", "groundwater"],
+      "applications": ["borewell telemetry", "groundwater monitoring"]
+    },
+    "BTFG": {
+      "display_title": "Bicolor Transparent Flat Glass Boiler Level Gauge",
+      "has_pad_tiler_ast": true,
+      "has_ibr_boiler_cousin": true,
+      "keywords": ["btfg", "bicolor", "bi-color", "transparent", "boiler", "steam", "drum"],
+      "applications": ["high pressure boiler drum"]
+    },
+    "CDS": {
+      "display_title": "Compact Displacer Level Switch",
+      "keywords": ["cds", "compact", "displacer", "water", "tank", "sump"],
+      "applications": ["overhead water tank", "sump pump control"]
+    },
+    "FPS": {
+      "display_title": "Float Point Level Switch",
+      "is_mercury_rohs_guarded": true,
+      "has_ibr_boiler_cousin": true,
+      "slot_domains": {
+        "switch_element": ["MICRO_REED_ROHS"],
+        "chamber_moc": ["SS316", "PP"]
+      },
+      "keywords": ["fps", "float", "point", "tilt", "cable", "sump"],
+      "applications": ["sump tank", "effluent pit"]
+    },
+    "RFG": {
+      "display_title": "Reflex Flat Glass Level Gauge",
+      "has_pad_tiler_ast": true,
+      "has_ibr_boiler_cousin": true,
+      "slot_domains": {
+        "gasket_moc": ["NONASB_GRAPHITE", "PTFE"],
+        "chamber_moc": ["CS", "SS316", "SS316L"]
+      },
+      "keywords": ["rfg", "reflex", "flat", "glass", "klinger", "prismatic"],
+      "applications": ["process vessel", "condensate receiver"]
+    },
+    "TFG": {
+      "display_title": "Transparent Flat Glass Level Gauge",
+      "has_pad_tiler_ast": true,
+      "has_ibr_boiler_cousin": true,
+      "keywords": ["tfg", "transparent", "flat", "glass", "interface", "mica"],
+      "applications": ["chemical reactor", "steam drum", "liquid interface"]
+    },
+    "ULTRANXT": {
+      "display_title": "Next-Gen Non-Contact Ultrasonic Level Transmitter",
+      "keywords": ["ultranxt", "ultrasonic", "non-contact", "transmitter", "radar"],
+      "applications": ["open channel", "chemical storage tank"]
+    }
+  },
+  "band_b_policies": [
+    {
+      "policy_domain": "CORPORATE_STATIONERY_AND_BRAND_THEME",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "primary_hex": "#0F3D5E",
+        "accent_hex": "#1B4332",
+        "page_size": "A4",
+        "margins_mm": 18,
+        "font_family": "Inter"
+      }
+    },
+    {
+      "policy_domain": "STAGE_W5_CORPUS_TRIAGE_LEXICON",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "explicit_stem_typo_flags": ["THERWOWELL"],
+        "variant_partition_patterns": {
+          "INTROL": "^INTROL[\\s_-]+(81|91|140|AQUA)$"
+        }
+      }
+    },
+    {
+      "policy_domain": "STAGE_W4_OPTICAL_AND_METROLOGY",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "raster_dpi": 220,
+        "min_optical_conf_bps": 9200
+      }
+    },
+    {
+      "policy_domain": "DEMAND_AIRLOCK_AND_ROLE_TRIAGE",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "max_packet_artifacts": 32,
+        "tau_green_bps": 9800
+      }
+    },
+    {
+      "policy_domain": "MARKET_CHANNEL_LENSES_AND_BOOTSTRAP",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "default_channel_code": "DOMESTIC_INDIA",
+        "supported_channels": ["DOMESTIC_INDIA", "EXPORT_OVERSEAS", "PARTNER_GMI"]
+      }
+    },
+    {
+      "policy_domain": "HOUSE_TIE_BREAKER_PREFERENCES",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "prefer_standard_lead_time": true,
+        "default_metallic_track": "METALLIC_SS"
+      }
+    },
+    {
+      "policy_domain": "EPC_CONSULTANT_STANDING_PROFILES",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "registered_consultants": ["EIL", "TOYO"],
+        "precedence_order": ["BUYER_RFQ", "BUYER_ACCOUNT", "EPC_CONSULTANT", "CHANNEL_DEFAULT"]
+      }
+    },
+    {
+      "policy_domain": "RETRIEVAL_TAG_AND_ATTENTION_BOUNDS",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "top_k_families": 5,
+        "rrf_k_constant": 60
+      }
+    },
+    {
+      "policy_domain": "FINOPS_BUDGET_ENVELOPES_AND_RATES",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "monthly_ceiling_inr": 50000,
+        "lane3_emergency_reserve_inr": 250
+      }
+    },
+    {
+      "policy_domain": "UAT_RUBRIC_SYNONYMS_AND_UNITS",
+      "market_profile_scope": "ALL_MARKETS",
+      "policy_payload": {
+        "default_pressure_unit": "bar_g",
+        "default_temperature_unit": "degC"
+      }
+    }
+  ],
+  "skill_playbooks": [
+    {
+      "skill_slug": "foaming-sump-stilling-well-sop",
+      "display_title": "Foaming Sump Stilling-Well Selection SOP",
+      "target_guild_cell": "TECHNICAL_ENGINEERING",
+      "applicable_family_codes": ["*"],
+      "header_manifest_summary": "Guides stilling-well and guided-float damping selection on turbulent or foaming sump duties.",
+      "body_procedure_markdown": "1. Read buyer agitation and foam flags via `read_process_duty`.\n2. Inspect nozzle bore clearance via `inspect_nozzle_bore`.\n3. Propose perforated stillwell option via `propose_slot_option`.",
+      "allowed_capability_ports": ["read_process_duty", "inspect_nozzle_bore", "propose_slot_option"],
+      "precondition_predicates": ["agitation_or_foam == true"],
+      "guaranteed_output_slots": ["mounting_accessory"],
+      "invoked_child_skill_slugs": [],
+      "max_reasoning_cycles": 2,
+      "allow_live_self_mutation": false,
+      "provenance_anchor_ids": ["ANC-SOP-FOAM-01"],
+      "reference_slices": [
+        {
+          "reference_rel_path": "REFERENCES/foaming-pit-wave-guide.md",
+          "slice_markdown": "Perforated stilling pipe dampens surface foam and vortex surges in open sumps while maintaining full hydrostatic equalization.",
+          "provenance_anchor_id": "ANC-SOP-FOAM-REF-01"
+        }
+      ]
+    },
+    {
+      "skill_slug": "high-pressure-steam-mica-sop",
+      "display_title": "High-Pressure Steam Mica & Boiler Cousin SOP",
+      "target_guild_cell": "SAFETY_ENGINEERING",
+      "applicable_family_codes": ["*"],
+      "header_manifest_summary": "Enforces ASTM D351 V-1 mica protection and forged boiler cousin promotion on saturated steam.",
+      "body_procedure_markdown": "1. Query saturation curve via `query_steam_table`.\n2. Inspect statutory boiler scope via `inspect_statutory_poset`.\n3. Propose transparent mica-shielded configuration via `propose_steam_modifier`.",
+      "allowed_capability_ports": ["query_steam_table", "inspect_statutory_poset", "propose_steam_modifier"],
+      "precondition_predicates": ["service_regime == STEAM"],
+      "guaranteed_output_slots": ["shield_protection"],
+      "invoked_child_skill_slugs": [],
+      "max_reasoning_cycles": 2,
+      "allow_live_self_mutation": false,
+      "provenance_anchor_ids": ["ANC-SOP-STEAM-01"],
+      "reference_slices": []
+    },
+    {
+      "skill_slug": "corrosive-acid-liner-selection-sop",
+      "display_title": "Corrosive Acid Wetted Liner & Permeation SOP",
+      "target_guild_cell": "REQUIREMENTS_COMPLIANCE",
+      "applicable_family_codes": ["*"],
+      "header_manifest_summary": "Evaluates 2D acid concentration-temperature cliffs and fluoropolymer permeation thickness.",
+      "body_procedure_markdown": "1. Read fluid concentration and temperature via `read_fluid_demand`.\n2. Query isocorrosion bands via `query_isocorrosion_matrix`.\n3. Propose heavy-wall polymer or lined wetted trim via `propose_wetted_trim`.",
+      "allowed_capability_ports": ["read_fluid_demand", "query_isocorrosion_matrix", "propose_wetted_trim"],
+      "precondition_predicates": ["corrosive_media == true"],
+      "guaranteed_output_slots": ["wetted_moc"],
+      "invoked_child_skill_slugs": [],
+      "max_reasoning_cycles": 2,
+      "allow_live_self_mutation": false,
+      "provenance_anchor_ids": ["ANC-SOP-CORR-01"],
+      "reference_slices": []
+    },
+    {
+      "skill_slug": "hazardous-area-ex-barrier-sop",
+      "display_title": "Hazardous Area Ex-d / Ex-ia Barrier Coupling SOP",
+      "target_guild_cell": "PROPOSAL_CLOSURE",
+      "applicable_family_codes": ["*"],
+      "header_manifest_summary": "Verifies gas-group subsumption, T-class neck ceiling, and mandatory safe-area IS relay attachment.",
+      "body_procedure_markdown": "1. Inspect hazardous zone and gas group via `inspect_hazardous_demand`.\n2. Query active certificate register via `query_certificate_grants`.\n3. Propose certified enclosure and companion barrier via `propose_ex_assembly`.",
+      "allowed_capability_ports": ["inspect_hazardous_demand", "query_certificate_grants", "propose_ex_assembly"],
+      "precondition_predicates": ["hazardous_area == true"],
+      "guaranteed_output_slots": ["enclosure_cert", "companion_barrier"],
+      "invoked_child_skill_slugs": [],
+      "max_reasoning_cycles": 2,
+      "allow_live_self_mutation": false,
+      "provenance_anchor_ids": ["ANC-SOP-EX-01"],
+      "reference_slices": []
+    }
+  ],
+  "verified_formulas": [
+    {
+      "family_code": "MLG",
+      "formula_code": "CHAMBER_TOTAL_SPAN_MM",
+      "expression": "cc_mm + 160",
+      "output_unit": "mm",
+      "description": "Computes total magnetic chamber end-to-end span from center-to-center distance."
+    }
+  ]
+}

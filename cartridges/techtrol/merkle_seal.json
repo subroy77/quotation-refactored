@@ -1,0 +1,21 @@
+{
+  "cartridge_epoch_id": "EPOCH-TECHTROL-E0-457200518846",
+  "tenant_id": "00000000-0000-5000-8000-544543485452",
+  "merkle_root_sha256": "457200518846875e0709ccc2b0fc60b449ae3822176237aa3a8b821438ff714b",
+  "leaf_ont_sha256": "7e515aa34178ac03a4b260f3defb10c75ec991ac7352a6e8cb10a8f733e6400d",
+  "leaf_policy_sha256": "26ffca08581ee0bdcce650424969dbe0e7323ef5c76a1b378c2204597cc1cc4b",
+  "leaf_workflow_sha256": "35a59799dfd68a3538073c0507765427f4f01cff8dc508a3f3b43b2bd9d4876a",
+  "leaf_pref_val_sha256": "c812e83be238a8caeb6af9b5c85ab2d4d147ac4ece8abfc9cc837f0774b2e199",
+  "leaf_crucible_sha256": "2407969743f04da4b15fd39b67edff6ec71d417d401aab58232ba07e2881b163",
+  "lifecycle_state": "ACTIVE_PINNED",
+  "catalog_pdf_count": 105,
+  "catalog_page_count": 428,
+  "linker_verification": {
+    "c1_orderable_tiebreak_complete": true,
+    "c2_dag_acyclic_and_tier_clean": true,
+    "c3_deontic_policy_closed": true,
+    "c4_open_world_and_split_closed": true,
+    "c5_skill_subtyping_closed": true,
+    "diagnostics": []
+  }
+}
